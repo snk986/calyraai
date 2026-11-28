@@ -227,25 +227,45 @@
       }
     },
     "pricingPreview": {
-      "eyebrow": "Precios",
-      "title": "Empieza gratis y mejora cuando necesites más canciones",
-      "subtitle": "Prueba Calyra AI gratis. Mejora a Basic para 30 canciones/mes o a Pro para 100 canciones/mes. También hay paquetes de créditos de compra única.",
-      "primaryCta": "Empezar gratis",
-      "secondaryCta": "Ver todos los precios",
+      "eyebrow": "Pricing",
+      "title": "Start Free, Upgrade When You Need More Songs",
+      "subtitle": "Try Calyra AI for free. Upgrade to Basic for 30 songs/month or Pro for 100 songs/month. One-time credit packs are also available.",
+      "primaryCta": "Start Creating Free",
+      "secondaryCta": "View Full Pricing",
+      "monthly": "Monthly",
+      "yearly": "Yearly",
+      "savePrefix": "Save",
+      "perSong": "per song:",
+      "perMonth": "songs/month",
+      "perYear": "songs/year",
+      "bestValue": "Best value",
+      "creditPacksLabel": "Need a one-time top-up?",
+      "creditPacksLink": "See credit packs on the pricing page",
+      "trustLine": "Refunds available for unused credits within 7 days of purchase.",
+      "refundLink": "Refund Policy",
+      "termsLink": "Terms",
+      "freeFeaturesLabel": "Free",
       "plans": {
         "free": {
-          "title": "Gratis",
-          "description": "$0 - Prueba ideas de canciones sin suscripción."
+          "title": "Free"
         },
         "basic": {
-          "title": "Basic",
-          "description": "$8.99/mes - 30 canciones/mes para creadores constantes."
+          "title": "Basic"
         },
         "pro": {
-          "title": "Pro",
-          "description": "$18.99/mes - 100 canciones/mes para creación de mayor volumen."
+          "title": "Pro"
         }
-      }
+      },
+      "features": {
+        "download": "MP3 download",
+        "commercial": "Commercial use",
+        "storage": "Permanent storage",
+        "priority": "Priority generation",
+        "freeSongs": "3 free songs to start",
+        "freeLyrics": "Lyrics + audio generation",
+        "freeStorage": "Songs kept for 30 days"
+      },
+      "songsUnit": "songs"
     },
     "faq": {
       "eyebrow": "Preguntas frecuentes",
@@ -755,10 +775,10 @@
       "q6": "Cuanto tiempo se guardan las canciones? Se borran?",
       "a6": "Regla actual: las canciones de usuarios gratuitos se guardan 30 dias. Las canciones generadas durante una suscripcion Basic o Pro activa se conservan a largo plazo. Si necesitas archivo de largo plazo, te conviene un plan superior."
     },
-    "save69": "Ahorra 69%",
     "subscribeNowCancelAnytime": "Suscribete ahora - cancela en cualquier momento.",
     "songsUnit": "canciones",
-    "popularPack": "Más popular"
+    "popularPack": "Más popular",
+    "savePrefix": "Save"
   },
   "email": {
     "recall": {

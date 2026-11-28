@@ -278,20 +278,40 @@
       "subtitle": "Try Calyra AI for free. Upgrade to Basic for 30 songs/month or Pro for 100 songs/month. One-time credit packs are also available.",
       "primaryCta": "Start Creating Free",
       "secondaryCta": "View Full Pricing",
+      "monthly": "Monthly",
+      "yearly": "Yearly",
+      "savePrefix": "Save",
+      "perSong": "per song:",
+      "perMonth": "songs/month",
+      "perYear": "songs/year",
+      "bestValue": "Best value",
+      "creditPacksLabel": "Need a one-time top-up?",
+      "creditPacksLink": "See credit packs on the pricing page",
+      "trustLine": "Refunds available for unused credits within 7 days of purchase.",
+      "refundLink": "Refund Policy",
+      "termsLink": "Terms",
+      "freeFeaturesLabel": "Free",
       "plans": {
         "free": {
-          "title": "Free",
-          "description": "$0 - 3 free songs to start (300 welcome credits), kept for 30 days."
+          "title": "Free"
         },
         "basic": {
-          "title": "Basic",
-          "description": "$8.99/month - 30 songs/month, permanent storage, MP3 downloads, commercial use."
+          "title": "Basic"
         },
         "pro": {
-          "title": "Pro",
-          "description": "$18.99/month - 100 songs/month, priority generation, MP3 downloads, commercial use."
+          "title": "Pro"
         }
-      }
+      },
+      "features": {
+        "download": "MP3 download",
+        "commercial": "Commercial use",
+        "storage": "Permanent storage",
+        "priority": "Priority generation",
+        "freeSongs": "3 free songs to start",
+        "freeLyrics": "Lyrics + audio generation",
+        "freeStorage": "Songs kept for 30 days"
+      },
+      "songsUnit": "songs"
     },
     "faq": {
       "eyebrow": "FAQ",
@@ -1729,10 +1749,10 @@
       "q6": "How long are songs stored? Will they be deleted?",
       "a6": "Current policy: free users' songs are stored for 30 days. Songs generated during an active Basic or Pro subscription are kept long-term. If you need long-term catalog retention, a higher tier is recommended."
     },
-    "save69": "Save 69%",
     "subscribeNowCancelAnytime": "Subscribe now - cancel anytime.",
     "songsUnit": "songs",
-    "popularPack": "Popular"
+    "popularPack": "Popular",
+    "savePrefix": "Save"
   },
   "legal": {
     "common": {

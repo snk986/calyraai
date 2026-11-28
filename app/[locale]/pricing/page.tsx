@@ -10,6 +10,7 @@ import { SubscriptionPlanGrid } from "@/components/pricing/subscription-plan-gri
 import { createClient } from "@/utils/supabase/server";
 import type { PlanTier } from "@/types/subscriptions";
 import { buildMarketingMetadata } from "@/lib/seo/metadata";
+import { computeYearlyDiscountPercent } from "@/lib/pricing/preview";
 import { trackServerUserEvent } from "@/lib/analytics/user-events-server";
 
 interface PricingPageProps {
@@ -78,6 +79,12 @@ export default async function PricingPage({ params }: PricingPageProps) {
   const proMonthly = subscriptionMonthly.find((tier) => tier.plan === "pro");
   const proYearly = subscriptionYearly.find((tier) => tier.plan === "pro");
   const createHref = localizedCreateHref(locale);
+
+  const discountPercent = computeYearlyDiscountPercent(
+    basicMonthly?.priceValue ?? 0,
+    basicYearly?.priceValue ?? 0,
+  );
+  const saveLabel = `${t("savePrefix")} ${discountPercent}%`;
 
   let accountSummary: {
     plan: PlanTier;
@@ -226,7 +233,7 @@ export default async function PricingPage({ params }: PricingPageProps) {
               labels={{
                 monthly: t("monthly"),
                 yearly: t("yearly"),
-                save69: t("save69"),
+                saveLabel,
                 subscribeNowCancelAnytime: t("subscribeNowCancelAnytime"),
                 songsUnit: t("songsUnit"),
                 perMonth: tp("perMonth"),

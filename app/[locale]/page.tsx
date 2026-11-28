@@ -10,6 +10,11 @@ import {
   type FeaturedGallerySong,
 } from "@/components/home/music-gallery";
 import { songTemplates } from "@/config/song-templates";
+import { HomePricingPreview } from "@/components/home/home-pricing-preview";
+import {
+  buildPricingPreviewData,
+  type PricingPreviewData,
+} from "@/lib/pricing/preview";
 import {
   ArrowRight,
   Car,
@@ -92,6 +97,36 @@ async function getFeaturedGallerySongs(): Promise<FeaturedGallerySong[]> {
       playCount: song.play_count ?? 0,
       likeCount: song.like_count ?? 0,
     }));
+}
+
+type PricingTranslate = (key: string) => string;
+
+function buildHomePricingData(t: PricingTranslate): PricingPreviewData {
+  return buildPricingPreviewData(
+    {
+      basic: [
+        t("pricingPreview.features.download"),
+        t("pricingPreview.features.commercial"),
+        t("pricingPreview.features.storage"),
+      ],
+      pro: [
+        t("pricingPreview.features.download"),
+        t("pricingPreview.features.commercial"),
+        t("pricingPreview.features.storage"),
+        t("pricingPreview.features.priority"),
+      ],
+      free: [
+        t("pricingPreview.features.freeSongs"),
+        t("pricingPreview.features.freeLyrics"),
+        t("pricingPreview.features.freeStorage"),
+      ],
+    },
+    {
+      free: t("pricingPreview.plans.free.title"),
+      basic: t("pricingPreview.plans.basic.title"),
+      pro: t("pricingPreview.plans.pro.title"),
+    },
+  );
 }
 
 export async function generateMetadata({
@@ -229,10 +264,7 @@ export default async function Home({ params }: HomePageProps) {
     (key) => t(`commercial.bullets.${key}`),
   );
 
-  const priceCards = ["free", "basic", "pro"].map((key) => ({
-    title: t(`pricingPreview.plans.${key}.title`),
-    description: t(`pricingPreview.plans.${key}.description`),
-  }));
+  const pricingData = buildHomePricingData(t);
 
   const faqItems = [
     "q1",
@@ -648,19 +680,35 @@ export default async function Home({ params }: HomePageProps) {
             <p className="mx-auto mt-4 max-w-3xl leading-8 text-slate-300">
               {t("pricingPreview.subtitle")}
             </p>
-            <div className="mx-auto mt-7 grid max-w-3xl gap-3 md:grid-cols-3">
-              {priceCards.map((item) => (
-                <div
-                  key={item.title}
-                  className="rounded-2xl border border-white/10 bg-white/[0.055] p-4 text-left"
-                >
-                  <strong className="text-lg">{item.title}</strong>
-                  <p className="mt-2 text-sm leading-6 text-slate-400">
-                    {item.description}
-                  </p>
-                </div>
-              ))}
-            </div>
+            <HomePricingPreview
+              monthly={pricingData.monthly}
+              yearly={pricingData.yearly}
+              creditPacks={pricingData.creditPacks}
+              discountPercent={pricingData.discountPercent}
+              labels={{
+                monthly: t("pricingPreview.monthly"),
+                yearly: t("pricingPreview.yearly"),
+                savePrefix: t("pricingPreview.savePrefix"),
+                perSong: t("pricingPreview.perSong"),
+                perMonth: t("pricingPreview.perMonth"),
+                perYear: t("pricingPreview.perYear"),
+                songsUnit: t("pricingPreview.songsUnit"),
+                bestValue: t("pricingPreview.bestValue"),
+                creditPacksLabel: t("pricingPreview.creditPacksLabel"),
+                creditPacksLink: t("pricingPreview.creditPacksLink"),
+                trustLine: t("pricingPreview.trustLine"),
+                refundLink: t("pricingPreview.refundLink"),
+                termsLink: t("pricingPreview.termsLink"),
+                freeFeaturesLabel: t("pricingPreview.freeFeaturesLabel"),
+              }}
+              pricingHref={
+                locale === defaultLocale ? "/pricing" : `/${locale}/pricing`
+              }
+              refundHref={
+                locale === defaultLocale ? "/refund" : `/${locale}/refund`
+              }
+              termsHref={locale === defaultLocale ? "/terms" : `/${locale}/terms`}
+            />
             <div className="mt-7 flex flex-col justify-center gap-3 sm:flex-row">
               <Button
                 asChild

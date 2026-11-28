@@ -24,7 +24,7 @@ interface SubscriptionPlanGridProps {
   labels: {
     monthly: string;
     yearly: string;
-    save69: string;
+    saveLabel: string;
     subscribeNowCancelAnytime: string;
     songsUnit: string;
     perMonth: string;
@@ -94,7 +94,7 @@ export function SubscriptionPlanGrid({
             {labels.yearly}
           </button>
           <span className="ml-1 inline-flex items-center rounded-full bg-primary/15 px-3 py-1 text-xs font-semibold text-primary">
-            {labels.save69}
+            {labels.saveLabel}
           </span>
         </div>
       </div>

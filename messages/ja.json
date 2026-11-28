@@ -227,25 +227,45 @@
       }
     },
     "pricingPreview": {
-      "eyebrow": "料金",
-      "title": "無料で始めて、もっと曲が必要になったらアップグレード",
-      "subtitle": "Calyra AIを無料で試せます。Basicでは月30曲、Proでは月100曲まで作成できます。買い切りのクレジットパックも利用できます。",
-      "primaryCta": "無料で作成を開始",
-      "secondaryCta": "料金を詳しく見る",
+      "eyebrow": "Pricing",
+      "title": "Start Free, Upgrade When You Need More Songs",
+      "subtitle": "Try Calyra AI for free. Upgrade to Basic for 30 songs/month or Pro for 100 songs/month. One-time credit packs are also available.",
+      "primaryCta": "Start Creating Free",
+      "secondaryCta": "View Full Pricing",
+      "monthly": "Monthly",
+      "yearly": "Yearly",
+      "savePrefix": "Save",
+      "perSong": "per song:",
+      "perMonth": "songs/month",
+      "perYear": "songs/year",
+      "bestValue": "Best value",
+      "creditPacksLabel": "Need a one-time top-up?",
+      "creditPacksLink": "See credit packs on the pricing page",
+      "trustLine": "Refunds available for unused credits within 7 days of purchase.",
+      "refundLink": "Refund Policy",
+      "termsLink": "Terms",
+      "freeFeaturesLabel": "Free",
       "plans": {
         "free": {
-          "title": "無料",
-          "description": "$0 - サブスクリプションなしで曲のアイデアを試せます。"
+          "title": "Free"
         },
         "basic": {
-          "title": "Basic",
-          "description": "$9/月 - 継続的なクリエイター向けに月30曲。"
+          "title": "Basic"
         },
         "pro": {
-          "title": "Pro",
-          "description": "$19/月 - より多く作成する方向けに月100曲。"
+          "title": "Pro"
         }
-      }
+      },
+      "features": {
+        "download": "MP3 download",
+        "commercial": "Commercial use",
+        "storage": "Permanent storage",
+        "priority": "Priority generation",
+        "freeSongs": "3 free songs to start",
+        "freeLyrics": "Lyrics + audio generation",
+        "freeStorage": "Songs kept for 30 days"
+      },
+      "songsUnit": "songs"
     },
     "faq": {
       "eyebrow": "FAQ",
@@ -755,10 +775,10 @@
       "q6": "作品はどれくらい保存されますか？削除されますか？",
       "a6": "現在のルール：無料ユーザーの楽曲は30日保存されます。Basic / Pro の有効期間中に生成した楽曲は長期保存されます。長期運用やカタログ蓄積が必要な場合は上位プランがおすすめです。"
     },
-    "save69": "69%お得",
     "subscribeNowCancelAnytime": "今すぐ登録 - いつでも解約可能。",
     "songsUnit": "曲",
-    "popularPack": "人気"
+    "popularPack": "人気",
+    "savePrefix": "Save"
   },
   "email": {
     "recall": {

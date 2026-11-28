@@ -227,25 +227,45 @@
       }
     },
     "pricingPreview": {
-      "eyebrow": "요금",
-      "title": "무료로 시작하고 더 많은 노래가 필요할 때 업그레이드",
-      "subtitle": "Calyra AI를 무료로 체험하세요. Basic은 월 30곡, Pro는 월 100곡까지 만들 수 있습니다. 1회성 크레딧 팩도 사용할 수 있습니다.",
-      "primaryCta": "무료로 만들기 시작",
-      "secondaryCta": "전체 요금 보기",
+      "eyebrow": "Pricing",
+      "title": "Start Free, Upgrade When You Need More Songs",
+      "subtitle": "Try Calyra AI for free. Upgrade to Basic for 30 songs/month or Pro for 100 songs/month. One-time credit packs are also available.",
+      "primaryCta": "Start Creating Free",
+      "secondaryCta": "View Full Pricing",
+      "monthly": "Monthly",
+      "yearly": "Yearly",
+      "savePrefix": "Save",
+      "perSong": "per song:",
+      "perMonth": "songs/month",
+      "perYear": "songs/year",
+      "bestValue": "Best value",
+      "creditPacksLabel": "Need a one-time top-up?",
+      "creditPacksLink": "See credit packs on the pricing page",
+      "trustLine": "Refunds available for unused credits within 7 days of purchase.",
+      "refundLink": "Refund Policy",
+      "termsLink": "Terms",
+      "freeFeaturesLabel": "Free",
       "plans": {
         "free": {
-          "title": "무료",
-          "description": "$0 - 구독 없이 노래 아이디어를 테스트하세요."
+          "title": "Free"
         },
         "basic": {
-          "title": "Basic",
-          "description": "$9/월 - 꾸준히 만드는 크리에이터를 위한 월 30곡."
+          "title": "Basic"
         },
         "pro": {
-          "title": "Pro",
-          "description": "$19/월 - 더 많은 제작을 위한 월 100곡."
+          "title": "Pro"
         }
-      }
+      },
+      "features": {
+        "download": "MP3 download",
+        "commercial": "Commercial use",
+        "storage": "Permanent storage",
+        "priority": "Priority generation",
+        "freeSongs": "3 free songs to start",
+        "freeLyrics": "Lyrics + audio generation",
+        "freeStorage": "Songs kept for 30 days"
+      },
+      "songsUnit": "songs"
     },
     "faq": {
       "eyebrow": "FAQ",
@@ -755,10 +775,10 @@
       "q6": "작품은 얼마나 보관되나요? 삭제되나요?",
       "a6": "현재 정책: 무료 사용자의 곡은 30일 보관됩니다. Basic / Pro 구독 기간 중 생성된 곡은 장기 보관됩니다. 장기 운영이나 카탈로그 축적이 필요하다면 상위 플랜을 권장합니다."
     },
-    "save69": "69% 절약",
     "subscribeNowCancelAnytime": "지금 구독하고 언제든 해지하세요.",
     "songsUnit": "곡",
-    "popularPack": "인기"
+    "popularPack": "인기",
+    "savePrefix": "Save"
   },
   "email": {
     "recall": {

@@ -227,25 +227,45 @@
       }
     },
     "pricingPreview": {
-      "eyebrow": "价格",
-      "title": "免费开始，需要更多歌曲时再升级",
-      "subtitle": "免费试用 Calyra AI。升级到 Basic 每月 30 首，或 Pro 每月 100 首。也可购买一次性点数包。",
-      "primaryCta": "免费开始创作",
-      "secondaryCta": "查看完整价格",
+      "eyebrow": "Pricing",
+      "title": "Start Free, Upgrade When You Need More Songs",
+      "subtitle": "Try Calyra AI for free. Upgrade to Basic for 30 songs/month or Pro for 100 songs/month. One-time credit packs are also available.",
+      "primaryCta": "Start Creating Free",
+      "secondaryCta": "View Full Pricing",
+      "monthly": "Monthly",
+      "yearly": "Yearly",
+      "savePrefix": "Save",
+      "perSong": "per song:",
+      "perMonth": "songs/month",
+      "perYear": "songs/year",
+      "bestValue": "Best value",
+      "creditPacksLabel": "Need a one-time top-up?",
+      "creditPacksLink": "See credit packs on the pricing page",
+      "trustLine": "Refunds available for unused credits within 7 days of purchase.",
+      "refundLink": "Refund Policy",
+      "termsLink": "Terms",
+      "freeFeaturesLabel": "Free",
       "plans": {
         "free": {
-          "title": "Free",
-          "description": "$0 - 无需订阅即可测试歌曲想法。"
+          "title": "Free"
         },
         "basic": {
-          "title": "Basic",
-          "description": "$8.99/month - 每月 30 首，适合稳定创作。"
+          "title": "Basic"
         },
         "pro": {
-          "title": "Pro",
-          "description": "$18.99/month - 每月 100 首，适合高频创作。"
+          "title": "Pro"
         }
-      }
+      },
+      "features": {
+        "download": "MP3 download",
+        "commercial": "Commercial use",
+        "storage": "Permanent storage",
+        "priority": "Priority generation",
+        "freeSongs": "3 free songs to start",
+        "freeLyrics": "Lyrics + audio generation",
+        "freeStorage": "Songs kept for 30 days"
+      },
+      "songsUnit": "songs"
     },
     "faq": {
       "eyebrow": "FAQ",
@@ -755,10 +775,10 @@
       "q6": "作品会保存多久？会不会被删掉？",
       "a6": "当前规则是：免费用户歌曲保存 30 天；Basic / Pro 订阅用户在订阅期间生成的歌曲为长期保存。如果你有长期运营内容或曲库沉淀需求，建议选择更高档位。"
     },
-    "save69": "省 69%",
     "subscribeNowCancelAnytime": "立即订阅 - 可随时取消。",
     "songsUnit": "首",
-    "popularPack": "热门"
+    "popularPack": "热门",
+    "savePrefix": "Save"
   },
   "email": {
     "recall": {
