@@ -743,6 +743,7 @@ export function StoryInput({
             onChange={(event) => setStyle(event.target.value)}
             placeholder={t("style")}
             className="mt-3 h-11 w-full rounded-md border border-input bg-background px-3 text-sm outline-none"
+            data-clarity-mask="True"
           />
           <div className="mt-2 flex flex-wrap gap-2">
             {STYLE_TAGS.map((tag) => (
@@ -762,6 +763,7 @@ export function StoryInput({
             onChange={(event) => setTitle(event.target.value)}
             placeholder={t("title")}
             className="mt-3 h-11 w-full rounded-md border border-input bg-background px-3 text-sm outline-none"
+            data-clarity-mask="True"
           />
 
           <Button

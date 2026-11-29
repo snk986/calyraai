@@ -146,6 +146,7 @@ export function HeroGeneratorForm({
           onChange={(event) => setPromptValue(event.target.value)}
           maxLength={2000}
           required
+          data-clarity-mask="True"
         />
       </div>
 
@@ -160,6 +161,7 @@ export function HeroGeneratorForm({
           placeholder={stylePlaceholder}
           value={styleValue}
           onChange={(event) => setStyleValue(event.target.value)}
+          data-clarity-mask="True"
         />
       </div>
 
@@ -187,6 +189,7 @@ export function HeroGeneratorForm({
           placeholder={titlePlaceholder}
           value={titleValue}
           onChange={(event) => setTitleValue(event.target.value)}
+          data-clarity-mask="True"
         />
       </div>
 

@@ -98,6 +98,7 @@ export function SeoSongStartForm({
             value={style}
             onChange={(event) => setStyle(event.target.value)}
             maxLength={300}
+            data-clarity-mask="True"
           />
         </label>
         <label className="text-sm font-medium text-foreground">
@@ -108,6 +109,7 @@ export function SeoSongStartForm({
             value={title}
             onChange={(event) => setTitle(event.target.value)}
             maxLength={120}
+            data-clarity-mask="True"
           />
         </label>
       </div>

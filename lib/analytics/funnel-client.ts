@@ -11,7 +11,7 @@ type FunnelProperties = Record<string, string | number | boolean | null>;
 const SESSION_STORAGE_KEY = "calyra:user-event-session-id";
 
 const CLARITY_EVENT_MAP: Record<string, string> = {
-  signup_submit: "signup_completed",
+  signup_submit: "signup_submitted",
   generate_submit: "generate_clicked",
   generate_success: "song_generated",
   checkout_start: "checkout_started",

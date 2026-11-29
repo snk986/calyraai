@@ -108,6 +108,7 @@ export function ChristmasSongStartForm({
             maxLength={80}
             required
             className="mt-2 h-11 w-full rounded-md border border-input bg-background px-3 text-sm font-normal outline-none transition focus-visible:ring-2 focus-visible:ring-ring"
+            data-clarity-mask="True"
           />
         </label>
 
@@ -135,6 +136,7 @@ export function ChristmasSongStartForm({
           placeholder={labels.messagePlaceholder}
           maxLength={1000}
           className="mt-2 min-h-24 w-full resize-y rounded-md border border-input bg-background px-3 py-3 text-sm font-normal outline-none transition focus-visible:ring-2 focus-visible:ring-ring"
+          data-clarity-mask="True"
         />
       </label>
 
@@ -145,6 +147,7 @@ export function ChristmasSongStartForm({
           onChange={(event) => setStyle(event.target.value)}
           maxLength={240}
           className="mt-2 h-11 w-full rounded-md border border-input bg-background px-3 text-sm font-normal outline-none transition focus-visible:ring-2 focus-visible:ring-ring"
+          data-clarity-mask="True"
         />
       </label>
 

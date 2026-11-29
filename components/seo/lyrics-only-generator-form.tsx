@@ -299,6 +299,7 @@ export function LyricsOnlyGeneratorForm({
                 value={style}
                 onChange={(event) => setStyle(event.target.value)}
                 maxLength={300}
+                data-clarity-mask="True"
               />
             </label>
 
@@ -329,6 +330,7 @@ export function LyricsOnlyGeneratorForm({
                 placeholder={labels.titlePlaceholder}
                 maxLength={120}
                 className="mt-2 h-11 w-full rounded-xl border border-input bg-background px-3 text-sm font-normal outline-none transition focus-visible:ring-2 focus-visible:ring-ring"
+                data-clarity-mask="True"
               />
             </label>
           </div>
