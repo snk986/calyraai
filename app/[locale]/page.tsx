@@ -11,6 +11,7 @@ import {
 } from "@/components/home/music-gallery";
 import { songTemplates } from "@/config/song-templates";
 import { HomePricingPreview } from "@/components/home/home-pricing-preview";
+import { PricingCtaLink } from "@/components/analytics/pricing-cta-link";
 import {
   buildPricingPreviewData,
   type PricingPreviewData,
@@ -629,9 +630,9 @@ export default async function Home({ params }: HomePageProps) {
                 asChild
                 className="h-12 rounded-2xl bg-gradient-to-br from-violet-500 to-pink-600 px-5 font-black"
               >
-                <LocaleLink href="/pricing">
+                <PricingCtaLink href="/pricing">
                   {t("commercial.pricingCta")}
-                </LocaleLink>
+                </PricingCtaLink>
               </Button>
               <Button
                 asChild
@@ -723,9 +724,9 @@ export default async function Home({ params }: HomePageProps) {
                 variant="outline"
                 className="h-12 rounded-2xl border-white/15 bg-white/[0.06] px-5 font-bold text-white hover:bg-white/10 hover:text-white"
               >
-                <LocaleLink href="/pricing">
+                <PricingCtaLink href="/pricing">
                   {t("pricingPreview.secondaryCta")}
-                </LocaleLink>
+                </PricingCtaLink>
               </Button>
             </div>
           </div>

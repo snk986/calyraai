@@ -72,6 +72,7 @@ export default async function ForgotPassword(props: {
               autoComplete="email"
               autoCorrect="off"
               required
+              data-clarity-mask="True"
             />
           </div>
           <SubmitButton

@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { Check } from "lucide-react";
+import { trackClarityEvent } from "@/lib/analytics/clarity";
 
 export type HomePlanData = {
   tierId: string;
@@ -181,6 +182,7 @@ export function HomePricingPreview({
             ))}
             <a
               href={pricingHref}
+              onClick={() => trackClarityEvent("pricing_cta_clicked")}
               className="text-sm font-semibold text-emerald-300 hover:underline"
             >
               {labels.creditPacksLink}

@@ -131,6 +131,7 @@ export default async function SignUp(props: {
               autoComplete="email"
               autoCorrect="off"
               required
+              data-clarity-mask="True"
             />
           </div>
           <div className="grid gap-2">

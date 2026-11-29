@@ -142,7 +142,10 @@ export default async function DashboardPage({
     <div className="container flex w-full flex-1 flex-col gap-6 px-4 sm:gap-8 sm:px-8">
       {/* Welcome Banner */}
       <div className="mt-6 rounded-lg border border-border bg-card p-6 shadow-sm shadow-black/20 sm:mt-8 sm:p-8">
-        <h1 className="text-2xl sm:text-3xl font-bold mb-2 break-words">
+        <h1
+          className="text-2xl sm:text-3xl font-bold mb-2 break-words"
+          data-clarity-mask="True"
+        >
           {t("welcomeTitle", {
             name: customerData?.name || user.email?.split("@")[0],
           })}

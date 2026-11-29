@@ -5,9 +5,17 @@ import {
   isUserEventName,
   sanitizeUserEventProperties,
 } from "@/lib/analytics/event-schema";
+import { trackClarityEvent } from "@/lib/analytics/clarity";
 
 type FunnelProperties = Record<string, string | number | boolean | null>;
 const SESSION_STORAGE_KEY = "calyra:user-event-session-id";
+
+const CLARITY_EVENT_MAP: Record<string, string> = {
+  signup_submit: "signup_completed",
+  generate_submit: "generate_clicked",
+  generate_success: "song_generated",
+  checkout_start: "checkout_started",
+};
 
 function getUserEventSessionId() {
   try {
@@ -70,4 +78,9 @@ export function trackFunnelEvent(
   }
 
   trackSupabaseUserEvent(eventName, properties);
+
+  const clarityEvent = CLARITY_EVENT_MAP[eventName];
+  if (clarityEvent) {
+    trackClarityEvent(clarityEvent);
+  }
 }

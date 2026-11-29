@@ -1,5 +1,6 @@
 import { Analytics } from "@vercel/analytics/next";
 import { GoogleAnalytics } from "@/components/analytics/google-analytics";
+import { Clarity } from "@/components/analytics/clarity";
 import { Toaster } from "@/components/ui/toaster";
 import { baseUrl } from "@/lib/i18n/urls";
 import "./globals.css";
@@ -30,6 +31,7 @@ export default function RootLayout({
         <Toaster />
         <Analytics />
         <GoogleAnalytics />
+        <Clarity />
       </body>
     </html>
   );

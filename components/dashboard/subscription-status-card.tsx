@@ -174,7 +174,10 @@ export function SubscriptionStatusCard({
         : labels.proPlan;
 
   return (
-    <div className="rounded-lg border border-border bg-card p-6 shadow-sm shadow-black/20">
+    <div
+      className="rounded-lg border border-border bg-card p-6 shadow-sm shadow-black/20"
+      data-clarity-mask="True"
+    >
       <div className="flex items-center gap-4">
         <div className="p-2 bg-primary/10 rounded-lg">
           <CreditCard className="h-6 w-6 text-primary" />

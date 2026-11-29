@@ -286,6 +286,7 @@ export function LyricsOnlyGeneratorForm({
               onChange={(event) => setPrompt(event.target.value)}
               maxLength={2000}
               required
+              data-clarity-mask="True"
             />
           </div>
 
@@ -402,6 +403,7 @@ export function LyricsOnlyGeneratorForm({
               disabled={!result}
               placeholder={labels.placeholder}
               className="mt-2 min-h-80 flex-1 resize-y rounded-xl border border-input bg-background px-3 py-3 font-mono text-sm leading-6 outline-none transition disabled:text-muted-foreground focus-visible:ring-2 focus-visible:ring-ring"
+              data-clarity-mask="True"
             />
           </label>
         </section>

@@ -65,6 +65,7 @@ export function SeoSongStartForm({
           onChange={(event) => setPrompt(event.target.value)}
           maxLength={2000}
           required
+          data-clarity-mask="True"
         />
       </div>
 

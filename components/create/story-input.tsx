@@ -735,6 +735,7 @@ export function StoryInput({
                 : t("songIdeaPlaceholder")
             }
             className="min-h-[180px] w-full resize-y text-sm"
+            data-clarity-mask="True"
           />
 
           <input
