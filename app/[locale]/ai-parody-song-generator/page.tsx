@@ -7,6 +7,8 @@ import { SEO_TOOL_PAGE_PATHS } from "@/config/seo-pages";
 import { locales, type Locale } from "@/i18n/routing";
 import { absoluteLocaleUrl, localizedAlternates } from "@/lib/i18n/urls";
 import { buildMarketingMetadata } from "@/lib/seo/metadata";
+import { RelatedTools } from "@/components/seo/related-tools";
+import { relatedTools } from "@/config/related-tools";
 
 interface AiParodySongGeneratorPageProps {
   params: Promise<{ locale: Locale }>;
@@ -273,6 +275,14 @@ export default async function AiParodySongGeneratorPage({
             </div>
           </div>
         </section>
+
+        <RelatedTools
+          items={relatedTools.filter(
+            (tool) => tool.href !== SEO_TOOL_PAGE_PATHS.aiParodySongGenerator,
+          )}
+          commercialNote="Need to use your songs in commercial projects?"
+          commercialHref={SEO_TOOL_PAGE_PATHS.royaltyFreeAiMusicGenerator}
+        />
       </div>
     </>
   );

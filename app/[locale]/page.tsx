@@ -39,6 +39,8 @@ import { absoluteLocaleUrl, localizedAlternates } from "@/lib/i18n/urls";
 import { defaultLocale, locales, type Locale } from "@/i18n/routing";
 import { buildMarketingMetadata } from "@/lib/seo/metadata";
 import { createServiceRoleClient } from "@/utils/supabase/service-role";
+import { RelatedTools } from "@/components/seo/related-tools";
+import { relatedTools } from "@/config/related-tools";
 
 interface HomePageProps {
   params: Promise<{ locale: Locale }>;
@@ -768,6 +770,8 @@ export default async function Home({ params }: HomePageProps) {
           </div>
         </div>
       </section>
+
+      <RelatedTools items={relatedTools} />
     </div>
   );
 }

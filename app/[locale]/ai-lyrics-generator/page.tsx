@@ -6,6 +6,8 @@ import { SEO_TOOL_PAGE_PATHS } from "@/config/seo-pages";
 import { absoluteLocaleUrl, localizedAlternates } from "@/lib/i18n/urls";
 import { buildMarketingMetadata } from "@/lib/seo/metadata";
 import { locales, type Locale } from "@/i18n/routing";
+import { RelatedTools } from "@/components/seo/related-tools";
+import { relatedTools } from "@/config/related-tools";
 
 interface AiLyricsGeneratorPageProps {
   params: Promise<{ locale: Locale }>;
@@ -134,6 +136,14 @@ export default async function AiLyricsGeneratorPage({
         }))}
         faqTitle={t("faq.title")}
         faqs={faqs}
+      />
+      <RelatedTools
+        variant="light"
+        items={relatedTools.filter(
+          (tool) => tool.href !== SEO_TOOL_PAGE_PATHS.aiLyricsGenerator,
+        )}
+        commercialNote="Need to use your songs in commercial projects?"
+        commercialHref={SEO_TOOL_PAGE_PATHS.royaltyFreeAiMusicGenerator}
       />
     </>
   );

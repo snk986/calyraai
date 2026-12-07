@@ -12,6 +12,8 @@ import type { PlanTier } from "@/types/subscriptions";
 import { buildMarketingMetadata } from "@/lib/seo/metadata";
 import { computeYearlyDiscountPercent } from "@/lib/pricing/preview";
 import { trackServerUserEvent } from "@/lib/analytics/user-events-server";
+import { RelatedTools } from "@/components/seo/related-tools";
+import { relatedTools } from "@/config/related-tools";
 
 interface PricingPageProps {
   params: Promise<{ locale: Locale }>;
@@ -355,6 +357,8 @@ export default async function PricingPage({ params }: PricingPageProps) {
           </div>
         </div>
       </section>
+
+      <RelatedTools variant="light" items={relatedTools} />
     </div>
   );
 }
