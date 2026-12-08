@@ -1,4 +1,4 @@
-import { defaultLocale, type Locale } from "@/i18n/routing";
+import { defaultLocale, locales, type Locale } from "@/i18n/routing";
 
 /**
  * 页面索引能力配置（任务 D2）
@@ -94,19 +94,10 @@ export function robotsForPage(
 }
 
 /**
- * 返回需要写 hreflang 的 locale 列表（en 恒包含，pt/es 仅在可索引时包含）。
- * noindex 的页面（ja/ko，以及 es 下未放开的页面）不写 hreflang。
+ * 返回需要写 hreflang 的 locale 列表。
+ * 只包含 isLocalePageIndexable 为 true 的语言版本；noindex 的版本
+ * 不会出现在任何页面的 hreflang 里。en（defaultLocale）恒可索引，恒包含。
  */
 export function hreflangLocalesForPage(pageKey: SeoPageKey): Locale[] {
-  const locales: Locale[] = [defaultLocale];
-
-  if (isLocalePageIndexable("pt", pageKey)) {
-    locales.push("pt");
-  }
-
-  if (isLocalePageIndexable("es", pageKey)) {
-    locales.push("es");
-  }
-
-  return locales;
+  return locales.filter((locale) => isLocalePageIndexable(locale, pageKey));
 }

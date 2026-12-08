@@ -251,7 +251,7 @@ export const blogArticles: BlogArticle[] = [
     category: "AI Music",
     tags: ["AI Music", "Free AI Music Generator", "Tutorial"],
     targetKeyword: "free AI music generator",
-    targetUrl: "/free-ai-music-generator",
+    targetUrl: "/ai-song-maker",
     intro: [
       "You can make music with AI in 2026 without buying a microphone, installing a digital audio workstation, or learning music theory first. That does not mean every free tool gives you the same quality, rights, or control. It means you can start with a clear idea, test a few drafts, and learn what makes a prompt turn into a listenable song.",
       "This guide shows you how to use a free AI music generator in a practical way. You will compare tool types, write a simple prompt, generate a first version, revise it, and decide what to do before you publish. If you want to hear the workflow while you read, you can [Create your first song for free](/ai-song-maker) and come back to refine the result.",
@@ -426,7 +426,7 @@ export const blogArticles: BlogArticle[] = [
     relatedLinks: [
       {
         label: "Free AI Music Generator",
-        href: "/free-ai-music-generator",
+        href: "/ai-song-maker",
         description:
           "Start from a prompt and create early music drafts without a complex setup.",
       },
