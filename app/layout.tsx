@@ -3,6 +3,8 @@ import { GoogleAnalytics } from "@/components/analytics/google-analytics";
 import { Clarity } from "@/components/analytics/clarity";
 import { Toaster } from "@/components/ui/toaster";
 import { baseUrl } from "@/lib/i18n/urls";
+import { headers } from "next/headers";
+import { defaultLocale, locales, type Locale } from "@/i18n/routing";
 import "./globals.css";
 
 export const metadata = {
@@ -19,13 +21,19 @@ export const metadata = {
   },
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
+  const headersList = await headers();
+  const localeHeader = headersList.get("x-next-intl-locale");
+  const lang: Locale = locales.includes(localeHeader as Locale)
+    ? (localeHeader as Locale)
+    : defaultLocale;
+
   return (
-    <html lang="en" className="dark" suppressHydrationWarning>
+    <html lang={lang} className="dark" suppressHydrationWarning>
       <body className="bg-background text-foreground" suppressHydrationWarning>
         <div className="relative min-h-screen flex flex-col">{children}</div>
         <Toaster />
