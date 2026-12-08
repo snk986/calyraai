@@ -52,7 +52,9 @@ const MARKETING_PAGE_KEYS: ReadonlySet<SeoPageKey> = new Set<SeoPageKey>([
 ]);
 
 /**
- * es 下可索引的页面：首页、pricing，以及已完成西语化（无英文残留）的 4 个工具页。
+ * es 下可索引的页面：首页、pricing，以及已完成西语化（无英文残留）的工具页。
+ * 注意：royaltyFreeAiMusicGenerator、freeAiLyricsGenerator 是硬编码英文页面，
+ * es 版内容仍为英文，不在可索引列表。
  */
 const ES_INDEXABLE_PAGE_KEYS: ReadonlySet<SeoPageKey> = new Set<SeoPageKey>([
   "home",
@@ -61,6 +63,9 @@ const ES_INDEXABLE_PAGE_KEYS: ReadonlySet<SeoPageKey> = new Set<SeoPageKey>([
   "aiRapGenerator",
   "rapLyricsGenerator",
   "aiParodySongGenerator",
+  "aiBirthdaySongGenerator",
+  "aiSongMaker",
+  "aiLyricsGenerator",
 ]);
 
 export function isLocalePageIndexable(
