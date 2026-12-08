@@ -144,9 +144,10 @@ export async function generateMetadata({
     description: t("description"),
     url,
     locale,
+    pageKey: "home",
     alternates: {
       canonical: url,
-      languages: localizedAlternates(),
+      languages: localizedAlternates("", "home", locale),
     },
   });
 }

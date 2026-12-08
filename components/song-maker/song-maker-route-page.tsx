@@ -116,9 +116,10 @@ export async function buildSongMakerMetadata({
     description: t("description"),
     url,
     locale,
+    pageKey: routeKey,
     alternates: {
       canonical: url,
-      languages: localizedAlternates(pagePath),
+      languages: localizedAlternates(pagePath, routeKey, locale),
     },
   });
 }

@@ -44,9 +44,10 @@ export async function generateMetadata({
     description: pageDescription,
     url: absoluteLocaleUrl(locale, pagePath),
     locale,
+    pageKey: "freeAiLyricsGenerator",
     alternates: {
       canonical: absoluteLocaleUrl(locale, pagePath),
-      languages: localizedAlternates(pagePath),
+      languages: localizedAlternates(pagePath, "freeAiLyricsGenerator", locale),
     },
   });
 }

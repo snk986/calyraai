@@ -2,6 +2,10 @@ import type { MetadataRoute } from "next";
 import { blogArticles } from "@/config/blog-articles";
 import { SEO_TOOL_PAGE_KEYS, SEO_TOOL_PAGE_PATHS } from "@/config/seo-pages";
 import { absoluteLocaleUrl, baseUrl, seoLocales } from "@/lib/i18n/urls";
+import {
+  hreflangLocalesForPage,
+  type SeoPageKey,
+} from "@/config/i18n-indexability";
 import { createServiceRoleClient } from "@/utils/supabase/service-role";
 
 export const dynamic = "force-dynamic";
@@ -15,8 +19,10 @@ type SitemapSongRow = {
   total_score: number | null;
 };
 
-function localizedEntries(path: string, priority: number) {
-  return seoLocales.map((locale) => ({
+function localizedEntries(path: string, priority: number, pageKey: SeoPageKey) {
+  const locales = hreflangLocalesForPage(pageKey);
+
+  return locales.map((locale) => ({
     url: absoluteLocaleUrl(locale, path),
     lastModified: new Date(),
     changeFrequency: "weekly" as const,
@@ -74,13 +80,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   );
 
   return [
-    ...localizedEntries("/", 1),
-    ...localizedEntries("/about", 0.75),
+    ...localizedEntries("/", 1, "home"),
+    ...localizedEntries("/about", 0.75, "about"),
     ...SEO_TOOL_PAGE_KEYS.flatMap((key) =>
-      localizedEntries(SEO_TOOL_PAGE_PATHS[key], 0.9),
+      localizedEntries(SEO_TOOL_PAGE_PATHS[key], 0.9, key as SeoPageKey),
     ),
-    ...localizedEntries("/free-ai-lyrics-generator", 0.9),
-    ...localizedEntries("/pricing", 0.85),
+    ...localizedEntries("/free-ai-lyrics-generator", 0.9, "freeAiLyricsGenerator"),
+    ...localizedEntries("/pricing", 0.85, "pricing"),
     blogEntry("/blog", latestBlogDate, 0.75),
     ...blogArticles.map((article) =>
       blogEntry(

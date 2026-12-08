@@ -30,9 +30,10 @@ export async function generateMetadata({
     description: t("description"),
     url,
     locale,
+    pageKey,
     alternates: {
       canonical: url,
-      languages: localizedAlternates(pagePath),
+      languages: localizedAlternates(pagePath, pageKey, locale),
     },
   });
 }

@@ -31,9 +31,10 @@ export async function generateMetadata({
     description: t("description"),
     url,
     locale,
+    pageKey: "aiBirthdaySongGenerator",
     alternates: {
       canonical: url,
-      languages: localizedAlternates(pagePath),
+      languages: localizedAlternates(pagePath, "aiBirthdaySongGenerator", locale),
     },
   });
 }

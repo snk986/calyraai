@@ -146,9 +146,10 @@ export async function generateMetadata({
     description: pageDescription,
     url,
     locale,
+    pageKey: "royaltyFreeAiMusicGenerator",
     alternates: {
       canonical: url,
-      languages: localizedAlternates(pagePath),
+      languages: localizedAlternates(pagePath, "royaltyFreeAiMusicGenerator", locale),
     },
   });
 }
