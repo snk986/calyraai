@@ -6,16 +6,11 @@ import { defaultLocale, type Locale } from "@/i18n/routing";
  * 规则：
  * - en：全部可索引
  * - pt：营销页（首页、pricing、所有工具页）全部可索引
- * - es/ja/ko：默认 noindex,follow，只有翻译完整度（与英文相同字符串占比）
- *   低于 10% 的页面才放开索引
+ * - es：目前只放开首页和 pricing；其余（含 4 个整页英文的工具页
+ *   christmas/rap/rapLyrics/parody）默认 noindex,follow
+ * - ja/ko：默认 noindex,follow
  *
- * pageKey 与 messages 里的翻译 namespace 对应，翻译完整度来自 D1 审计：
- *  - 首页 home: es/ja/ko 约 41% 未翻译 → noindex
- *  - pricing: 约 12.7% 未翻译 → noindex
- *  - aiRapGenerator / rapLyricsGenerator / aiParodySongGenerator /
- *    christmasSongGenerator: 100% 未翻译 → noindex
- *  - aiSongMaker / aiTextToSong / aiLyricsToSong / aiLyricsGenerator: 0% → 放开
- *  - aiBirthdaySongGenerator: 约 5.3% → 放开
+ * pageKey 与 messages 里的翻译 namespace 对应。
  */
 
 export type SeoPageKey =
@@ -57,15 +52,11 @@ const MARKETING_PAGE_KEYS: ReadonlySet<SeoPageKey> = new Set<SeoPageKey>([
 ]);
 
 /**
- * es/ja/ko 下翻译完整度 < 10% 的页面（D1 审计结果），这些页面才放开索引。
+ * es 下可索引的页面：目前只放开首页和 pricing。
  */
-const WELL_TRANSLATED_PAGE_KEYS: ReadonlySet<SeoPageKey> = new Set<SeoPageKey>([
-  "aiSongMaker",
-  "aiTextToSong",
-  "aiLyricsToSong",
-  "aiLyricsGenerator",
-  "aiBirthdaySongGenerator",
-  "about",
+const ES_INDEXABLE_PAGE_KEYS: ReadonlySet<SeoPageKey> = new Set<SeoPageKey>([
+  "home",
+  "pricing",
 ]);
 
 export function isLocalePageIndexable(
@@ -80,8 +71,12 @@ export function isLocalePageIndexable(
     return MARKETING_PAGE_KEYS.has(pageKey);
   }
 
-  // es / ja / ko（以及 zh-CN）：默认 noindex，只有翻译完整的页面放开
-  return WELL_TRANSLATED_PAGE_KEYS.has(pageKey);
+  if (locale === "es") {
+    return ES_INDEXABLE_PAGE_KEYS.has(pageKey);
+  }
+
+  // ja / ko（以及 zh-CN）：默认 noindex
+  return false;
 }
 
 export function robotsForPage(
@@ -95,14 +90,18 @@ export function robotsForPage(
 }
 
 /**
- * 返回需要写 hreflang 的 locale 列表（en 恒包含，pt 仅在可索引时包含）。
- * noindex 的页面（es/ja/ko）不写 hreflang。
+ * 返回需要写 hreflang 的 locale 列表（en 恒包含，pt/es 仅在可索引时包含）。
+ * noindex 的页面（ja/ko，以及 es 下未放开的页面）不写 hreflang。
  */
 export function hreflangLocalesForPage(pageKey: SeoPageKey): Locale[] {
   const locales: Locale[] = [defaultLocale];
 
   if (isLocalePageIndexable("pt", pageKey)) {
     locales.push("pt");
+  }
+
+  if (isLocalePageIndexable("es", pageKey)) {
+    locales.push("es");
   }
 
   return locales;

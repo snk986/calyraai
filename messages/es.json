@@ -43,10 +43,10 @@
     "aiBirthdaySongGenerator": "Generador de cumpleaños con IA",
     "aiSongMaker": "Creador de canciones con IA",
     "worldCupSongGenerator": "Generador de canciones del Mundial",
-    "christmasSongGenerator": "Christmas Song Generator",
-    "aiRapGenerator": "AI Rap Generator",
-    "rapLyricsGenerator": "Rap Lyrics Generator",
-    "aiParodySongGenerator": "AI Parody Song Generator"
+    "christmasSongGenerator": "Generador de Canciones de Navidad",
+    "aiRapGenerator": "Generador de Rap con IA",
+    "rapLyricsGenerator": "Generador de Letras de Rap",
+    "aiParodySongGenerator": "Generador de Canciones de Parodia con IA"
   },
   "home": {
     "seo": {
@@ -75,7 +75,7 @@
       "vocals": "Voces + instrumentos",
       "prompt": "Indicación a canción",
       "lyrics": "Letra a canción",
-      "free": "3 free songs to start"
+      "free": "3 canciones gratis para empezar"
     },
     "player": {
       "badge": "Reproduciendo - Himno pop con IA",
@@ -126,8 +126,8 @@
         "description": "Genera openings de anime, rock J-pop e ideas de estribillos brillantes."
       },
       "christmas": {
-        "title": "Christmas Song Generator",
-        "description": "Make a personalized holiday song with a name and a festive style."
+        "title": "Generador de Canciones de Navidad",
+        "description": "Crea una canción navideña personalizada con un nombre y un estilo festivo."
       }
     },
     "templates": {
@@ -170,12 +170,12 @@
         "social": "Redes sociales"
       },
       "bullets": {
-        "download": "Paid users can download songs and use them commercially, subject to our Terms and plan limits.",
-        "free": "Free or trial generations may have different rights and limits. Check the latest terms before using them in paid media.",
-        "record": "Keep a record of your account, plan, song page, and download for each track you publish.",
-        "responsible": "You are responsible for your prompts and inputs and for following platform rules."
+        "download": "Los usuarios de planes pagos pueden descargar canciones y usarlas comercialmente, según nuestros Términos y los límites del plan.",
+        "free": "Las generaciones gratuitas o de prueba pueden tener derechos y límites diferentes. Revisa los términos vigentes antes de usarlas en medios pagos.",
+        "record": "Guarda un registro de tu cuenta, plan, página de la canción y descarga de cada pista que publiques.",
+        "responsible": "Eres responsable de tus instrucciones y entradas, y de cumplir las reglas de la plataforma."
       },
-      "termsCta": "Terms"
+      "termsCta": "Términos"
     },
     "howItWorks": {
       "eyebrow": "Cómo funciona",
@@ -184,15 +184,15 @@
     "steps": {
       "idea": {
         "title": "Elige Texto a canción o Letra a canción",
-        "description": "Use Text to Song when you have an idea, mood, or story. Use Lyrics to Song when you already have words."
+        "description": "Usa Texto a Canción cuando tengas una idea, un estado de ánimo o una historia. Usa Letra a Canción cuando ya tengas las palabras."
       },
       "generate": {
         "title": "Elige un estilo musical",
-        "description": "Choose a genre such as Pop, Rap, Rock, EDM, Lo-fi, or Anime, then pick a male or female vocal and add details like tempo and instruments."
+        "description": "Elige un género como Pop, Rap, Rock, EDM, Lo-fi o Anime, y luego selecciona una voz masculina o femenina y agrega detalles como tempo e instrumentos."
       },
       "download": {
         "title": "Genera y descarga tu canción con IA",
-        "description": "Generate and listen to your song. Save the one you like, publish a share page, or download it on a paid plan."
+        "description": "Genera y escucha tu canción. Guarda la que te guste, publica una página para compartir o descárgala con un plan pago."
       }
     },
     "benefits": {
@@ -227,27 +227,27 @@
       }
     },
     "pricingPreview": {
-      "eyebrow": "Pricing",
-      "title": "Start Free, Upgrade When You Need More Songs",
-      "subtitle": "Try Calyra AI for free. Upgrade to Basic for 30 songs/month or Pro for 100 songs/month. One-time credit packs are also available.",
-      "primaryCta": "Start Creating Free",
-      "secondaryCta": "View Full Pricing",
-      "monthly": "Monthly",
-      "yearly": "Yearly",
-      "savePrefix": "Save",
-      "perSong": "per song:",
-      "perMonth": "songs/month",
-      "perYear": "songs/year",
-      "bestValue": "Best value",
-      "creditPacksLabel": "Need a one-time top-up?",
-      "creditPacksLink": "See credit packs on the pricing page",
-      "trustLine": "Refunds available for unused credits within 7 days of purchase.",
-      "refundLink": "Refund Policy",
-      "termsLink": "Terms",
-      "freeFeaturesLabel": "Free",
+      "eyebrow": "Precios",
+      "title": "Empieza gratis y mejora cuando necesites más canciones",
+      "subtitle": "Prueba Calyra AI gratis. Mejora a Basic para 30 canciones/mes o a Pro para 100 canciones/mes. También hay paquetes de créditos de una sola compra.",
+      "primaryCta": "Empieza a crear gratis",
+      "secondaryCta": "Ver precios completos",
+      "monthly": "Mensual",
+      "yearly": "Anual",
+      "savePrefix": "Ahorra",
+      "perSong": "por canción:",
+      "perMonth": "canciones/mes",
+      "perYear": "canciones/año",
+      "bestValue": "Mejor relación calidad-precio",
+      "creditPacksLabel": "¿Necesitas una recarga única?",
+      "creditPacksLink": "Consulta los paquetes de créditos en la página de precios",
+      "trustLine": "Reembolsos disponibles para créditos no usados dentro de los 7 días posteriores a la compra.",
+      "refundLink": "Política de reembolsos",
+      "termsLink": "Términos",
+      "freeFeaturesLabel": "Gratis",
       "plans": {
         "free": {
-          "title": "Free"
+          "title": "Gratis"
         },
         "basic": {
           "title": "Basic"
@@ -257,15 +257,15 @@
         }
       },
       "features": {
-        "download": "MP3 download",
-        "commercial": "Commercial use",
-        "storage": "Permanent storage",
-        "priority": "Priority generation",
-        "freeSongs": "3 free songs to start",
-        "freeLyrics": "Lyrics + audio generation",
-        "freeStorage": "Songs kept for 30 days"
+        "download": "Descarga en MP3",
+        "commercial": "Uso comercial",
+        "storage": "Almacenamiento permanente",
+        "priority": "Generación prioritaria",
+        "freeSongs": "3 canciones gratis para empezar",
+        "freeLyrics": "Generación de letras + audio",
+        "freeStorage": "Canciones guardadas por 30 días"
       },
-      "songsUnit": "songs"
+      "songsUnit": "canciones"
     },
     "faq": {
       "eyebrow": "Preguntas frecuentes",
@@ -275,7 +275,7 @@
       "q2": "¿Calyra AI es un generador de música con IA gratis?",
       "a2": "Calyra AI puede ofrecer acceso gratuito o de prueba cuando esté disponible, para que pruebes ideas de canciones antes de mejorar el plan. Los planes de pago desbloquean más generación, descargas y opciones de uso comercial.",
       "q3": "¿Puedo usar comercialmente canciones generadas con IA?",
-      "a3": "Most songs are typically ready in about 1-3 minutes, though it can take longer during busy periods. You can keep the tab open or come back to your dashboard to check the status.",
+      "a3": "La mayoría de las canciones suelen estar listas en unos 1 a 3 minutos, aunque puede tardar más en períodos de mucha demanda. Puedes mantener la pestaña abierta o volver a tu panel para revisar el estado.",
       "q4": "¿Cuál es la diferencia entre Texto a canción y Letra a canción?",
       "a4": "Texto a canción empieza desde una idea, prompt, emoción o historia. Letra a canción empieza desde letras que ya tienes y ayuda a convertirlas en una canción con dirección de estilo y arreglo.",
       "q5": "¿Puedo crear canciones con voces?",
@@ -284,63 +284,63 @@
       "a6": "Sí. Puedes crear música con IA para YouTube, música con IA para TikTok, podcasts, videos cortos, redes sociales y otros proyectos de creadores.",
       "q7": "¿Calyra AI es un creador de canciones con IA o un generador de música con IA?",
       "a7": "Calyra AI puede describirse como ambas cosas: un creador de canciones con IA y un generador de música con IA, porque ayuda a crear canciones completas desde texto, letras y estilos.",
-      "q8": "Can I make songs with vocals and instruments?",
-      "a8": "Yes. Generated songs include vocals and instruments, and you can guide the vocal type, instruments, mood, and style in the prompt.",
-      "q9": "What should I put in a prompt?",
-      "a9": "Include the mood, genre, vocal type, and where you will use the song. For example: \"An upbeat pop intro for a travel vlog, female vocal, bright chorus, 15-second hook.\"",
-      "q10": "How long are my songs stored?",
-      "a10": "Free-account songs are stored for 30 days. Songs generated on an active Basic or Pro subscription are kept long-term.",
-      "q11": "Can two AI songs sound similar?",
-      "a11": "Yes, similar prompts and styles can produce similar-sounding results. To get more distinctive tracks, vary your prompt, genre, vocal type, and instruments between generations.",
-      "q12": "What file format and length do I get?",
-      "a12": "Paid plans download songs as MP3 files, typically around 2-3 minutes long. Exact length varies depending on your prompt and style."
+      "q8": "¿Puedo hacer canciones con voces e instrumentos?",
+      "a8": "Sí. Las canciones generadas incluyen voces e instrumentos, y puedes guiar el tipo de voz, los instrumentos, el estado de ánimo y el estilo en la instrucción.",
+      "q9": "¿Qué debo poner en una instrucción?",
+      "a9": "Incluye el estado de ánimo, el género, el tipo de voz y dónde usarás la canción. Por ejemplo: \"Un intro pop animado para un vlog de viajes, voz femenina, coro brillante, gancho de 15 segundos\".",
+      "q10": "¿Cuánto tiempo se guardan mis canciones?",
+      "a10": "Las canciones de cuentas gratuitas se guardan por 30 días. Las canciones generadas con una suscripción Basic o Pro activa se conservan a largo plazo.",
+      "q11": "¿Dos canciones con IA pueden sonar parecidas?",
+      "a11": "Sí, instrucciones y estilos similares pueden producir resultados parecidos. Para obtener pistas más distintivas, varía tu instrucción, género, tipo de voz e instrumentos entre generaciones.",
+      "q12": "¿Qué formato de archivo y duración recibo?",
+      "a12": "Los planes pagos descargan las canciones como archivos MP3, normalmente de 2 a 3 minutos de duración. La duración exacta varía según tu instrucción y estilo."
     },
     "whyChoose": {
-      "eyebrow": "Why Choose Calyra",
-      "title": "Why Choose Calyra AI Song Maker",
-      "intro": "From a rough idea to a finished track, Calyra keeps the workflow simple.",
+      "eyebrow": "Por qué elegir Calyra",
+      "title": "Por qué elegir Calyra AI Song Maker",
+      "intro": "De una idea inicial a una pista terminada, Calyra mantiene el flujo de trabajo simple.",
       "cards": {
         "start": {
-          "title": "Start from text or lyrics",
-          "description": "Describe a mood, scene, or story with Text to Song, or paste finished lyrics into Lyrics to Song. Either way you get an original track with vocals and instruments."
+          "title": "Empieza desde texto o letras",
+          "description": "Describe un estado de ánimo, una escena o una historia con Texto a Canción, o pega letras terminadas en Letra a Canción. De cualquier forma obtienes una pista original con voces e instrumentos."
         },
         "direct": {
-          "title": "Direct the sound",
-          "description": "Set the genre, mood, vocal character, and instruments, then add a title. Clear style cues help the result match your project."
+          "title": "Dirige el sonido",
+          "description": "Define el género, el estado de ánimo, el carácter vocal y los instrumentos, y agrega un título. Las pistas de estilo claras ayudan a que el resultado encaje con tu proyecto."
         },
         "keep": {
-          "title": "Keep every track",
-          "description": "Generated songs are saved to your account with cover art and a public song page you can share. Paid users can download them."
+          "title": "Conserva cada pista",
+          "description": "Las canciones generadas se guardan en tu cuenta con una portada y una página pública que puedes compartir. Los usuarios de planes pagos pueden descargarlas."
         }
       },
-      "linkLabel": "Learn about Calyra"
+      "linkLabel": "Conoce Calyra"
     },
     "scenarios": {
-      "eyebrow": "Use Cases",
-      "title": "AI Music for YouTube, TikTok, Podcasts and Games",
+      "eyebrow": "Casos de uso",
+      "title": "Música con IA para YouTube, TikTok, podcasts y videojuegos",
       "cards": {
         "youtube": {
-          "title": "YouTube videos",
-          "description": "Intros, transitions, end-screen music, and background tracks that match your channel instead of the same library tracks everyone uses."
+          "title": "Videos de YouTube",
+          "description": "Intros, transiciones, música de pantalla final y pistas de fondo que encajan con tu canal, en lugar de las mismas pistas de librería que usa todo el mundo."
         },
         "tiktok": {
-          "title": "TikTok, Shorts and Reels",
-          "description": "Short hooks with strong rhythm for quick edits and repeat viewing."
+          "title": "TikTok, Shorts y Reels",
+          "description": "Ganchos cortos con ritmo fuerte para ediciones rápidas y visualizaciones repetidas."
         },
         "podcast": {
           "title": "Podcasts",
-          "description": "Openers, segment stingers, and sponsor transitions that make an episode feel branded."
+          "description": "Aperturas, separadores de segmento y transiciones de patrocinio que hacen que un episodio se sienta con identidad propia."
         },
         "games": {
-          "title": "Games and streams",
-          "description": "Test sound directions and theme songs before committing a bigger budget."
+          "title": "Videojuegos y transmisiones",
+          "description": "Prueba direcciones de sonido y canciones temáticas antes de comprometer un presupuesto mayor."
         },
         "ads": {
-          "title": "Ads and social media",
-          "description": "Short jingles and background music for campaigns and social content."
+          "title": "Anuncios y redes sociales",
+          "description": "Jingles cortos y música de fondo para campañas y contenido social."
         }
       },
-      "linkLabel": "View creator pricing"
+      "linkLabel": "Ver precios para creadores"
     }
   },
   "create": {
@@ -407,7 +407,7 @@
       "untitledSong": "Canción sin título",
       "durationMeta": "{duration}",
       "versionDurationMeta": "{version} - {duration}",
-      "versionB": "Version B",
+      "versionB": "Versión B",
       "playSong": "Reproducir canción",
       "pauseSong": "Pausar canción",
       "likeSong": "Me gusta",
@@ -763,22 +763,22 @@
     "faq": {
       "title": "Preguntas frecuentes",
       "q1": "Cuantos creditos cuesta generar canciones? Vale la pena?",
-      "a1": "Each song costs 100 credits. You can generate additional songs to explore different styles or refine your result.",
+      "a1": "Cada canción cuesta 100 créditos. Puedes generar canciones adicionales para explorar diferentes estilos o refinar tu resultado.",
       "q2": "Es seguro pagar? Me preocupa el riesgo de pago.",
       "a2": "Totalmente. Usamos canales de pago principales con cifrado de nivel bancario y controles de riesgo. Tus datos de pago se procesan directamente en la plataforma de pago y no podemos ver ni guardar tu informacion completa de pago.",
       "q3": "Como funciona la suscripcion? Se renueva automaticamente?",
       "a3": "Tenemos dos planes: Basic y Pro, con pago mensual o anual. El plan mensual se renueva cada mes, el anual cada ano, y el primer cobro se realiza el dia de la compra.",
       "q4": "Que derechos de uso/comerciales obtengo al suscribirme?",
-      "a4": "Paid users can download generated songs and use them commercially for creator and business projects, within the rights described in our Terms of Service.",
-      "q5": "How many free songs can I make?",
-      "a5": "Every new account starts with 300 free credits, enough for 3 complete songs at 100 credits each. There is no daily free limit; once those credits are used, you can buy a credit pack or subscribe.",
+      "a4": "Los usuarios de planes pagos pueden descargar las canciones generadas y usarlas comercialmente para proyectos de creadores y de negocio, dentro de los derechos descritos en nuestros Términos de Servicio.",
+      "q5": "¿Cuántas canciones gratis puedo hacer?",
+      "a5": "Cada cuenta nueva empieza con 300 créditos gratis, suficientes para 3 canciones completas a 100 créditos cada una. No hay un límite gratis diario; una vez usados esos créditos, puedes comprar un paquete de créditos o suscribirte.",
       "q6": "Cuanto tiempo se guardan las canciones? Se borran?",
       "a6": "Regla actual: las canciones de usuarios gratuitos se guardan 30 dias. Las canciones generadas durante una suscripcion Basic o Pro activa se conservan a largo plazo. Si necesitas archivo de largo plazo, te conviene un plan superior."
     },
     "subscribeNowCancelAnytime": "Suscribete ahora - cancela en cualquier momento.",
     "songsUnit": "canciones",
     "popularPack": "Más popular",
-    "savePrefix": "Save"
+    "savePrefix": "Ahorra"
   },
   "email": {
     "recall": {
@@ -1436,8 +1436,8 @@
         }
       },
       "related": {
-        "title": "Keep exploring",
-        "christmas": "Christmas Song Generator"
+        "title": "Sigue explorando",
+        "christmas": "Generador de Canciones de Navidad"
       }
     },
     "aiLyricsGenerator": {
@@ -1535,454 +1535,454 @@
     },
     "christmasSongGenerator": {
       "seo": {
-        "title": "Christmas Song Generator: Custom Holiday Songs | Calyra AI",
-        "description": "Create custom Christmas songs with names and personal holiday wishes. Make original holiday music for gifts, cards, and videos."
+        "title": "Generador de Canciones de Navidad: Canciones navideñas personalizadas | Calyra AI",
+        "description": "Crea canciones de Navidad personalizadas con nombres y deseos navideños propios. Haz música navideña original para regalos, tarjetas y videos."
       },
       "hero": {
-        "eyebrow": "Christmas Song Generator",
-        "title": "Christmas Song Generator",
-        "description": "Make a personalized Christmas song with a name, a warm holiday message, and a style you pick. Use it for gifts, family cards, video soundtracks, or a surprise for someone you care about. Start with a name and a holiday mood, and Calyra AI prepares an original holiday song with vocals and instruments."
+        "eyebrow": "Generador de Canciones de Navidad",
+        "title": "Generador de Canciones de Navidad",
+        "description": "Crea una canción de Navidad personalizada con un nombre, un mensaje navideño cálido y un estilo que elijas. Úsala para regalos, tarjetas familiares, bandas sonoras de video o para sorprender a alguien que te importa. Empieza con un nombre y un ambiente navideño, y Calyra AI prepara una canción navideña original con voces e instrumentos."
       },
       "cta": {
-        "secondary": "Try AI Song Maker"
+        "secondary": "Prueba AI Song Maker"
       },
       "form": {
-        "badge": "Christmas song setup",
-        "name": "Name",
+        "badge": "Configuración de canción navideña",
+        "name": "Nombre",
         "namePlaceholder": "Alex",
-        "recipient": "Who is it for?",
-        "message": "Holiday message",
-        "messagePlaceholder": "Add a memory, a wish, or a detail about the season to make it personal.",
-        "style": "Music style",
-        "styleDefault": "Warm holiday pop, bells, clear vocal, memorable chorus",
-        "submit": "Create Christmas Song",
-        "exampleLabel": "Try an example idea:",
+        "recipient": "¿Para quién es?",
+        "message": "Mensaje navideño",
+        "messagePlaceholder": "Agrega un recuerdo, un deseo o un detalle de la temporada para que sea personal.",
+        "style": "Estilo musical",
+        "styleDefault": "Pop navideño cálido, campanas, voz clara, coro memorable",
+        "submit": "Crear canción de Navidad",
+        "exampleLabel": "Prueba una idea de ejemplo:",
         "options": {
-          "family": "Family",
-          "partner": "Partner",
-          "friend": "Friend",
-          "child": "Child",
-          "coworker": "Coworker",
-          "classic": "Classic carol",
-          "pop": "Upbeat pop",
-          "jazz": "Warm jazz",
-          "lofi": "Cozy lo-fi",
-          "kids": "Children's song"
+          "family": "Familia",
+          "partner": "Pareja",
+          "friend": "Amigo/a",
+          "child": "Hijo/a",
+          "coworker": "Compañero/a de trabajo",
+          "classic": "Villancico clásico",
+          "pop": "Pop animado",
+          "jazz": "Jazz cálido",
+          "lofi": "Lo-fi acogedor",
+          "kids": "Canción infantil"
         }
       },
       "examples": {
         "gift": {
-          "label": "A gift song",
-          "prompt": "A cozy Christmas gift song with warm wishes, a soft bell intro, and a heartfelt chorus that mentions the name naturally."
+          "label": "Una canción de regalo",
+          "prompt": "Una acogedora canción navideña de regalo con deseos cálidos, una introducción suave de campanas y un coro emotivo que menciona el nombre de forma natural."
         },
         "card": {
-          "label": "Family card soundtrack",
-          "prompt": "A gentle holiday song for a family greeting card video, warm piano, light sleigh bells, and a message about togetherness."
+          "label": "Banda sonora de tarjeta familiar",
+          "prompt": "Una canción navideña suave para un video de tarjeta familiar, piano cálido, campanas ligeras y un mensaje de unión."
         },
         "kids": {
-          "label": "A song for a child",
-          "prompt": "A playful children's Christmas song with a bright melody, simple lyrics about snow and gifts, and a cheerful sing-along chorus."
+          "label": "Una canción para un niño o niña",
+          "prompt": "Una canción navideña infantil divertida con una melodía brillante, letras simples sobre la nieve y los regalos, y un coro alegre para cantar."
         }
       },
       "benefits": {
-        "title": "Write a Better Christmas Song Than a Generic Greeting",
-        "description": "A name and a real message turn a stock holiday tune into something made for one person. Use these directions to get the tone and details right.",
+        "title": "Escribe una canción de Navidad mejor que un saludo genérico",
+        "description": "Un nombre y un mensaje real convierten una melodía navideña genérica en algo hecho para una sola persona. Usa estas pautas para acertar con el tono y los detalles.",
         "items": {
           "name": {
-            "title": "Put the name in the chorus",
-            "description": "Add the person's name so the lyrics address them directly, the way a personal card or gift message would."
+            "title": "Pon el nombre en el coro",
+            "description": "Agrega el nombre de la persona para que la letra se dirija directamente a ella, como lo haría una tarjeta o un mensaje de regalo personal."
           },
           "style": {
-            "title": "Pick a holiday style",
-            "description": "Choose a classic carol feel, upbeat pop, warm jazz, cozy lo-fi, or a bright children's song, then adjust the vocal and instruments."
+            "title": "Elige un estilo navideño",
+            "description": "Elige un estilo de villancico clásico, pop animado, jazz cálido, lo-fi acogedor o una canción infantil alegre, y luego ajusta la voz y los instrumentos."
           },
           "scene": {
-            "title": "Describe the moment",
-            "description": "Mention the scene, whether it is a gift opening, a family gathering, a holiday card, or a video, so the song fits where it will be used."
+            "title": "Describe el momento",
+            "description": "Menciona la escena, ya sea abrir un regalo, una reunión familiar, una tarjeta navideña o un video, para que la canción encaje donde se usará."
           }
         }
       },
       "steps": {
-        "title": "How to Make a Christmas Song with Calyra AI",
-        "description": "Start with a name and a holiday mood, then continue into the song generator to finish the track.",
+        "title": "Cómo hacer una canción de Navidad con Calyra AI",
+        "description": "Empieza con un nombre y un ambiente navideño, y continúa en el generador de canciones para terminar la pista.",
         "items": {
           "personalize": {
-            "title": "Add the name and message",
-            "description": "Tell Calyra AI who the song is for and add a personal holiday wish or memory so the lyrics feel made for them."
+            "title": "Agrega el nombre y el mensaje",
+            "description": "Dile a Calyra AI para quién es la canción y agrega un deseo o recuerdo navideño personal para que la letra se sienta hecha para esa persona."
           },
           "style": {
-            "title": "Choose the style and vocal",
-            "description": "Pick classic carol, pop, jazz, lo-fi, or a children's song, and set the vocal type, instruments, and tempo."
+            "title": "Elige el estilo y la voz",
+            "description": "Elige villancico clásico, pop, jazz, lo-fi o una canción infantil, y define el tipo de voz, los instrumentos y el tempo."
           },
           "generate": {
-            "title": "Generate and share",
-            "description": "Continue to the AI text to song workflow to generate the holiday track, then use it for a gift, card, or video."
+            "title": "Genera y comparte",
+            "description": "Continúa al flujo de texto a canción con IA para generar la pista navideña y luego úsala para un regalo, una tarjeta o un video."
           }
         }
       },
       "faq": {
-        "title": "Christmas Song Generator FAQ",
+        "title": "Preguntas frecuentes del Generador de Canciones de Navidad",
         "one": {
-          "question": "Can I put someone's name in a Christmas song?",
-          "answer": "Yes. Add the name and a personal message, and Calyra AI prepares lyrics that mention the name naturally, so the song works as a gift or greeting."
+          "question": "¿Puedo poner el nombre de alguien en una canción de Navidad?",
+          "answer": "Sí. Agrega el nombre y un mensaje personal, y Calyra AI prepara letras que mencionan el nombre de forma natural, para que la canción funcione como regalo o saludo."
         },
         "two": {
-          "question": "Can I choose a style like jazz or lo-fi?",
-          "answer": "Yes. You can guide the style toward a classic carol feel, upbeat pop, warm jazz, cozy lo-fi, or a bright children's song, then adjust the vocal and instruments."
+          "question": "¿Puedo elegir un estilo como jazz o lo-fi?",
+          "answer": "Sí. Puedes guiar el estilo hacia un ambiente de villancico clásico, pop animado, jazz cálido, lo-fi acogedor o una canción infantil alegre, y luego ajustar la voz y los instrumentos."
         },
         "three": {
-          "question": "Can I use the song for a family card or video?",
-          "answer": "You can create songs for holiday cards, family videos, gift messages, and social content according to your plan and Calyra AI Terms."
+          "question": "¿Puedo usar la canción para una tarjeta familiar o un video?",
+          "answer": "Puedes crear canciones para tarjetas navideñas, videos familiares, mensajes de regalo y contenido social según tu plan y los Términos de Calyra AI."
         },
         "four": {
-          "question": "Is the song original or a cover?",
-          "answer": "Calyra AI generates original lyrics and music. It does not reproduce the lyrics of existing Christmas songs, so write your own wishes and details in the prompt."
+          "question": "¿La canción es original o un cover?",
+          "answer": "Calyra AI genera letras y música originales. No reproduce las letras de canciones navideñas existentes, así que escribe tus propios deseos y detalles en la instrucción."
         },
         "five": {
-          "question": "Is it free to start?",
-          "answer": "Yes. Every new account starts with 300 free credits, enough for 3 complete songs. Downloading and commercial use require a paid plan."
+          "question": "¿Es gratis para empezar?",
+          "answer": "Sí. Cada cuenta nueva empieza con 300 créditos gratis, suficientes para 3 canciones completas. La descarga y el uso comercial requieren un plan pago."
         }
       },
       "breadcrumb": {
-        "home": "Home",
-        "current": "Christmas Song Generator"
+        "home": "Inicio",
+        "current": "Generador de Canciones de Navidad"
       },
       "related": {
-        "title": "Keep exploring",
+        "title": "Sigue explorando",
         "links": {
           "songMaker": "AI Song Maker",
-          "textToSong": "Text to Song",
-          "lyricsToSong": "Lyrics to Song",
-          "home": "Calyra AI home"
+          "textToSong": "Texto a Canción",
+          "lyricsToSong": "Letra a Canción",
+          "home": "Inicio de Calyra AI"
         }
       }
     },
     "aiRapGenerator": {
       "seo": {
-        "title": "AI Rap Generator: Create Rap Songs from Text | Calyra AI",
-        "description": "Generate original rap songs from text prompts. Set the flow, beat, and vocal style to create a complete rap track with verses and a hook."
+        "title": "Generador de Rap con IA: Crea canciones de rap a partir de texto | Calyra AI",
+        "description": "Genera canciones de rap originales a partir de instrucciones de texto. Define el flow, el ritmo y el estilo vocal para crear una pista de rap completa con versos y un gancho."
       },
       "hero": {
-        "eyebrow": "AI Rap Generator",
-        "title": "AI Rap Generator",
-        "description": "Turn a line, a mood, or a story into a complete rap song. Describe the topic, pick the energy, and set the flow and vocal character. Calyra AI prepares an original rap track with verses, a hook, and a beat that matches the direction you choose. Use it for a demo, a content video, a challenge, or just to hear your idea as a real song."
+        "eyebrow": "Generador de Rap con IA",
+        "title": "Generador de Rap con IA",
+        "description": "Convierte una frase, un estado de ánimo o una historia en una canción de rap completa. Describe el tema, elige la energía y define el flow y el carácter vocal. Calyra AI prepara una pista de rap original con versos, un gancho y un ritmo que coincide con la dirección que elijas. Úsala para una demo, un video de contenido, un reto o solo para escuchar tu idea como una canción real."
       },
       "cta": {
-        "secondary": "Try AI Song Maker"
+        "secondary": "Prueba AI Song Maker"
       },
       "form": {
-        "prompt": "Rap idea or topic",
-        "placeholder": "Describe the topic, mood, and delivery. For example: a confident boom-bap track about chasing a goal and never giving up.",
-        "style": "Rap style",
-        "stylePlaceholder": "Beat, tempo, and vocal character",
-        "styleDefault": "Rap, punchy hook, confident flow, hard-hitting drums",
-        "title": "Title",
-        "titlePlaceholder": "Give your rap a title",
-        "titleDefault": "My Rap",
-        "submit": "Create Rap Song",
-        "exampleLabel": "Try an example idea:"
+        "prompt": "Idea o tema de rap",
+        "placeholder": "Describe el tema, el estado de ánimo y la entrega. Por ejemplo: una pista boom-bap segura sobre perseguir una meta y nunca rendirse.",
+        "style": "Estilo de rap",
+        "stylePlaceholder": "Ritmo, tempo y carácter vocal",
+        "styleDefault": "Rap, gancho contundente, flow seguro, batería potente",
+        "title": "Título",
+        "titlePlaceholder": "Dale un título a tu rap",
+        "titleDefault": "Mi Rap",
+        "submit": "Crear canción de rap",
+        "exampleLabel": "Prueba una idea de ejemplo:"
       },
       "examples": {
         "motivation": {
-          "label": "Motivation",
-          "prompt": "A high-energy motivational rap about starting over and proving the doubters wrong, with a driving beat and a strong repeated hook."
+          "label": "Motivación",
+          "prompt": "Un rap motivacional de alta energía sobre empezar de nuevo y demostrar que los que dudaban estaban equivocados, con un ritmo impulsor y un gancho fuerte que se repite."
         },
         "story": {
-          "label": "Storytelling",
-          "prompt": "A storytelling rap about growing up in a small town, told in three verses that move from struggle to success, over a smooth mid-tempo beat."
+          "label": "Narrativa",
+          "prompt": "Un rap narrativo sobre crecer en un pueblo pequeño, contado en tres versos que van de la lucha al éxito, sobre un ritmo suave de tempo medio."
         },
         "freestyle": {
-          "label": "Party track",
-          "prompt": "An upbeat party rap with a bouncy rhythm, quick wordplay, and a call-and-response hook made to get a crowd moving."
+          "label": "Pista de fiesta",
+          "prompt": "Un rap de fiesta animado con un ritmo rebotante, juegos de palabras rápidos y un gancho de llamada y respuesta hecho para que la gente se mueva."
         }
       },
       "benefits": {
-        "title": "Write a Rap That Sounds Like You",
-        "description": "A rap works when the topic, flow, and vocal all pull in the same direction. Use these cues to shape the result instead of leaving it to chance.",
+        "title": "Escribe un rap que suene como tú",
+        "description": "Un rap funciona cuando el tema, el flow y la voz van en la misma dirección. Usa estas pautas para dar forma al resultado en lugar de dejarlo al azar.",
         "items": {
           "topic": {
-            "title": "Pick a clear topic",
-            "description": "Give the rap a subject, a point of view, and an emotion. A specific idea produces more focused verses than a single vague word."
+            "title": "Elige un tema claro",
+            "description": "Dale al rap un tema, un punto de vista y una emoción. Una idea específica produce versos más enfocados que una sola palabra vaga."
           },
           "flow": {
-            "title": "Describe the flow",
-            "description": "Say whether you want fast double-time delivery, a laid-back pocket, or a melodic sing-song flow, and name the beat and tempo."
+            "title": "Describe el flow",
+            "description": "Indica si quieres una entrega rápida a doble tiempo, un ritmo relajado o un flow melódico, y nombra el ritmo y el tempo."
           },
           "hook": {
-            "title": "Shape the hook",
-            "description": "Tell Calyra AI what the chorus should feel like, whether it is a chant, a melody, or a repeated phrase that sticks after one listen."
+            "title": "Da forma al gancho",
+            "description": "Dile a Calyra AI cómo debe sentirse el coro, ya sea un canto, una melodía o una frase repetida que se quede después de una sola escucha."
           }
         }
       },
       "steps": {
-        "title": "How to Make a Rap Song with Calyra AI",
-        "description": "Start with an idea and a style, then continue into the song generator to finish the track.",
+        "title": "Cómo hacer una canción de rap con Calyra AI",
+        "description": "Empieza con una idea y un estilo, y continúa en el generador de canciones para terminar la pista.",
         "items": {
           "idea": {
-            "title": "Describe the rap",
-            "description": "Write the topic, mood, and point of view, then choose a delivery and a beat so the verses and hook match your intention."
+            "title": "Describe el rap",
+            "description": "Escribe el tema, el estado de ánimo y el punto de vista, y elige una entrega y un ritmo para que los versos y el gancho coincidan con tu intención."
           },
           "style": {
-            "title": "Set the flow and vocal",
-            "description": "Pick the energy, tempo, and vocal character, and add details like a punchy hook or a smooth verse delivery."
+            "title": "Define el flow y la voz",
+            "description": "Elige la energía, el tempo y el carácter vocal, y agrega detalles como un gancho contundente o una entrega de versos suave."
           },
           "generate": {
-            "title": "Generate and use your track",
-            "description": "Continue to the AI text to song workflow to generate the full rap, then use it for a demo, a video, or a content project."
+            "title": "Genera y usa tu pista",
+            "description": "Continúa al flujo de texto a canción con IA para generar el rap completo y luego úsalo para una demo, un video o un proyecto de contenido."
           }
         }
       },
       "faq": {
-        "title": "AI Rap Generator FAQ",
+        "title": "Preguntas frecuentes del Generador de Rap con IA",
         "one": {
-          "question": "Can I choose the rap style and flow?",
-          "answer": "Yes. Describe the beat, tempo, and delivery in the style field, such as a boom-bap flow, a trap beat, or a melodic hook, and Calyra AI uses those cues."
+          "question": "¿Puedo elegir el estilo y el flow del rap?",
+          "answer": "Sí. Describe el ritmo, el tempo y la entrega en el campo de estilo, como un flow boom-bap, un ritmo de trap o un gancho melódico, y Calyra AI usa esas pautas."
         },
         "two": {
-          "question": "Does the rap include a hook and verses?",
-          "answer": "Yes. The generated rap song is a full track with verses and a hook, arranged around the topic and style you describe."
+          "question": "¿El rap incluye un gancho y versos?",
+          "answer": "Sí. La canción de rap generada es una pista completa con versos y un gancho, organizada en torno al tema y al estilo que describes."
         },
         "three": {
-          "question": "Can I write my own lyrics?",
-          "answer": "Yes. If you already have words, use Lyrics to Song to turn your own lyrics into a complete rap track with a beat and vocals."
+          "question": "¿Puedo escribir mis propias letras?",
+          "answer": "Sí. Si ya tienes las palabras, usa Letra a Canción para convertir tus propias letras en una pista de rap completa con un ritmo y voces."
         },
         "four": {
-          "question": "Is the rap original?",
-          "answer": "Calyra AI generates original lyrics and music. It does not copy the lyrics of existing songs, so describe your own topic and message in the prompt."
+          "question": "¿El rap es original?",
+          "answer": "Calyra AI genera letras y música originales. No copia las letras de canciones existentes, así que describe tu propio tema y mensaje en la instrucción."
         },
         "five": {
-          "question": "Is it free to start?",
-          "answer": "Yes. Every new account starts with 300 free credits, enough for 3 complete songs. Downloading and commercial use require a paid plan."
+          "question": "¿Es gratis para empezar?",
+          "answer": "Sí. Cada cuenta nueva empieza con 300 créditos gratis, suficientes para 3 canciones completas. La descarga y el uso comercial requieren un plan pago."
         }
       },
       "breadcrumb": {
-        "home": "Home",
-        "current": "AI Rap Generator"
+        "home": "Inicio",
+        "current": "Generador de Rap con IA"
       },
       "related": {
-        "title": "Keep exploring",
+        "title": "Sigue explorando",
         "links": {
-          "rapLyrics": "Rap Lyrics Generator",
-          "lyricsToSong": "Lyrics to Song",
+          "rapLyrics": "Generador de Letras de Rap",
+          "lyricsToSong": "Letra a Canción",
           "songMaker": "AI Song Maker",
-          "home": "Calyra AI home"
+          "home": "Inicio de Calyra AI"
         }
       }
     },
     "rapLyricsGenerator": {
       "seo": {
-        "title": "Rap Lyrics Generator: Write Verses and Hooks | Calyra AI",
-        "description": "Write original rap lyrics with verses and hooks. Describe your topic and style to generate rhymes, then turn your lyrics into a full song."
+        "title": "Generador de Letras de Rap: Escribe versos y ganchos | Calyra AI",
+        "description": "Escribe letras de rap originales con versos y ganchos. Describe tu tema y estilo para generar rimas y luego convierte tus letras en una canción completa."
       },
       "hero": {
-        "eyebrow": "Rap Lyrics Generator",
-        "title": "Rap Lyrics Generator",
-        "description": "Get original rap lyrics without starting from a blank page. Describe your topic, mood, and delivery, and Calyra AI writes verses, a hook, and rhyme schemes you can edit. When the words feel right, turn them into a full rap song with a beat and vocals."
+        "eyebrow": "Generador de Letras de Rap",
+        "title": "Generador de Letras de Rap",
+        "description": "Obtén letras de rap originales sin empezar desde una página en blanco. Describe tu tema, estado de ánimo y entrega, y Calyra AI escribe versos, un gancho y esquemas de rima que puedes editar. Cuando las palabras se sientan bien, conviértelas en una canción de rap completa con un ritmo y voces."
       },
       "cta": {
-        "secondary": "Turn lyrics into a song"
+        "secondary": "Convierte las letras en una canción"
       },
       "form": {
-        "prompt": "Lyrics idea or topic",
-        "placeholder": "Describe the topic, mood, and rhyme style. For example: a bragging-style rap about leveling up, with tight internal rhymes and a catchy repeated hook.",
-        "style": "Style",
-        "stylePlaceholder": "Tone, rhyme scheme, and structure",
-        "styleDefault": "Rap lyrics, tight rhymes, punchy hook, confident tone",
-        "title": "Title",
-        "titlePlaceholder": "Give your lyrics a title",
-        "titleDefault": "My Rap",
-        "submit": "Generate Rap Lyrics",
-        "submitting": "Writing lyrics...",
-        "signInTitle": "Sign in to generate lyrics",
-        "signInDescription": "Create an account to generate and save your rap lyrics.",
-        "signInCta": "Sign in",
-        "errorFallback": "Something went wrong while generating lyrics. Please try again.",
-        "resultEyebrow": "Your lyrics",
-        "lyricsLabel": "Edit your lyrics",
-        "turnIntoSong": "Turn lyrics into a song"
+        "prompt": "Idea o tema de letras",
+        "placeholder": "Describe el tema, el estado de ánimo y el estilo de rima. Por ejemplo: un rap con actitud de presumir sobre mejorar, con rimas internas ajustadas y un gancho repetido pegadizo.",
+        "style": "Estilo",
+        "stylePlaceholder": "Tono, esquema de rima y estructura",
+        "styleDefault": "Letras de rap, rimas ajustadas, gancho contundente, tono seguro",
+        "title": "Título",
+        "titlePlaceholder": "Dale un título a tus letras",
+        "titleDefault": "Mi Rap",
+        "submit": "Generar letras de rap",
+        "submitting": "Escribiendo letras...",
+        "signInTitle": "Inicia sesión para generar letras",
+        "signInDescription": "Crea una cuenta para generar y guardar tus letras de rap.",
+        "signInCta": "Iniciar sesión",
+        "errorFallback": "Algo salió mal al generar las letras. Inténtalo de nuevo.",
+        "resultEyebrow": "Tus letras",
+        "lyricsLabel": "Edita tus letras",
+        "turnIntoSong": "Convierte las letras en una canción"
       },
       "benefits": {
-        "title": "Write Verses, Hooks, and Rhymes That Land",
-        "description": "Strong rap lyrics need a clear topic, a rhythm you can hear, and a hook that sticks. Use these directions to get lines that are easy to perform and edit.",
+        "title": "Escribe versos, ganchos y rimas que funcionan",
+        "description": "Unas letras de rap sólidas necesitan un tema claro, un ritmo que puedas escuchar y un gancho que se quede. Usa estas pautas para obtener líneas fáciles de interpretar y editar.",
         "items": {
           "rhyme": {
-            "title": "Shape the rhyme scheme",
-            "description": "Ask for internal rhymes, end rhymes, or multi-syllable rhymes, and say whether you want a fast pattern or a smoother, drawn-out flow."
+            "title": "Da forma al esquema de rima",
+            "description": "Pide rimas internas, rimas finales o rimas de varias sílabas, e indica si quieres un patrón rápido o un flow más suave y prolongado."
           },
           "structure": {
-            "title": "Build the structure",
-            "description": "Tell Calyra AI how many verses you want and where the hook repeats, so the lyrics follow a shape you can actually record or perform."
+            "title": "Construye la estructura",
+            "description": "Dile a Calyra AI cuántos versos quieres y dónde se repite el gancho, para que las letras sigan una forma que realmente puedas grabar o interpretar."
           },
           "voice": {
-            "title": "Set the voice",
-            "description": "Describe the point of view and tone, whether it is confident, reflective, funny, or aggressive, so the words sound like the character you want."
+            "title": "Define la voz",
+            "description": "Describe el punto de vista y el tono, ya sea seguro, reflexivo, divertido o agresivo, para que las palabras suenen como el personaje que quieres."
           }
         }
       },
       "steps": {
-        "title": "How to Write Rap Lyrics with Calyra AI",
-        "description": "Start from a topic and a style, then refine the words and carry them into the song generator.",
+        "title": "Cómo escribir letras de rap con Calyra AI",
+        "description": "Empieza desde un tema y un estilo, refina las palabras y llévalas al generador de canciones.",
         "items": {
           "brief": {
-            "title": "Describe the lyrics",
-            "description": "Write the topic, mood, and point of view, then add the rhyme style and structure you want for the verses and hook."
+            "title": "Describe las letras",
+            "description": "Escribe el tema, el estado de ánimo y el punto de vista, y agrega el estilo de rima y la estructura que quieres para los versos y el gancho."
           },
           "review": {
-            "title": "Review and edit",
-            "description": "Read the generated lyrics, rewrite any line, and adjust the hook until the words match your intention and rhythm."
+            "title": "Revisa y edita",
+            "description": "Lee las letras generadas, reescribe cualquier línea y ajusta el gancho hasta que las palabras coincidan con tu intención y ritmo."
           },
           "song": {
-            "title": "Turn the words into a song",
-            "description": "When the lyrics feel right, use Turn lyrics into a song to generate a full rap track with a beat and vocals around your words."
+            "title": "Convierte las palabras en una canción",
+            "description": "Cuando las letras se sientan bien, usa Convierte las letras en una canción para generar una pista de rap completa con un ritmo y voces en torno a tus palabras."
           }
         }
       },
       "faq": {
-        "title": "Rap Lyrics Generator FAQ",
+        "title": "Preguntas frecuentes del Generador de Letras de Rap",
         "one": {
-          "question": "Does this write the lyrics or make the whole song?",
-          "answer": "This page writes the lyrics. You get verses and a hook you can edit. To add a beat and vocals, use Turn lyrics into a song to generate the full track."
+          "question": "¿Esto escribe las letras o hace la canción completa?",
+          "answer": "Esta página escribe las letras. Obtienes versos y un gancho que puedes editar. Para agregar un ritmo y voces, usa Convierte las letras en una canción para generar la pista completa."
         },
         "two": {
-          "question": "Can I edit the lyrics after they are generated?",
-          "answer": "Yes. The lyrics appear in an editor where you can rewrite lines, change the hook, and adjust the structure before you turn them into a song."
+          "question": "¿Puedo editar las letras después de generarlas?",
+          "answer": "Sí. Las letras aparecen en un editor donde puedes reescribir líneas, cambiar el gancho y ajustar la estructura antes de convertirlas en una canción."
         },
         "three": {
-          "question": "Are the lyrics original?",
-          "answer": "Yes. Calyra AI generates original lyrics. It does not copy the words of existing songs, so describe your own topic and message in the prompt."
+          "question": "¿Las letras son originales?",
+          "answer": "Sí. Calyra AI genera letras originales. No copia las palabras de canciones existentes, así que describe tu propio tema y mensaje en la instrucción."
         },
         "four": {
-          "question": "What should I include in the prompt?",
-          "answer": "Include the topic, mood, point of view, and rhyme style. For example: a confident track about bouncing back, with a punchy hook and tight end rhymes."
+          "question": "¿Qué debo incluir en la instrucción?",
+          "answer": "Incluye el tema, el estado de ánimo, el punto de vista y el estilo de rima. Por ejemplo: una pista segura sobre recuperarse, con un gancho contundente y rimas finales ajustadas."
         },
         "five": {
-          "question": "Is it free to start?",
-          "answer": "Yes. Every new account starts with 300 free credits, enough for 3 complete songs. Downloading and commercial use require a paid plan."
+          "question": "¿Es gratis para empezar?",
+          "answer": "Sí. Cada cuenta nueva empieza con 300 créditos gratis, suficientes para 3 canciones completas. La descarga y el uso comercial requieren un plan pago."
         }
       },
       "breadcrumb": {
-        "home": "Home",
-        "current": "Rap Lyrics Generator"
+        "home": "Inicio",
+        "current": "Generador de Letras de Rap"
       },
       "related": {
-        "title": "Keep exploring",
+        "title": "Sigue explorando",
         "links": {
-          "rapGenerator": "AI Rap Generator",
-          "lyricsToSong": "Lyrics to Song",
+          "rapGenerator": "Generador de Rap con IA",
+          "lyricsToSong": "Letra a Canción",
           "songMaker": "AI Song Maker",
-          "home": "Calyra AI home"
+          "home": "Inicio de Calyra AI"
         }
       }
     },
     "aiParodySongGenerator": {
       "seo": {
-        "title": "AI Parody Song Generator: Funny Songs from Text | Calyra AI",
-        "description": "Create original funny parody songs from text. Describe a topic and style to generate original lyrics and music, without copying any existing song."
+        "title": "Generador de Canciones de Parodia con IA: Canciones divertidas a partir de texto | Calyra AI",
+        "description": "Crea canciones de parodia divertidas y originales a partir de texto. Describe un tema y un estilo para generar letras y música originales, sin copiar ninguna canción existente."
       },
       "hero": {
-        "eyebrow": "AI Parody Song Generator",
-        "title": "AI Parody Song Generator",
-        "description": "Make a funny song from your own idea. Describe the subject you want to poke fun at, the tone, and the musical style, and Calyra AI writes an original parody with fresh lyrics and music. It generates original words and a new tune, so it does not copy the lyrics or melody of any existing song."
+        "eyebrow": "Generador de Canciones de Parodia con IA",
+        "title": "Generador de Canciones de Parodia con IA",
+        "description": "Haz una canción divertida a partir de tu propia idea. Describe el tema del que quieres burlarte, el tono y el estilo musical, y Calyra AI escribe una parodia original con letras y música nuevas. Genera palabras originales y una melodía nueva, por lo que no copia las letras ni la melodía de ninguna canción existente."
       },
       "cta": {
-        "secondary": "Try AI Song Maker"
+        "secondary": "Prueba AI Song Maker"
       },
       "form": {
-        "prompt": "Parody idea or topic",
-        "placeholder": "Describe what to parody and the tone. For example: a cheerful pop song about a very serious meeting that could have been an email.",
-        "style": "Musical style",
-        "stylePlaceholder": "Genre, tempo, and vocal character",
-        "styleDefault": "Funny pop, playful vocal, upbeat tempo, comedic lyrics",
-        "title": "Title",
-        "titlePlaceholder": "Give your parody a title",
-        "titleDefault": "My Parody Song",
-        "submit": "Create Parody Song",
-        "exampleLabel": "Try an example idea:"
+        "prompt": "Idea o tema de parodia",
+        "placeholder": "Describe qué parodiar y el tono. Por ejemplo: una canción pop alegre sobre una reunión muy seria que pudo ser un correo.",
+        "style": "Estilo musical",
+        "stylePlaceholder": "Género, tempo y carácter vocal",
+        "styleDefault": "Pop divertido, voz juguetona, tempo animado, letras cómicas",
+        "title": "Título",
+        "titlePlaceholder": "Dale un título a tu parodia",
+        "titleDefault": "Mi Canción de Parodia",
+        "submit": "Crear canción de parodia",
+        "exampleLabel": "Prueba una idea de ejemplo:"
       },
       "examples": {
         "office": {
-          "label": "Office life",
-          "prompt": "A light pop parody about a meeting that could have been an email, with a bouncy beat and a tongue-in-cheek chorus about endless slides."
+          "label": "Vida de oficina",
+          "prompt": "Una parodia pop ligera sobre una reunión que pudo ser un correo, con un ritmo rebotante y un coro irónico sobre diapositivas interminables."
         },
         "monday": {
-          "label": "Monday morning",
-          "prompt": "A dramatic ballad parody about the pain of a Monday morning alarm, with an over-the-top emotional chorus and a deadpan verse."
+          "label": "Lunes por la mañana",
+          "prompt": "Una parodia de balada dramática sobre el dolor de la alarma del lunes por la mañana, con un coro emocional exagerado y un verso serio y seco."
         },
         "diet": {
-          "label": "Diet struggles",
-          "prompt": "A country-style parody about trying to eat healthy while a plate of fries keeps calling your name, with a humorous storytelling verse."
+          "label": "La lucha con la dieta",
+          "prompt": "Una parodia estilo country sobre tratar de comer sano mientras un plato de papas fritas te llama, con un verso narrativo humorístico."
         }
       },
       "benefits": {
-        "title": "Write a Parody That Is Funny and Original",
-        "description": "A good parody makes fun of a familiar situation without copying someone else's song. Use these directions to keep it funny, specific, and yours.",
+        "title": "Escribe una parodia divertida y original",
+        "description": "Una buena parodia se burla de una situación conocida sin copiar la canción de otra persona. Usa estas pautas para mantenerla divertida, específica y tuya.",
         "items": {
           "subject": {
-            "title": "Pick a specific target",
-            "description": "Choose one clear subject to joke about, like a habit, a place, or a daily annoyance, so the humor stays focused and the lines land."
+            "title": "Elige un objetivo específico",
+            "description": "Elige un tema claro del que bromear, como un hábito, un lugar o una molestia diaria, para que el humor se mantenga enfocado y las líneas funcionen."
           },
           "tone": {
-            "title": "Set the comedic tone",
-            "description": "Say whether you want light and silly, dry and sarcastic, or over-the-top dramatic, and pick a musical style that makes the joke funnier."
+            "title": "Define el tono cómico",
+            "description": "Indica si quieres algo ligero y tonto, seco y sarcástico, o dramático y exagerado, y elige un estilo musical que haga la broma más divertida."
           },
           "original": {
-            "title": "Keep it original",
-            "description": "Calyra AI writes new lyrics and a new tune for your topic. It does not copy the words or melody of an existing song, so write your own angle."
+            "title": "Mantenla original",
+            "description": "Calyra AI escribe letras nuevas y una melodía nueva para tu tema. No copia las palabras ni la melodía de una canción existente, así que escribe tu propio enfoque."
           }
         }
       },
       "steps": {
-        "title": "How to Make a Parody Song with Calyra AI",
-        "description": "Start with a funny idea and a style, then continue into the song generator to finish the track.",
+        "title": "Cómo hacer una canción de parodia con Calyra AI",
+        "description": "Empieza con una idea divertida y un estilo, y continúa en el generador de canciones para terminar la pista.",
         "items": {
           "idea": {
-            "title": "Describe the joke",
-            "description": "Write the subject, the tone, and the punchline direction, and pick a musical style that supports the humor you want."
+            "title": "Describe la broma",
+            "description": "Escribe el tema, el tono y la dirección del remate, y elige un estilo musical que apoye el humor que quieres."
           },
           "style": {
-            "title": "Choose the sound",
-            "description": "Set the genre, tempo, and vocal character, then add details like a playful delivery or a dramatic build for comedic effect."
+            "title": "Elige el sonido",
+            "description": "Define el género, el tempo y el carácter vocal, y agrega detalles como una entrega juguetona o una acumulación dramática para lograr un efecto cómico."
           },
           "generate": {
-            "title": "Generate and share",
-            "description": "Continue to the AI text to song workflow to generate the full parody, then use it for a video, a skit, or a content project."
+            "title": "Genera y comparte",
+            "description": "Continúa al flujo de texto a canción con IA para generar la parodia completa y luego úsala para un video, un sketch o un proyecto de contenido."
           }
         }
       },
       "faq": {
-        "title": "AI Parody Song Generator FAQ",
+        "title": "Preguntas frecuentes del Generador de Canciones de Parodia con IA",
         "one": {
-          "question": "Does it copy an existing song's lyrics?",
-          "answer": "No. Calyra AI generates original lyrics and music for your topic. It does not reproduce the lyrics or melody of any existing song, so describe your own idea and angle."
+          "question": "¿Copia las letras de una canción existente?",
+          "answer": "No. Calyra AI genera letras y música originales para tu tema. No reproduce las letras ni la melodía de ninguna canción existente, así que describe tu propia idea y enfoque."
         },
         "two": {
-          "question": "Can I choose the musical style?",
-          "answer": "Yes. Pick a genre like pop, country, or a dramatic ballad, and describe the vocal character and tempo to make the joke land the way you want."
+          "question": "¿Puedo elegir el estilo musical?",
+          "answer": "Sí. Elige un género como pop, country o una balada dramática, y describe el carácter vocal y el tempo para que la broma funcione como quieres."
         },
         "three": {
-          "question": "Can I make it about a person or a brand?",
-          "answer": "You can describe the subject, but you are responsible for what you write and how you use it. Keep the content appropriate and follow platform rules."
+          "question": "¿Puedo hacerla sobre una persona o una marca?",
+          "answer": "Puedes describir el tema, pero eres responsable de lo que escribes y de cómo lo usas. Mantén el contenido apropiado y cumple las reglas de la plataforma."
         },
         "four": {
-          "question": "Can I use the parody in a video?",
-          "answer": "Yes. You can use the song for your content according to your plan and Calyra AI Terms. Downloading and commercial use require a paid plan."
+          "question": "¿Puedo usar la parodia en un video?",
+          "answer": "Sí. Puedes usar la canción para tu contenido según tu plan y los Términos de Calyra AI. La descarga y el uso comercial requieren un plan pago."
         },
         "five": {
-          "question": "Is it free to start?",
-          "answer": "Yes. Every new account starts with 300 free credits, enough for 3 complete songs. Downloading and commercial use require a paid plan."
+          "question": "¿Es gratis para empezar?",
+          "answer": "Sí. Cada cuenta nueva empieza con 300 créditos gratis, suficientes para 3 canciones completas. La descarga y el uso comercial requieren un plan pago."
         }
       },
       "breadcrumb": {
-        "home": "Home",
-        "current": "AI Parody Song Generator"
+        "home": "Inicio",
+        "current": "Generador de Canciones de Parodia con IA"
       },
       "related": {
-        "title": "Keep exploring",
+        "title": "Sigue explorando",
         "links": {
-          "rapGenerator": "AI Rap Generator",
-          "lyricsToSong": "Lyrics to Song",
+          "rapGenerator": "Generador de Rap con IA",
+          "lyricsToSong": "Letra a Canción",
           "songMaker": "AI Song Maker",
-          "home": "Calyra AI home"
+          "home": "Inicio de Calyra AI"
         }
       }
     }
@@ -2024,7 +2024,7 @@
     "trustCta": "Empezar a crear"
   },
   "auth": {
-    "emailLabel": "Email",
+    "emailLabel": "Correo electrónico",
     "passwordLabel": "Contraseña",
     "passwordPlaceholder": "Contraseña",
     "continueWith": "O continúa con",
