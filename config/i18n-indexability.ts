@@ -52,11 +52,15 @@ const MARKETING_PAGE_KEYS: ReadonlySet<SeoPageKey> = new Set<SeoPageKey>([
 ]);
 
 /**
- * es 下可索引的页面：目前只放开首页和 pricing。
+ * es 下可索引的页面：首页、pricing，以及已完成西语化（无英文残留）的 4 个工具页。
  */
 const ES_INDEXABLE_PAGE_KEYS: ReadonlySet<SeoPageKey> = new Set<SeoPageKey>([
   "home",
   "pricing",
+  "christmasSongGenerator",
+  "aiRapGenerator",
+  "rapLyricsGenerator",
+  "aiParodySongGenerator",
 ]);
 
 export function isLocalePageIndexable(

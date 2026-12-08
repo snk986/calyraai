@@ -254,7 +254,7 @@ export const blogArticles: BlogArticle[] = [
     targetUrl: "/free-ai-music-generator",
     intro: [
       "You can make music with AI in 2026 without buying a microphone, installing a digital audio workstation, or learning music theory first. That does not mean every free tool gives you the same quality, rights, or control. It means you can start with a clear idea, test a few drafts, and learn what makes a prompt turn into a listenable song.",
-      "This guide shows you how to use a free AI music generator in a practical way. You will compare tool types, write a simple prompt, generate a first version, revise it, and decide what to do before you publish. If you want to hear the workflow while you read, you can [Create your first song for free](/create) and come back to refine the result.",
+      "This guide shows you how to use a free AI music generator in a practical way. You will compare tool types, write a simple prompt, generate a first version, revise it, and decide what to do before you publish. If you want to hear the workflow while you read, you can [Create your first song for free](/ai-song-maker) and come back to refine the result.",
     ],
     sections: [
       {
@@ -298,7 +298,7 @@ export const blogArticles: BlogArticle[] = [
               "Instrumental generator",
               "Background loops for videos, podcasts, or livestream scenes",
               "May not support vocals or detailed song structure",
-              "[AI music generator](/ai-music-generator)",
+              "[Royalty-free AI music generator](/royalty-free-ai-music-generator)",
             ],
             [
               "Prompt library or template tool",
@@ -336,7 +336,7 @@ export const blogArticles: BlogArticle[] = [
         paragraphs: [
           "Good prompts are specific, but they are not overloaded. You do not need to write a production manual. You need to tell the system what kind of song you want, what it should feel like, and what details should guide the arrangement. Think like a director giving a musician a brief.",
           'Avoid only writing a genre name. A prompt like "pop song" gives almost no creative direction. A better prompt says: warm mid-tempo pop, intimate male vocal, soft piano verse, lift into a wide chorus, hopeful but not cheesy. That gives the model contrast, movement, and emotional boundaries.',
-          "You can also anchor the prompt in use. A track for a YouTube outro may need a fast hook and clean ending. A podcast intro may need instrumental space under speech. A birthday song may need a direct name, simple chorus, and cheerful vocal. Try the [happy birthday song generator](/happy-birthday-song-generator) when you need a personal occasion instead of a generic demo.",
+          "You can also anchor the prompt in use. A track for a YouTube outro may need a fast hook and clean ending. A podcast intro may need instrumental space under speech. A birthday song may need a direct name, simple chorus, and cheerful vocal. Try the [happy birthday song generator](/ai-birthday-song-generator) when you need a personal occasion instead of a generic demo.",
         ],
         prompts: [
           {
@@ -362,7 +362,7 @@ export const blogArticles: BlogArticle[] = [
         paragraphs: [
           "Free does not automatically mean royalty-free, commercial-ready, or safe for every platform. Each service sets its own terms. Some free tracks are for personal use only. Some plans allow posting on social media but limit monetized ads or client projects. Some require attribution. Read the terms before you upload a track to a monetized channel.",
           "You should also check what you put into the generator. Do not paste copyrighted lyrics, imitate a living artist's voice, or request a soundalike of a famous song. Even if the tool accepts the prompt, you are responsible for the material you provide and the way you publish the result.",
-          "A practical rule is to separate experimentation from publishing. Use free generations to explore. When you find a track worth releasing, confirm usage rights, download quality, credit requirements, and whether your plan covers the intended use. If the track supports a public page, send listeners to your [public song page](/song) or use Calyra's share flow after you confirm the rights.",
+          "A practical rule is to separate experimentation from publishing. Use free generations to explore. When you find a track worth releasing, confirm usage rights, download quality, credit requirements, and whether your plan covers the intended use. If the track supports a public page, send listeners to [Calyra AI](/) or use Calyra's share flow after you confirm the rights.",
         ],
       },
       {
@@ -449,7 +449,7 @@ export const blogArticles: BlogArticle[] = [
       description:
         "Use a simple prompt, test a direction, and refine your song idea in Calyra AI.",
       label: "Create your first song for free",
-      href: "/create",
+      href: "/ai-song-maker",
     },
   },
   {
@@ -513,13 +513,13 @@ export const blogArticles: BlogArticle[] = [
               "A social video",
               "Short hook-first song",
               "Platform, length, first-line hook, ending need",
-              "[AI music generator](/ai-music-generator)",
+              "[AI song maker](/ai-song-maker)",
             ],
             [
               "A personal event",
               "Occasion song",
               "Name, relationship, tone, memorable detail",
-              "[birthday song generator](/happy-birthday-song-generator)",
+              "[birthday song generator](/ai-birthday-song-generator)",
             ],
           ],
         },
@@ -684,7 +684,7 @@ export const blogArticles: BlogArticle[] = [
     category: "Creator Music",
     tags: ["AI Music", "Content Creation", "Copyright"],
     targetKeyword: "AI music generator",
-    targetUrl: "/ai-music-generator",
+    targetUrl: "/ai-song-maker",
     intro: [
       "Creators need music constantly. A YouTube intro, a TikTok hook, a podcast bed, a Twitch waiting screen, a product demo, and a personal announcement all ask for different sounds. Stock libraries can help, but they often feel familiar. Custom music is more flexible, especially when you can draft quickly.",
       "An AI music generator gives you a way to create music around the exact moment you are publishing. You can write for your platform, your pacing, your audience, and your voice. This guide explains how to approach the workflow by creator type, how to think about licensing, and how to avoid common publishing mistakes. Create your first song for free when you want to test a prompt.",
@@ -696,7 +696,7 @@ export const blogArticles: BlogArticle[] = [
         paragraphs: [
           "The main advantage is fit. Instead of searching through hundreds of tracks that almost match your edit, you can describe the exact mood, length, energy, and vocal needs. That does not remove editing, but it gives you a closer starting point.",
           "Speed also matters. Social content moves quickly, and creators often need several variations before one feels right. A custom draft can help you test whether a video needs bright pop, calm lo-fi, cinematic tension, or a short sung hook. You can then refine the version that supports the content.",
-          "Use AI music as part of your creative system, not as a shortcut around judgment. Match the track to the platform, check the license, keep your source files organized, and avoid inputs that copy copyrighted songs. For a general starting point, open [AI music generator](/ai-music-generator).",
+          "Use AI music as part of your creative system, not as a shortcut around judgment. Match the track to the platform, check the license, keep your source files organized, and avoid inputs that copy copyrighted songs. For a general starting point, open [AI song maker](/ai-song-maker).",
         ],
       },
       {
@@ -791,7 +791,7 @@ export const blogArticles: BlogArticle[] = [
           "Finally, create a publishing note before you upload. Write down where the track will appear, whether the project is monetized, which file version you used, and what license or plan applied at generation time. This takes only a few minutes, but it helps when you reuse a track across platforms or need to answer a client question later. It also encourages you to separate quick experiments from music that represents your channel in public.",
           "After publishing, review the result like any other creative asset. Did viewers stay through the intro? Did the music make the message clearer? Did comments mention the song in a useful way? Use those signals to refine the next prompt. Over time, your generated tracks can become part of a recognizable creator style instead of one-off background noise.",
           "Keep iterating.",
-          "When you are close, revise for timing. Shorten the intro, simplify lyrics, remove vocals under speech, or request a cleaner ending. Then check licensing before upload. You can start from [Calyra AI](/), use [AI music generator](/ai-music-generator) for broad prompts, or choose [AI song maker](/ai-song-maker) when you need a full vocal song. Create your first song for free and test it inside the content, not only in isolation.",
+          "When you are close, revise for timing. Shorten the intro, simplify lyrics, remove vocals under speech, or request a cleaner ending. Then check licensing before upload. You can start from [Calyra AI](/), use [AI song maker](/ai-song-maker) for broad prompts, or choose [AI song maker](/ai-song-maker) when you need a full vocal song. Create your first song for free and test it inside the content, not only in isolation.",
         ],
       },
     ],
@@ -820,7 +820,7 @@ export const blogArticles: BlogArticle[] = [
     relatedLinks: [
       {
         label: "AI Music Generator",
-        href: "/ai-music-generator",
+        href: "/ai-song-maker",
         description:
           "Create music drafts for videos, podcasts, livestreams, and other creator projects.",
       },
@@ -843,7 +843,7 @@ export const blogArticles: BlogArticle[] = [
       description:
         "Describe your platform, mood, and timing, then generate a music draft that fits the content.",
       label: "Create your first song for free",
-      href: "/ai-music-generator",
+      href: "/ai-song-maker",
     },
   },
 ];

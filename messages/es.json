@@ -50,12 +50,12 @@
   },
   "home": {
     "seo": {
-      "title": "Creador de canciones con IA y generador de música gratis | Calyra AI",
-      "description": "Crea canciones con IA desde indicaciones, letras o ideas, con voces e instrumentos para YouTube, TikTok, podcasts, juegos y proyectos creativos."
+      "title": "Crear canciones con IA y generador de música gratis | Calyra AI",
+      "description": "Crea canciones con IA desde una idea, tu letra o un tema. Prueba gratis; los planes de pago permiten uso comercial según los Términos."
     },
     "eyebrow": "Generador de canciones con IA - Uso comercial para suscriptores",
     "hero": {
-      "title": "Creador de canciones con IA y generador de música con IA",
+      "title": "Crea canciones con IA a partir de texto o letras",
       "subtitle": "Crea canciones con IA desde texto, letras e ideas simples. Usa nuestro creador de canciones con IA para generar música con voces e instrumentos en minutos.",
       "promptLabel": "Indicación de la canción",
       "placeholder": "Describe la canción que quieres crear...",
@@ -332,7 +332,7 @@
           "description": "Aperturas, separadores de segmento y transiciones de patrocinio que hacen que un episodio se sienta con identidad propia."
         },
         "games": {
-          "title": "Videojuegos y transmisiones",
+          "title": "Videojuegos y streams",
           "description": "Prueba direcciones de sonido y canciones temáticas antes de comprometer un presupuesto mayor."
         },
         "ads": {
@@ -1692,7 +1692,7 @@
           "prompt": "Un rap narrativo sobre crecer en un pueblo pequeño, contado en tres versos que van de la lucha al éxito, sobre un ritmo suave de tempo medio."
         },
         "freestyle": {
-          "label": "Pista de fiesta",
+          "label": "Canción de fiesta",
           "prompt": "Un rap de fiesta animado con un ritmo rebotante, juegos de palabras rápidos y un gancho de llamada y respuesta hecho para que la gente se mueva."
         }
       },
