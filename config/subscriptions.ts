@@ -101,3 +101,24 @@ export const ALL_TIERS = [...CREDIT_PACKS, ...SUBSCRIPTION_TIERS];
 export function getTierById(id: string): ProductTier | undefined {
   return ALL_TIERS.find((tier) => tier.id === id);
 }
+
+// Waffo product IDs are keyed by tier id so a tier can be offered through
+// either Creem or Waffo. Tiers without a Waffo product id are not offered
+// through Waffo checkout.
+const WAFFO_PRODUCT_IDS: Record<string, string | undefined> = {
+  standard: process.env.WAFFO_PRODUCT_ID_STANDARD,
+  pro_pack: process.env.WAFFO_PRODUCT_ID_PRO_PACK,
+  basic_monthly: process.env.WAFFO_PRODUCT_ID_BASIC_MONTHLY,
+  pro_monthly: process.env.WAFFO_PRODUCT_ID_PRO_MONTHLY,
+  basic_yearly: process.env.WAFFO_PRODUCT_ID_BASIC_YEARLY,
+  pro_yearly: process.env.WAFFO_PRODUCT_ID_PRO_YEARLY,
+};
+
+export function getWaffoProductId(tierId: string): string | undefined {
+  const value = WAFFO_PRODUCT_IDS[tierId];
+  return value && value.trim() ? value.trim() : undefined;
+}
+
+export function isWaffoAvailableForTier(tierId: string): boolean {
+  return Boolean(getWaffoProductId(tierId));
+}

@@ -9,11 +9,20 @@ import { useTranslations } from "next-intl";
 import type { Locale } from "@/i18n/routing";
 import { trackFunnelEvent } from "@/lib/analytics/funnel-client";
 
+type PaymentProvider = "creem" | "waffo";
+
+// Default payment provider. Switch the whole checkout flow (per-channel) by
+// setting NEXT_PUBLIC_PAYMENT_PROVIDER; this only selects which endpoint the
+// buy button calls — it does not disable the other provider's webhook.
+const DEFAULT_PROVIDER: PaymentProvider =
+  process.env.NEXT_PUBLIC_PAYMENT_PROVIDER === "waffo" ? "waffo" : "creem";
+
 interface PricingBuyButtonProps {
   tierId: string;
   locale: Locale;
   featured?: boolean;
   managePlan?: boolean;
+  provider?: PaymentProvider;
 }
 
 export function PricingBuyButton({
@@ -21,12 +30,16 @@ export function PricingBuyButton({
   locale,
   featured,
   managePlan,
+  provider = DEFAULT_PROVIDER,
 }: PricingBuyButtonProps) {
   const router = useRouter();
   const { user } = useUser();
   const { toast } = useToast();
   const t = useTranslations("pricing");
   const [isProcessing, setIsProcessing] = useState(false);
+  const checkoutPath = provider === "waffo"
+    ? "/api/waffo/create-checkout"
+    : "/api/creem/create-checkout";
 
   const handlePurchase = async () => {
     if (!user) {
@@ -46,12 +59,13 @@ export function PricingBuyButton({
           tier_id: tierId,
           locale,
           route: window.location.pathname,
+          provider,
         });
       }
 
       const response = managePlan
         ? await fetch("/api/creem/customer-portal")
-        : await fetch("/api/creem/create-checkout", {
+        : await fetch(checkoutPath, {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({
@@ -77,6 +91,7 @@ export function PricingBuyButton({
             tier_id: tierId,
             locale,
             route: window.location.pathname,
+            provider,
           });
         }
         window.location.href = redirectUrl;
@@ -87,6 +102,7 @@ export function PricingBuyButton({
           tier_id: tierId,
           locale,
           route: window.location.pathname,
+          provider,
         });
       }
       toast({
