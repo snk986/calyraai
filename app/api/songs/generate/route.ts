@@ -31,6 +31,11 @@ import {
 } from "@/lib/api/errors";
 import { trackServerUserEvent } from "@/lib/analytics/user-events-server";
 import { GENERATE_ERROR_CODE } from "@/lib/generation/recovery";
+import {
+  moderateText,
+  refusalFor,
+  isModerationEnabled,
+} from "@/lib/moderation";
 
 const requestSchema = z.object({
   mode: z.enum(["text", "lyrics"]).default("text"),
@@ -53,6 +58,9 @@ export async function POST(request: NextRequest) {
   let userId: string | null = null;
   let songId: string | null = null;
   let creditCost = 0;
+  let moderationRequestId: string | null = null;
+  let moderationAction: string | null = null;
+  let moderationReasonCode: string | null = null;
 
   try {
     creditCost = audioProvider.creditCost;
@@ -135,6 +143,52 @@ export async function POST(request: NextRequest) {
       return invalidRequest(["lyrics: Must be at least 20 characters"]);
     }
 
+    // Content moderation: scan all user-supplied text before any model call.
+    // Fail closed — a scan error throws and aborts generation.
+    if (isModerationEnabled()) {
+      const userTextForScan = [
+        prompt,
+        parsed.data.lyrics?.trim() ?? "",
+        requestedStyle,
+        requestedTitle,
+      ]
+        .filter(Boolean)
+        .join("\n");
+
+      const inputDecision = await moderateText({
+        userId: user.id,
+        endpoint: "/api/songs/generate",
+        stage: "input",
+        prompt: userTextForScan,
+        locale,
+      });
+
+      if (!inputDecision.allowed) {
+        const refusal = refusalFor(inputDecision);
+        logInfo("generation_moderation_blocked", {
+          request_id: requestId,
+          user_id: user.id,
+          stage: "generation_submit",
+          moderation_stage: "input",
+          moderation_action: inputDecision.action,
+          moderation_reason_code: inputDecision.reasonCode,
+          ...client,
+        });
+        return NextResponse.json(
+          {
+            error: refusal.message,
+            code: refusal.code,
+            moderation_request_id: inputDecision.requestId,
+          },
+          { status: refusal.status },
+        );
+      }
+
+      moderationRequestId = inputDecision.requestId;
+      moderationAction = "allow";
+      moderationReasonCode = "allowed";
+    }
+
     const entitlements = await getUserEntitlements(user.id);
     if (
       process.env.SKIP_CREDIT_CHECK !== "true" &&
@@ -190,6 +244,39 @@ export async function POST(request: NextRequest) {
       );
     }
 
+    // Output moderation: scan the model-generated lyrics before persisting or
+    // generating audio. Block/review refuses the whole generation.
+    if (isModerationEnabled() && mode === "text") {
+      const outputDecision = await moderateText({
+        userId: user.id,
+        endpoint: "/api/songs/generate",
+        stage: "output",
+        prompt: prepared.lyrics,
+        locale,
+      });
+
+      if (!outputDecision.allowed) {
+        const refusal = refusalFor(outputDecision);
+        logInfo("generation_moderation_blocked", {
+          request_id: requestId,
+          user_id: user.id,
+          stage: "generation_submit",
+          moderation_stage: "output",
+          moderation_action: outputDecision.action,
+          moderation_reason_code: outputDecision.reasonCode,
+          ...client,
+        });
+        return NextResponse.json(
+          {
+            error: refusal.message,
+            code: refusal.code,
+            moderation_request_id: outputDecision.requestId,
+          },
+          { status: refusal.status },
+        );
+      }
+    }
+
     const credit = await freezeAudioGenerationCredit({
       supabase,
       userId: user.id,
@@ -228,6 +315,9 @@ export async function POST(request: NextRequest) {
         audio_provider_task_id: "",
         audio_provider_status: "submitting",
         expires_at: getSongExpiryForEntitlements(entitlements),
+        moderation_request_id: moderationRequestId,
+        moderation_action: moderationAction,
+        moderation_reason_code: moderationReasonCode,
       })
       .select("id")
       .single();

@@ -14,6 +14,11 @@ import {
   logInfo,
 } from "@/lib/observability/log";
 import { invalidJsonRequest, validationError } from "@/lib/api/errors";
+import {
+  moderateText,
+  refusalFor,
+  isModerationEnabled,
+} from "@/lib/moderation";
 
 const REPORT_CREDIT_COST = 100;
 
@@ -211,6 +216,44 @@ export async function POST(request: NextRequest) {
         songId: song.id,
         report: song.report_data as JudgeReport,
       });
+    }
+
+    // Content moderation: scan user text sent to the model. Fail closed.
+    // Runs before credit freeze so a refusal never consumes credits.
+    if (isModerationEnabled()) {
+      const textForScan = [song.lyrics, song.user_input]
+        .filter(Boolean)
+        .join("\n");
+
+      const inputDecision = await moderateText({
+        userId: user.id,
+        endpoint: "/api/judge/report",
+        stage: "input",
+        prompt: textForScan,
+        locale: song.locale ?? "en",
+        songId: song.id,
+      });
+
+      if (!inputDecision.allowed) {
+        const refusal = refusalFor(inputDecision);
+        logInfo("report_moderation_blocked", {
+          request_id: requestId,
+          user_id: user.id,
+          song_id: song.id,
+          stage: "report_generation",
+          moderation_stage: "input",
+          moderation_action: inputDecision.action,
+          moderation_reason_code: inputDecision.reasonCode,
+        });
+        return NextResponse.json(
+          {
+            error: refusal.message,
+            code: refusal.code,
+            moderation_request_id: inputDecision.requestId,
+          },
+          { status: refusal.status },
+        );
+      }
     }
 
     const credit = await freezeCreditIfNeeded(

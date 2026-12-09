@@ -120,6 +120,13 @@ export function LyricsOnlyGeneratorForm({
   }, []);
 
   const generateLyrics = async () => {
+    // Debounce guard: a submission already in flight would trigger another
+    // pair of moderation scans (input + output), which risks hitting Waffo's
+    // rate limit. Drop re-entrant calls until the current one settles.
+    if (isSubmitting) {
+      return;
+    }
+
     setIsSubmitting(true);
     setNeedsSignIn(false);
     setErrorAction(null);

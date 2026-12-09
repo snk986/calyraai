@@ -11,6 +11,11 @@ import {
   logInfo,
 } from "@/lib/observability/log";
 import { invalidJsonRequest, validationError } from "@/lib/api/errors";
+import {
+  moderateText,
+  refusalFor,
+  isModerationEnabled,
+} from "@/lib/moderation";
 
 const requestSchema = z.object({
   userInput: z.string().trim().min(10).max(2000),
@@ -66,6 +71,42 @@ export async function POST(request: NextRequest) {
       ...client,
     });
 
+    // Content moderation: scan user text before any model call. Fail closed.
+    if (isModerationEnabled()) {
+      const userTextForScan = [body.data.userInput, body.data.currentLyrics]
+        .filter(Boolean)
+        .join("\n");
+
+      const inputDecision = await moderateText({
+        userId: user.id,
+        endpoint: "/api/generate/lyrics",
+        stage: "input",
+        prompt: userTextForScan,
+        locale: body.data.locale ?? "en",
+      });
+
+      if (!inputDecision.allowed) {
+        const refusal = refusalFor(inputDecision);
+        logInfo("generation_moderation_blocked", {
+          request_id: requestId,
+          user_id: user.id,
+          stage: "lyrics",
+          moderation_stage: "input",
+          moderation_action: inputDecision.action,
+          moderation_reason_code: inputDecision.reasonCode,
+          ...client,
+        });
+        return NextResponse.json(
+          {
+            error: refusal.message,
+            code: refusal.code,
+            moderation_request_id: inputDecision.requestId,
+          },
+          { status: refusal.status },
+        );
+      }
+    }
+
     const preview = await generateLyricsPreview({
       userInput: body.data.userInput,
       locale: body.data.locale,
@@ -77,6 +118,38 @@ export async function POST(request: NextRequest) {
         { error: "Content flagged", reason: preview.reason },
         { status: 400 },
       );
+    }
+
+    // Output moderation: scan generated lyrics before returning them.
+    if (isModerationEnabled()) {
+      const outputDecision = await moderateText({
+        userId: user.id,
+        endpoint: "/api/generate/lyrics",
+        stage: "output",
+        prompt: preview.lyrics,
+        locale: body.data.locale ?? "en",
+      });
+
+      if (!outputDecision.allowed) {
+        const refusal = refusalFor(outputDecision);
+        logInfo("generation_moderation_blocked", {
+          request_id: requestId,
+          user_id: user.id,
+          stage: "lyrics",
+          moderation_stage: "output",
+          moderation_action: outputDecision.action,
+          moderation_reason_code: outputDecision.reasonCode,
+          ...client,
+        });
+        return NextResponse.json(
+          {
+            error: refusal.message,
+            code: refusal.code,
+            moderation_request_id: outputDecision.requestId,
+          },
+          { status: refusal.status },
+        );
+      }
     }
 
     logInfo("song_generate_success", {
