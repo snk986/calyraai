@@ -1339,12 +1339,12 @@
     },
     "aiBirthdaySongGenerator": {
       "seo": {
-        "title": "Generador gratuito de canciones de cumpleaños con IA y nombre | Calyra AI",
+        "title": "Crear canción de cumpleaños con nombre y IA | Calyra AI",
         "description": "Crea una canción de feliz cumpleaños personalizada con nombre, historia, emoción y estilo musical usando Calyra AI."
       },
       "hero": {
         "eyebrow": "Generador de canciones de cumpleaños con IA",
-        "title": "Generador de canciones de cumpleaños con IA y nombre",
+        "title": "Crea una canción de cumpleaños con nombre usando IA",
         "description": "Crea una canción de feliz cumpleaños personalizada para mamá, papá, una amistad, pareja, niño o compañero. Añade su nombre, un recuerdo breve y un estilo musical para empezar.",
         "proof": {
           "withName": "Canción de cumpleaños con nombre",
@@ -1447,7 +1447,7 @@
       },
       "hero": {
         "eyebrow": "Generador de letras con IA",
-        "title": "Genera letras de canciones en segundos",
+        "title": "Generador de letras de canciones con IA",
         "description": "Escribe un tema, historia o emoción y recibe letras listas para usar con estructura clara. Edita la letra y conviértela en una canción completa con voces."
       },
       "cta": {

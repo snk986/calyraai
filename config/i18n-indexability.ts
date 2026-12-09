@@ -31,8 +31,19 @@ export type SeoPageKey =
   | "about";
 
 /**
+ * 硬编码英文页面：这些页面的 title/正文不走翻译文件，任何非 en locale
+ * 内容仍为英文。对所有非 en locale 一律 noindex，且不进 sitemap/hreflang。
+ * worldCupSongGenerator、blog 本身已各自处理 en-only，无需在此列。
+ */
+const HARDCODED_EN_PAGE_KEYS: ReadonlySet<SeoPageKey> = new Set<SeoPageKey>([
+  "royaltyFreeAiMusicGenerator",
+  "freeAiLyricsGenerator",
+]);
+
+/**
  * 营销页集合：pt 下这些页面全部可索引。
- * 注意：worldCupSongGenerator 是 en-only 页面（非 en locale notFound），不在此列。
+ * 注意：worldCupSongGenerator 是 en-only 页面（非 en locale notFound），不在此列；
+ * 硬编码英文页（HARDCODED_EN_PAGE_KEYS）也不在此列。
  */
 const MARKETING_PAGE_KEYS: ReadonlySet<SeoPageKey> = new Set<SeoPageKey>([
   "home",
@@ -46,15 +57,11 @@ const MARKETING_PAGE_KEYS: ReadonlySet<SeoPageKey> = new Set<SeoPageKey>([
   "rapLyricsGenerator",
   "aiParodySongGenerator",
   "christmasSongGenerator",
-  "royaltyFreeAiMusicGenerator",
-  "freeAiLyricsGenerator",
   "about",
 ]);
 
 /**
  * es 下可索引的页面：首页、pricing，以及已完成西语化（无英文残留）的工具页。
- * 注意：royaltyFreeAiMusicGenerator、freeAiLyricsGenerator 是硬编码英文页面，
- * es 版内容仍为英文，不在可索引列表。
  */
 const ES_INDEXABLE_PAGE_KEYS: ReadonlySet<SeoPageKey> = new Set<SeoPageKey>([
   "home",
@@ -64,7 +71,6 @@ const ES_INDEXABLE_PAGE_KEYS: ReadonlySet<SeoPageKey> = new Set<SeoPageKey>([
   "rapLyricsGenerator",
   "aiParodySongGenerator",
   "aiBirthdaySongGenerator",
-  "aiSongMaker",
   "aiLyricsGenerator",
 ]);
 
@@ -74,6 +80,11 @@ export function isLocalePageIndexable(
 ): boolean {
   if (locale === defaultLocale) {
     return true;
+  }
+
+  // 硬编码英文页：非 en 一律 noindex
+  if (HARDCODED_EN_PAGE_KEYS.has(pageKey)) {
+    return false;
   }
 
   if (locale === "pt") {
