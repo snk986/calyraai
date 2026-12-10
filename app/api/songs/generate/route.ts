@@ -435,6 +435,8 @@ export async function POST(request: NextRequest) {
       error_code: providerError.error_code,
       provider_error_code: providerError.provider_error_code,
       provider_message: providerError.provider_message,
+      cause_code: providerError.cause_code,
+      cause_message: providerError.cause_message,
       ...client,
     });
     return NextResponse.json(

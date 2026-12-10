@@ -66,6 +66,8 @@ export function classifyProviderError(error: unknown): {
   error_code: ErrorCode;
   provider_error_code: string | null;
   provider_message: string;
+  cause_code: string | null;
+  cause_message: string | null;
 } {
   const anyError = error as
     | {
@@ -73,6 +75,7 @@ export function classifyProviderError(error: unknown): {
         code?: string;
         message?: string;
         response?: { status?: number; data?: unknown };
+        cause?: unknown;
       }
     | undefined;
 
@@ -84,11 +87,28 @@ export function classifyProviderError(error: unknown): {
     500,
   );
 
+  // `fetch failed` from Node's undici hides the real reason in error.cause
+  // (e.g. ECONNRESET, ETIMEDOUT, UND_ERR_CONNECT_TIMEOUT, getaddrinfo
+  // ENOTFOUND). Extract it so network-layer failures are diagnosable.
+  const cause = anyError?.cause;
+  const causeObj = cause as
+    | { code?: string; message?: string; errno?: string }
+    | undefined;
+  const causeCode =
+    (typeof causeObj?.code === "string" && causeObj.code) ||
+    (typeof causeObj?.errno === "string" && causeObj.errno) ||
+    null;
+  const causeMessage =
+    (typeof causeObj?.message === "string" && causeObj.message) ||
+    (cause instanceof Error ? cause.message : null);
+
   if (providerErrorCode?.toLowerCase().includes("timeout")) {
     return {
       error_code: ERROR_CODES.TIMEOUT,
       provider_error_code: providerErrorCode,
       provider_message: providerMessage,
+      cause_code: causeCode,
+      cause_message: causeMessage,
     };
   }
 
@@ -97,6 +117,8 @@ export function classifyProviderError(error: unknown): {
       error_code: ERROR_CODES.PROVIDER_4XX,
       provider_error_code: providerErrorCode ?? String(status),
       provider_message: providerMessage,
+      cause_code: causeCode,
+      cause_message: causeMessage,
     };
   }
 
@@ -105,6 +127,8 @@ export function classifyProviderError(error: unknown): {
       error_code: ERROR_CODES.PROVIDER_5XX,
       provider_error_code: providerErrorCode ?? String(status),
       provider_message: providerMessage,
+      cause_code: causeCode,
+      cause_message: causeMessage,
     };
   }
 
@@ -112,6 +136,8 @@ export function classifyProviderError(error: unknown): {
     error_code: ERROR_CODES.BAD_RESPONSE,
     provider_error_code: providerErrorCode,
     provider_message: providerMessage,
+    cause_code: causeCode,
+    cause_message: causeMessage,
   };
 }
 
