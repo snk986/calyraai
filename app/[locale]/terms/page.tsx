@@ -56,6 +56,16 @@ export default async function TermsPage({ params }: TermsPageProps) {
     namespace: "legal.common",
   });
 
+  const sections = [
+    ...(t.raw("sections") as LegalSection[]),
+    {
+      title: "AI models we use",
+      body: [
+        "Songs on Calyra are generated using third-party AI models. Music generation: MiniMax Music 2.0 by MiniMax. Lyrics and text generation: GPT-4o mini by OpenAI. Both are accessed through fal.ai. All trademarks belong to their respective owners, and calyraai.com is not affiliated with or endorsed by these providers.",
+      ],
+    },
+  ];
+
   return (
     <LegalDocument
       backLabel={common("backToHome")}
@@ -65,7 +75,7 @@ export default async function TermsPage({ params }: TermsPageProps) {
       subtitle={t("subtitle")}
       lastUpdatedLabel={common("lastUpdatedLabel")}
       lastUpdated={common("lastUpdated")}
-      sections={t.raw("sections") as LegalSection[]}
+      sections={sections}
       relatedTitle={common("relatedTitle")}
       relatedLinks={[
         { label: common("links.privacy"), href: "/privacy" },

@@ -360,6 +360,18 @@ export default async function PricingPage({ params }: PricingPageProps) {
       </section>
 
       <RelatedTools variant="light" items={relatedTools} />
+
+      <section className="pb-10">
+        <div className="container px-4 md:px-6">
+          <p className="mx-auto max-w-3xl text-center text-xs leading-5 text-muted-foreground">
+            Songs on Calyra are generated using third-party AI models. Music
+            generation: MiniMax Music 2.0 by MiniMax. Lyrics and text
+            generation: GPT-4o mini by OpenAI. Both are accessed through
+            fal.ai. All trademarks belong to their respective owners, and
+            calyraai.com is not affiliated with or endorsed by these providers.
+          </p>
+        </div>
+      </section>
     </div>
   );
 }
