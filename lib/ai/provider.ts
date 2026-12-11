@@ -1,17 +1,20 @@
 import { claudeProvider } from "./claude";
 import { githubModelsProvider } from "./github-models";
+import { falLlmProvider } from "./fal-llm";
 import type { AiProvider } from "./types";
 
-type AiProviderName = "claude" | "github";
+type AiProviderName = "claude" | "github" | "fal";
 
 function getProviderName(): AiProviderName {
-  const provider = (process.env.AI_PROVIDER ?? "github").toLowerCase();
+  const provider = (process.env.AI_PROVIDER ?? "").toLowerCase();
 
-  if (provider === "github" || provider === "claude") {
+  if (provider === "github" || provider === "claude" || provider === "fal") {
     return provider;
   }
 
-  throw new Error(`Unsupported AI_PROVIDER: ${provider}`);
+  throw new Error(
+    `AI_PROVIDER is not set or unsupported: ${provider || "(empty)"}`,
+  );
 }
 
 export function getAiProvider(): AiProvider {
@@ -19,6 +22,10 @@ export function getAiProvider(): AiProvider {
 
   if (provider === "github") {
     return githubModelsProvider;
+  }
+
+  if (provider === "fal") {
+    return falLlmProvider;
   }
 
   return claudeProvider;
