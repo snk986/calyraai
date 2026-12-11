@@ -70,6 +70,7 @@ export default async function TermsPage({ params }: TermsPageProps) {
       relatedLinks={[
         { label: common("links.privacy"), href: "/privacy" },
         { label: common("links.refund"), href: "/refund" },
+        { label: common("links.acceptableUse"), href: "/acceptable-use" },
       ]}
       contactTitle={common("contactTitle")}
       contactBody={common("contactBody")}

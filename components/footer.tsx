@@ -73,6 +73,7 @@ export function Footer() {
         { label: t("privacy"), href: "/privacy" },
         { label: t("terms"), href: "/terms" },
         { label: t("refund"), href: "/refund" },
+        { label: t("acceptableUse"), href: "/acceptable-use" },
       ],
     },
     {

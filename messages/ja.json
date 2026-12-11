@@ -33,6 +33,7 @@
     "privacy": "プライバシー",
     "terms": "利用規約",
     "refund": "返金",
+    "acceptableUse": "Acceptable Use Policy",
     "contact": "お問い合わせ",
     "gallery": "ギャラリー",
     "styles": "スタイル",
@@ -844,7 +845,8 @@
       "links": {
         "privacy": "プライバシーポリシー",
         "terms": "利用規約",
-        "refund": "返金ポリシー"
+        "refund": "返金ポリシー",
+        "acceptableUse": "Acceptable Use Policy"
       }
     },
     "privacy": {

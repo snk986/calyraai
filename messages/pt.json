@@ -33,6 +33,7 @@
     "privacy": "Privacidade",
     "terms": "Termos",
     "refund": "Reembolso",
+    "acceptableUse": "Acceptable Use Policy",
     "contact": "Contato",
     "gallery": "Galeria",
     "styles": "Estilos",
@@ -844,7 +845,8 @@
       "links": {
         "privacy": "Política de privacidade",
         "terms": "Termos de serviço",
-        "refund": "Política de reembolso"
+        "refund": "Política de reembolso",
+        "acceptableUse": "Acceptable Use Policy"
       }
     },
     "privacy": {

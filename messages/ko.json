@@ -33,6 +33,7 @@
     "privacy": "개인정보",
     "terms": "이용 약관",
     "refund": "환불",
+    "acceptableUse": "Acceptable Use Policy",
     "contact": "문의",
     "gallery": "갤러리",
     "styles": "스타일",
@@ -844,7 +845,8 @@
       "links": {
         "privacy": "개인정보 처리방침",
         "terms": "이용 약관",
-        "refund": "환불 정책"
+        "refund": "환불 정책",
+        "acceptableUse": "Acceptable Use Policy"
       }
     },
     "privacy": {
