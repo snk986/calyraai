@@ -61,7 +61,10 @@ export async function notifyFeishu(
   text: string,
 ): Promise<void> {
   const url = getWebhookUrl(channel);
-  if (!url) return;
+  if (!url) {
+    console.warn(`[feishu] webhook not configured for channel: ${channel}`);
+    return;
+  }
 
   const keyword = CHANNELS[channel].keyword;
   const finalText = text.includes(keyword)
@@ -72,7 +75,7 @@ export async function notifyFeishu(
   const timeout = setTimeout(() => controller.abort(), FEISHU_TIMEOUT_MS);
 
   try {
-    await fetch(url, {
+    const response = await fetch(url, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
@@ -81,6 +84,17 @@ export async function notifyFeishu(
       }),
       signal: controller.signal,
     });
+
+    const payload = (await response.json().catch(() => null)) as {
+      code?: unknown;
+      msg?: unknown;
+    } | null;
+
+    if (payload && payload.code !== 0) {
+      console.error(
+        `[feishu] send failed: code=${payload.code} msg=${payload.msg}`,
+      );
+    }
   } catch (error) {
     console.error(`[feishu] failed to notify channel "${channel}"`, error);
   } finally {
