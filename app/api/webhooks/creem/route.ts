@@ -24,6 +24,7 @@ import {
 } from "@/lib/observability/log";
 import { trackServerFunnelEvent } from "@/lib/analytics/funnel-server";
 import { trackServerUserEvent } from "@/lib/analytics/user-events-server";
+import { maskEmail, notifyFeishu } from "@/lib/feishu";
 
 const CREEM_WEBHOOK_SECRET = process.env.CREEM_WEBHOOK_SECRET;
 
@@ -119,7 +120,7 @@ async function grantSubscriptionCredits(
   );
 
   if (creditAmount <= 0) {
-    return;
+    return { applied: false, amount: 0 };
   }
 
   const creditGrantKey =
@@ -128,7 +129,7 @@ async function grantSubscriptionCredits(
       ? subscriptionCreditGrantKey(subscription)
       : `subscription:${subscription.id}:${sourceEventId}`;
 
-  await addCreditsToCustomer(
+  const { applied } = await addCreditsToCustomer(
     customerId,
     creditAmount,
     creditGrantKey,
@@ -142,6 +143,8 @@ async function grantSubscriptionCredits(
       product_type: "subscription",
     },
   );
+
+  return { applied, amount: creditAmount };
 }
 
 async function handleCheckoutCompleted(event: CreemWebhookEvent) {
@@ -160,6 +163,13 @@ async function handleCheckoutCompleted(event: CreemWebhookEvent) {
     getTierFromMetadata(metadata) ??
     getTierFromProductId(getProductId(checkout.product));
 
+  const customerEmail =
+    typeof checkout.customer === "object" && checkout.customer?.email
+      ? checkout.customer.email
+      : null;
+
+  let creditsApplied = false;
+
   if (metadata.product_type === "credits") {
     const creditAmount = getTierCreditAmount(
       tier,
@@ -170,7 +180,7 @@ async function handleCheckoutCompleted(event: CreemWebhookEvent) {
       throw new Error("Credit amount is missing from checkout metadata");
     }
 
-    await addCreditsToCustomer(
+    const { applied } = await addCreditsToCustomer(
       customerId,
       creditAmount,
       checkoutCreditGrantKey(checkout.id, checkout.order?.id),
@@ -183,6 +193,8 @@ async function handleCheckoutCompleted(event: CreemWebhookEvent) {
         product_type: "credits",
       },
     );
+
+    creditsApplied = applied;
   }
 
   if (checkout.subscription) {
@@ -192,8 +204,54 @@ async function handleCheckoutCompleted(event: CreemWebhookEvent) {
     );
 
     await createOrUpdateSubscription(subscription, customerId);
-    await grantSubscriptionCredits(customerId, subscription, event.id);
+    const { applied } = await grantSubscriptionCredits(
+      customerId,
+      subscription,
+      event.id,
+    );
+
+    if (applied) {
+      await notifyCreemOrder(
+        "Creem",
+        tier?.name ?? "Subscription",
+        checkout.order?.amount,
+        checkout.order?.currency,
+        customerEmail,
+        checkout.order?.id,
+      );
+    }
+  } else if (creditsApplied) {
+    await notifyCreemOrder(
+      "Creem",
+      tier?.name ?? "Credit pack",
+      checkout.order?.amount,
+      checkout.order?.currency,
+      customerEmail,
+      checkout.order?.id,
+    );
   }
+}
+
+async function notifyCreemOrder(
+  channel: string,
+  tierName: string | undefined,
+  amount: number | undefined,
+  currency: string | undefined,
+  email: string | null,
+  orderId: string | undefined,
+) {
+  const parts = [
+    "💰 新付款",
+    `渠道：${channel}`,
+    tierName ? `套餐：${tierName}` : null,
+    amount != null
+      ? `金额：${amount} ${currency ?? ""}`.trim()
+      : null,
+    email ? `用户：${maskEmail(email)}` : null,
+    orderId ? `订单号：${orderId}` : null,
+  ].filter(Boolean);
+
+  await notifyFeishu("order", parts.join("｜"));
 }
 
 async function handleSubscriptionUpdate(
@@ -209,7 +267,34 @@ async function handleSubscriptionUpdate(
   await createOrUpdateSubscription(subscription, customerId);
 
   if (grantCredits) {
-    await grantSubscriptionCredits(customerId, subscription, event.id);
+    const { applied } = await grantSubscriptionCredits(
+      customerId,
+      subscription,
+      event.id,
+    );
+
+    if (applied) {
+      const product =
+        typeof subscription.product === "object"
+          ? subscription.product
+          : null;
+      const customer =
+        typeof subscription.customer === "object"
+          ? subscription.customer
+          : null;
+      const tier =
+        getTierFromMetadata(subscription.metadata) ??
+        getTierFromProductId(getProductId(subscription.product));
+
+      await notifyCreemOrder(
+        "Creem",
+        tier?.name ?? "Subscription",
+        product?.price,
+        product?.currency,
+        customer?.email ?? null,
+        subscription.id,
+      );
+    }
   }
 }
 

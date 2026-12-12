@@ -20,6 +20,7 @@ import {
 } from "@/lib/observability/log";
 import { trackServerFunnelEvent } from "@/lib/analytics/funnel-server";
 import { trackServerUserEvent } from "@/lib/analytics/user-events-server";
+import { maskEmail, notifyFeishu } from "@/lib/feishu";
 
 function metadataString(metadata: Record<string, string> | undefined, key: string) {
   return metadata?.[key] ?? null;
@@ -82,7 +83,7 @@ async function handleOrderCompleted(event: WebhookEvent<WebhookEventData>) {
       throw new Error("Credit amount is missing from Waffo order metadata");
     }
 
-    await addWaffoCredits(
+    const { applied } = await addWaffoCredits(
       customerId,
       creditAmount,
       data.orderId,
@@ -96,6 +97,21 @@ async function handleOrderCompleted(event: WebhookEvent<WebhookEventData>) {
         provider: "waffo",
       },
     );
+
+    if (applied) {
+      const parts = [
+        "💰 新付款",
+        "渠道：Waffo",
+        `套餐：${tier?.name ?? "Credit pack"}`,
+        data.chargedAmount
+          ? `金额：${data.chargedAmount} ${data.currency}`
+          : null,
+        data.buyerEmail ? `用户：${maskEmail(data.buyerEmail)}` : null,
+        `订单号：${data.orderId}`,
+      ].filter(Boolean);
+
+      await notifyFeishu("order", parts.join("｜"));
+    }
   }
 }
 
@@ -124,7 +140,7 @@ async function handleSubscriptionEvent(
     );
 
     if (creditAmount > 0) {
-      await addWaffoCredits(
+      const { applied } = await addWaffoCredits(
         customerId,
         creditAmount,
         `sub_${data.orderId}_${event.eventId}`,
@@ -137,6 +153,21 @@ async function handleSubscriptionEvent(
           provider: "waffo",
         },
       );
+
+      if (applied) {
+        const parts = [
+          "💰 新付款",
+          "渠道：Waffo",
+          `套餐：${tier?.name ?? "Subscription"}`,
+          data.chargedAmount
+            ? `金额：${data.chargedAmount} ${data.currency}`
+            : null,
+          data.buyerEmail ? `用户：${maskEmail(data.buyerEmail)}` : null,
+          `订单号：${data.orderId}`,
+        ].filter(Boolean);
+
+        await notifyFeishu("order", parts.join("｜"));
+      }
     }
   }
 }

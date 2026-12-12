@@ -257,7 +257,11 @@ export async function addCreditsToCustomer(
 
   if (error) throw error;
 
-  return Number((data as { balance?: number } | null)?.balance ?? 0);
+  const result = data as { applied?: boolean; balance?: number } | null;
+  return {
+    applied: Boolean(result?.applied),
+    balance: Number(result?.balance ?? 0),
+  };
 }
 
 export async function useCredits(
