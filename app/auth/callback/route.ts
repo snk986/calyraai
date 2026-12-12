@@ -2,6 +2,7 @@ import { createClient } from "@/utils/supabase/server";
 import { ensureCustomerInitialized } from "@/lib/auth/ensure-customer-initialized";
 import { trackServerUserEvent } from "@/lib/analytics/user-events-server";
 import { SEO_TOOL_PAGE_PATHS } from "@/config/seo-pages";
+import { maskEmail, notifyFeishu } from "@/lib/feishu";
 import { NextResponse } from "next/server";
 
 export async function GET(request: Request) {
@@ -29,7 +30,33 @@ export async function GET(request: Request) {
 
     if (user?.id) {
       try {
-        await ensureCustomerInitialized(user.id, user.email, "auth_callback");
+        const result = await ensureCustomerInitialized(
+          user.id,
+          user.email,
+          "auth_callback",
+        );
+
+        if (result?.created_customer) {
+          const provider =
+            typeof user.app_metadata?.provider === "string"
+              ? user.app_metadata.provider
+              : null;
+          const method =
+            provider === "google"
+              ? "Google"
+              : provider && provider !== "email"
+                ? provider
+                : "邮箱";
+
+          const parts = [
+            "🆕 新用户注册",
+            `方式：${method}`,
+            user.email ? `用户：${maskEmail(user.email)}` : null,
+            `时间：${new Date().toISOString()}`,
+          ].filter(Boolean);
+
+          await notifyFeishu("signup", parts.join("｜"));
+        }
       } catch (error) {
         console.error("Failed to ensure customer initialization:", error);
       }

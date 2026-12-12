@@ -11,6 +11,7 @@ import { baseUrl } from "@/lib/i18n/urls";
 import { trackServerFunnelEvent } from "@/lib/analytics/funnel-server";
 import { trackServerUserEvent } from "@/lib/analytics/user-events-server";
 import { SEO_TOOL_PAGE_PATHS } from "@/config/seo-pages";
+import { maskEmail, notifyFeishu } from "@/lib/feishu";
 
 function localePrefix(locale: Locale) {
   return locale === defaultLocale ? "" : `/${locale}`;
@@ -83,6 +84,18 @@ export const signUpAction = async (formData: FormData) => {
       properties: { locale, method: "email" },
       pathname: signUpPath,
     });
+
+    const signupEmail = data.user?.email ?? email;
+    await notifyFeishu(
+      "signup",
+      [
+        "🆕 新用户注册",
+        "方式：邮箱",
+        `用户：${maskEmail(signupEmail)}`,
+        `时间：${new Date().toISOString()}`,
+      ].join("｜"),
+    );
+
     return encodedRedirect(
       "success",
       data.session ? destination : signUpPath,
