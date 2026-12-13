@@ -36,7 +36,6 @@ export type SeoPageKey =
  * worldCupSongGenerator、blog 本身已各自处理 en-only，无需在此列。
  */
 const HARDCODED_EN_PAGE_KEYS: ReadonlySet<SeoPageKey> = new Set<SeoPageKey>([
-  "royaltyFreeAiMusicGenerator",
   "freeAiLyricsGenerator",
 ]);
 
@@ -57,6 +56,7 @@ const MARKETING_PAGE_KEYS: ReadonlySet<SeoPageKey> = new Set<SeoPageKey>([
   "rapLyricsGenerator",
   "aiParodySongGenerator",
   "christmasSongGenerator",
+  "royaltyFreeAiMusicGenerator",
   "about",
 ]);
 
@@ -72,6 +72,7 @@ const ES_INDEXABLE_PAGE_KEYS: ReadonlySet<SeoPageKey> = new Set<SeoPageKey>([
   "aiParodySongGenerator",
   "aiBirthdaySongGenerator",
   "aiLyricsGenerator",
+  "royaltyFreeAiMusicGenerator",
 ]);
 
 export function isLocalePageIndexable(

@@ -1987,6 +1987,130 @@
           "home": "Inicio de Calyra AI"
         }
       }
+    },
+    "royaltyFreeAiMusicGenerator": {
+      "seo": {
+        "title": "Generador de Música IA Libre de Regalías para Videos y Creadores | Calyra AI",
+        "description": "Crea música IA libre de regalías para YouTube, TikTok, podcasts, juegos, anuncios y redes sociales. Genera canciones con voces para proyectos de creadores y comerciales."
+      },
+      "hero": {
+        "eyebrow": "Guía de uso comercial",
+        "title": "Generador de Música IA Libre de Regalías para Videos, Podcasts, Juegos y Anuncios",
+        "description": "¿Necesitas música que puedas usar en proyectos de creadores o comerciales? Calyra AI te ayuda a crear canciones generadas por IA para YouTube, TikTok, podcasts, juegos, anuncios y redes sociales - según tu plan y nuestros términos.",
+        "ctaPrimary": "Empieza a Crear Música IA Libre de Regalías",
+        "ctaSecondary": "Ver Planes de Uso Comercial",
+        "useCases": {
+          "youtube": "Videos de YouTube",
+          "tiktok": "TikTok y Shorts",
+          "podcasts": "Podcasts",
+          "games": "Juegos",
+          "ads": "Anuncios y Videos de Marca",
+          "social": "Contenido para Redes Sociales"
+        }
+      },
+      "creatorContext": {
+        "eyebrow": "Contexto listo para creadores",
+        "title": "Música para creadores que necesitan pistas utilizables",
+        "body1": "Cuando los creadores buscan música IA libre de regalías, normalmente no solo buscan un generador de música. Quieren saber si la música se puede usar en proyectos reales como videos, anuncios, podcasts, juegos y contenido para redes sociales.",
+        "body2": "Calyra AI está diseñado para ayudar a los creadores a convertir ideas musicales simples, letras o direcciones de estilo en canciones generadas por IA que puedan apoyar proyectos de contenido reales."
+      },
+      "whereToUse": {
+        "title": "Dónde puedes usar la música generada por IA",
+        "items": {
+          "youtube": {
+            "title": "Videos de YouTube",
+            "description": "Canciones para pistas de introducción, música de salida y videos de creadores."
+          },
+          "tiktok": {
+            "title": "TikTok y Shorts",
+            "description": "Ideas de música cortas para videos sociales, ediciones y reels."
+          },
+          "podcasts": {
+            "title": "Podcasts",
+            "description": "Música de introducción, transiciones y audio de marca para episodios."
+          },
+          "games": {
+            "title": "Juegos",
+            "description": "Canciones para trailers de juegos indie, demos y contenido de streaming."
+          },
+          "ads": {
+            "title": "Anuncios y Videos de Marca",
+            "description": "Música para videos de producto, anuncios sociales y videos de página de destino."
+          },
+          "social": {
+            "title": "Contenido para Redes Sociales",
+            "description": "Música para Instagram, Reels, publicaciones de creadores y contenido de estilo de vida."
+          }
+        }
+      },
+      "whatRoyaltyFreeMeans": {
+        "title": "¿Qué significa libre de regalías?",
+        "body1": "Libre de regalías no siempre significa gratis para descargar o libre de todas las reglas. Por lo general, significa que no necesitas pagar regalías adicionales cada vez que la música se reproduce, publica o usa, siempre que tu uso siga la licencia o los términos aplicables.",
+        "body2Prefix": "Con Calyra AI, el uso comercial debe seguir los",
+        "body2Plans": "planes",
+        "body2Middle": "del usuario y los",
+        "body2Terms": "términos",
+        "body2Suffix": "de Calyra AI."
+      },
+      "howCalyraHelps": {
+        "title": "Cómo ayuda Calyra AI",
+        "body": "Calyra AI te ayuda a convertir una idea simple, letras o un estilo musical en una canción completa generada por IA. Esta página es una guía de casos de uso; la creación real de música ocurre en las herramientas existentes de Calyra AI.",
+        "openTool": "Abrir herramienta"
+      },
+      "tools": {
+        "songMaker": {
+          "title": "Creador de Canciones IA",
+          "description": "Para crear una canción completa generada por IA a partir de un simple prompt o idea."
+        },
+        "textToSong": {
+          "title": "Texto a Canción",
+          "description": "Para convertir una idea corta, un estado de ánimo, una escena o un concepto en música."
+        },
+        "lyricsToSong": {
+          "title": "Letra a Canción",
+          "description": "Para convertir letras existentes en una canción completa generada por IA."
+        }
+      },
+      "commercial": {
+        "title": "Antes de usar música IA comercialmente",
+        "body": "Para uso comercial, revisa siempre tu plan, los derechos de uso y los términos de la plataforma. Calyra AI está diseñado para proyectos de creadores, pero los usuarios deben evitar asumir que cualquier pista generada por IA esté garantizada como libre de derechos de autor o libre de riesgos en todas las situaciones.",
+        "paidTitle": "Uso comercial con planes pagos",
+        "paidBody": "Los usuarios pagos pueden usar las pistas descargadas de Calyra AI en proyectos de creadores y comerciales, como videos de YouTube, contenido de TikTok, podcasts, publicaciones en redes sociales, anuncios, juegos y videos de marca, sujeto a los Términos de Calyra AI.",
+        "freeNote": "Los usuarios gratuitos pueden probar ideas de canciones, pero el uso comercial y las descargas a largo plazo pueden depender del plan seleccionado.",
+        "readTerms": "Leer los Términos"
+      },
+      "faqTitle": "Preguntas Frecuentes sobre Música IA Libre de Regalías",
+      "faq": {
+        "one": {
+          "question": "¿La música generada por IA de Calyra AI es libre de regalías?",
+          "answer": "Calyra AI permite que los usuarios generen música para proyectos de creadores y comerciales según su plan y nuestros términos. Libre de regalías generalmente significa que no necesitas pagar regalías adicionales cada vez que se usa la pista, pero tu uso siempre debe seguir la licencia y los términos que se aplican a tu cuenta."
+        },
+        "two": {
+          "question": "¿Puedo usar la música de Calyra AI en YouTube?",
+          "answer": "Sí, puedes crear canciones IA para videos de YouTube, introducciones, salidas y contenido de creadores según tu plan y nuestros términos."
+        },
+        "three": {
+          "question": "¿Puedo usar la música para TikTok, Instagram y Shorts?",
+          "answer": "Sí. Puedes generar ideas de música cortas para TikTok, Instagram Reels, YouTube Shorts y contenido para redes sociales."
+        },
+        "four": {
+          "question": "¿Puedo generar música libre de regalías para videos?",
+          "answer": "Sí. Puedes crear canciones generadas por IA con voces y usarlas en videos, podcasts, juegos, anuncios y otros proyectos según tu plan y nuestros términos."
+        },
+        "five": {
+          "question": "¿Libre de regalías es lo mismo que libre de derechos de autor?",
+          "answer": "No. Libre de regalías generalmente significa que no necesitas pagar regalías adicionales por cada uso bajo los términos de la licencia. No siempre significa que no haya derechos de autor ni reglas de uso."
+        },
+        "six": {
+          "question": "¿Necesito habilidades musicales para usar Calyra AI?",
+          "answer": "No. Puedes describir tu idea en palabras simples, elegir un estilo y dejar que Calyra AI genere la canción."
+        }
+      },
+      "closing": {
+        "title": "Crea música IA para tu próximo proyecto de creador",
+        "body": "Crea canciones para videos, podcasts, juegos, anuncios y redes sociales con Calyra AI.",
+        "cta": "Empieza con el Creador de Canciones IA"
+      }
     }
   },
   "about": {

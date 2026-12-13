@@ -13,6 +13,7 @@ import {
   Sparkles,
   Video,
 } from "lucide-react";
+import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
 import { SEO_TOOL_PAGE_PATHS } from "@/config/seo-pages";
@@ -26,110 +27,32 @@ interface RoyaltyFreeAiMusicGeneratorPageProps {
   params: Promise<{ locale: Locale }>;
 }
 
+const pageKey = "royaltyFreeAiMusicGenerator";
 const pagePath = SEO_TOOL_PAGE_PATHS.royaltyFreeAiMusicGenerator;
-const pageTitle =
-  "Royalty-Free AI Music Generator for Videos & Creators | Calyra AI";
-const pageDescription =
-  "Create royalty-free AI music for YouTube, TikTok, podcasts, games, ads, and social media. Generate songs with vocals for creator and commercial projects.";
 
-const heroUseCases = [
-  { title: "YouTube Videos", icon: Video },
-  { title: "TikTok & Shorts", icon: Clapperboard },
-  { title: "Podcasts", icon: Podcast },
-  { title: "Games", icon: Gamepad2 },
-  { title: "Ads & Brand Videos", icon: Megaphone },
-  { title: "Social Media Content", icon: Sparkles },
-];
+const heroUseCaseIcons = {
+  youtube: Video,
+  tiktok: Clapperboard,
+  podcasts: Podcast,
+  games: Gamepad2,
+  ads: Megaphone,
+  social: Sparkles,
+} as const;
 
-const useCases = [
-  {
-    title: "YouTube Videos",
-    description: "Songs for intro tracks, outro music, and creator videos.",
-    icon: Video,
-  },
-  {
-    title: "TikTok & Shorts",
-    description: "Short-form music ideas for social videos, edits, and reels.",
-    icon: Clapperboard,
-  },
-  {
-    title: "Podcasts",
-    description: "Intro music, transitions, and branded audio for episodes.",
-    icon: Podcast,
-  },
-  {
-    title: "Games",
-    description: "Songs for indie game trailers, demos, and stream content.",
-    icon: Gamepad2,
-  },
-  {
-    title: "Ads & Brand Videos",
-    description: "Music for product videos, social ads, and landing page videos.",
-    icon: Megaphone,
-  },
-  {
-    title: "Social Media Content",
-    description: "Music for Instagram, Reels, creator posts, and lifestyle content.",
-    icon: Music2,
-  },
-];
+const useCaseIcons = {
+  youtube: Video,
+  tiktok: Clapperboard,
+  podcasts: Podcast,
+  games: Gamepad2,
+  ads: Megaphone,
+  social: Music2,
+} as const;
 
-const toolCards = [
-  {
-    title: "AI Song Maker",
-    description:
-      "For creating a complete AI-generated song from a simple prompt or idea.",
-    href: SEO_TOOL_PAGE_PATHS.aiSongMaker,
-    icon: Sparkles,
-  },
-  {
-    title: "Text to Song",
-    description:
-      "For turning a short idea, mood, scene, or concept into music.",
-    href: SEO_TOOL_PAGE_PATHS.aiTextToSong,
-    icon: Mic2,
-  },
-  {
-    title: "Lyrics to Song",
-    description:
-      "For turning existing lyrics into a complete AI-generated song.",
-    href: SEO_TOOL_PAGE_PATHS.aiLyricsToSong,
-    icon: Headphones,
-  },
-];
-
-const faqs = [
-  {
-    question: "Is AI-generated music from Calyra AI royalty-free?",
-    answer:
-      "Calyra AI lets users generate music for creator and commercial projects according to their plan and our terms. Royalty-free generally means you do not need to pay extra royalties every time the track is used, but your use should always follow the license and terms that apply to your account.",
-  },
-  {
-    question: "Can I use Calyra AI music on YouTube?",
-    answer:
-      "Yes, you can create AI songs for YouTube videos, intros, outros, and creator content according to your plan and our terms.",
-  },
-  {
-    question: "Can I use the music for TikTok, Instagram, and Shorts?",
-    answer:
-      "Yes. You can generate short-form music ideas for TikTok, Instagram Reels, YouTube Shorts, and social media content.",
-  },
-  {
-    question: "Can I generate royalty-free music for videos?",
-    answer:
-      "Yes. You can create AI-generated songs with vocals and use them in videos, podcasts, games, ads, and other projects according to your plan and our terms.",
-  },
-  {
-    question: "Is royalty-free the same as copyright-free?",
-    answer:
-      "No. Royalty-free usually means you do not need to pay extra royalties for each use under the license terms. It does not always mean there is no copyright or no usage rules.",
-  },
-  {
-    question: "Do I need music skills to use Calyra AI?",
-    answer:
-      "No. You can describe your idea in simple words, choose a style, and let Calyra AI generate the song.",
-  },
-];
+const toolIcons = {
+  songMaker: Sparkles,
+  textToSong: Mic2,
+  lyricsToSong: Headphones,
+} as const;
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
@@ -139,17 +62,21 @@ export async function generateMetadata({
   params,
 }: RoyaltyFreeAiMusicGeneratorPageProps): Promise<Metadata> {
   const { locale } = await params;
+  const t = await getTranslations({
+    locale,
+    namespace: `seoPages.${pageKey}.seo`,
+  });
   const url = absoluteLocaleUrl(locale, pagePath);
 
   return buildMarketingMetadata({
-    title: pageTitle,
-    description: pageDescription,
+    title: t("title"),
+    description: t("description"),
     url,
     locale,
-    pageKey: "royaltyFreeAiMusicGenerator",
+    pageKey,
     alternates: {
       canonical: url,
-      languages: localizedAlternates(pagePath, "royaltyFreeAiMusicGenerator", locale),
+      languages: localizedAlternates(pagePath, pageKey, locale),
     },
   });
 }
@@ -157,12 +84,38 @@ export async function generateMetadata({
 export default async function RoyaltyFreeAiMusicGeneratorPage({
   params,
 }: RoyaltyFreeAiMusicGeneratorPageProps) {
-  await params;
+  const { locale } = await params;
+  const t = await getTranslations(`seoPages.${pageKey}`);
   const songMakerHref = SEO_TOOL_PAGE_PATHS.aiSongMaker;
   const textToSongHref = SEO_TOOL_PAGE_PATHS.aiTextToSong;
   const lyricsToSongHref = SEO_TOOL_PAGE_PATHS.aiLyricsToSong;
   const pricingHref = "/pricing";
   const termsHref = "/terms";
+
+  const heroUseCaseKeys = [
+    "youtube",
+    "tiktok",
+    "podcasts",
+    "games",
+    "ads",
+    "social",
+  ] as const;
+  const useCaseKeys = [
+    "youtube",
+    "tiktok",
+    "podcasts",
+    "games",
+    "ads",
+    "social",
+  ] as const;
+  const toolKeys = ["songMaker", "textToSong", "lyricsToSong"] as const;
+  const faqKeys = ["one", "two", "three", "four", "five", "six"] as const;
+
+  const faqs = faqKeys.map((key) => ({
+    question: t(`faq.${key}.question`),
+    answer: t(`faq.${key}.answer`),
+  }));
+
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -190,22 +143,18 @@ export default async function RoyaltyFreeAiMusicGeneratorPage({
             <div className="grid gap-8 lg:grid-cols-[minmax(0,1.05fr)_minmax(340px,0.95fr)] lg:items-end">
               <div>
                 <p className="text-sm font-semibold uppercase tracking-normal text-primary">
-                  Commercial-use guide
+                  {t("hero.eyebrow")}
                 </p>
                 <h1 className="mt-4 max-w-5xl text-4xl font-black leading-none tracking-normal md:text-6xl">
-                  Royalty-Free AI Music Generator for Videos, Podcasts, Games,
-                  and Ads
+                  {t("hero.title")}
                 </h1>
                 <p className="mt-5 max-w-3xl text-base leading-7 text-slate-300 md:text-lg">
-                  Need music you can use in creator or commercial projects?
-                  Calyra AI helps you create AI-generated songs for YouTube,
-                  TikTok, podcasts, games, ads, and social media - according to
-                  your plan and our terms.
+                  {t("hero.description")}
                 </p>
                 <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                   <Button asChild size="lg" className="gap-2">
                     <Link href={songMakerHref}>
-                      Start Creating Royalty-Free AI Music
+                      {t("hero.ctaPrimary")}
                       <ArrowRight className="h-4 w-4" />
                     </Link>
                   </Button>
@@ -215,23 +164,24 @@ export default async function RoyaltyFreeAiMusicGeneratorPage({
                     variant="outline"
                     className="border-white/15 bg-white/5 text-white hover:bg-white/10 hover:text-white"
                   >
-                    <Link href={pricingHref}>View Commercial Use Plans</Link>
+                    <Link href={pricingHref}>{t("hero.ctaSecondary")}</Link>
                   </Button>
                 </div>
               </div>
 
               <div className="grid gap-3 sm:grid-cols-2">
-                {heroUseCases.map((item) => {
-                  const Icon = item.icon;
+                {heroUseCaseKeys.map((key) => {
+                  const Icon = heroUseCaseIcons[key];
+                  const title = t(`hero.useCases.${key}`);
 
                   return (
                     <div
-                      key={item.title}
+                      key={title}
                       className="rounded-lg border border-white/10 bg-white/[0.045] p-4"
                     >
                       <Icon className="h-5 w-5 text-primary" />
                       <p className="mt-3 text-sm font-semibold">
-                        {item.title}
+                        {title}
                       </p>
                     </div>
                   );
@@ -245,24 +195,15 @@ export default async function RoyaltyFreeAiMusicGeneratorPage({
           <div className="container grid gap-6 px-4 md:px-6 lg:grid-cols-[0.85fr_1.15fr]">
             <div>
               <p className="text-sm font-semibold uppercase tracking-normal text-primary">
-                Creator-ready context
+                {t("creatorContext.eyebrow")}
               </p>
               <h2 className="mt-3 text-3xl font-bold tracking-normal md:text-4xl">
-                Music for creators who need usable tracks
+                {t("creatorContext.title")}
               </h2>
             </div>
             <div className="space-y-4 text-base leading-8 text-slate-300">
-              <p>
-                When creators search for royalty-free AI music, they are
-                usually not just looking for a music generator. They want to
-                know if the music can be used in real projects like videos,
-                ads, podcasts, games, and social media content.
-              </p>
-              <p>
-                Calyra AI is designed to help creators turn simple music ideas,
-                lyrics, or style directions into AI-generated songs that can
-                support real content projects.
-              </p>
+              <p>{t("creatorContext.body1")}</p>
+              <p>{t("creatorContext.body2")}</p>
             </div>
           </div>
         </section>
@@ -271,24 +212,28 @@ export default async function RoyaltyFreeAiMusicGeneratorPage({
           <div className="container px-4 md:px-6">
             <div className="max-w-3xl">
               <h2 className="text-3xl font-bold tracking-normal md:text-4xl">
-                Where you can use AI-generated music
+                {t("whereToUse.title")}
               </h2>
             </div>
             <div className="mt-7 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-              {useCases.map((item) => {
-                const Icon = item.icon;
+              {useCaseKeys.map((key) => {
+                const Icon = useCaseIcons[key];
+                const itemTitle = t(`whereToUse.items.${key}.title`);
+                const itemDescription = t(
+                  `whereToUse.items.${key}.description`,
+                );
 
                 return (
                   <article
-                    key={item.title}
+                    key={itemTitle}
                     className="rounded-lg border border-white/10 bg-white/[0.045] p-6"
                   >
                     <Icon className="h-5 w-5 text-primary" />
                     <h3 className="mt-4 text-lg font-semibold tracking-normal">
-                      {item.title}
+                      {itemTitle}
                     </h3>
                     <p className="mt-3 text-sm leading-6 text-slate-400">
-                      {item.description}
+                      {itemDescription}
                     </p>
                   </article>
                 );
@@ -304,24 +249,21 @@ export default async function RoyaltyFreeAiMusicGeneratorPage({
             </div>
             <div>
               <h2 className="text-3xl font-bold tracking-normal md:text-4xl">
-                What does royalty-free mean?
+                {t("whatRoyaltyFreeMeans.title")}
               </h2>
               <p className="mt-4 text-base leading-8 text-slate-300">
-                Royalty-free does not always mean free to download or free from
-                all rules. It usually means you do not need to pay extra
-                royalties every time the music is played, published, or used,
-                as long as your use follows the license or terms that apply.
+                {t("whatRoyaltyFreeMeans.body1")}
               </p>
               <p className="mt-4 text-base leading-8 text-slate-300">
-                With Calyra AI, commercial use should follow the user's{" "}
+                {t("whatRoyaltyFreeMeans.body2Prefix")}{" "}
                 <Link href={pricingHref} className="text-primary underline">
-                  plans
+                  {t("whatRoyaltyFreeMeans.body2Plans")}
                 </Link>{" "}
-                and Calyra AI{" "}
+                {t("whatRoyaltyFreeMeans.body2Middle")}{" "}
                 <Link href={termsHref} className="text-primary underline">
-                  terms
+                  {t("whatRoyaltyFreeMeans.body2Terms")}
                 </Link>
-                .
+                {t("whatRoyaltyFreeMeans.body2Suffix")}
               </p>
             </div>
           </div>
@@ -331,34 +273,32 @@ export default async function RoyaltyFreeAiMusicGeneratorPage({
           <div className="container px-4 md:px-6">
             <div className="max-w-3xl">
               <h2 className="text-3xl font-bold tracking-normal md:text-4xl">
-                How Calyra AI helps
+                {t("howCalyraHelps.title")}
               </h2>
               <p className="mt-4 text-base leading-8 text-slate-300">
-                Calyra AI helps you turn a simple idea, lyrics, or music style
-                into a complete AI-generated song. This page is a use-case
-                guide; actual music creation happens in the existing Calyra AI
-                tools.
+                {t("howCalyraHelps.body")}
               </p>
             </div>
             <div className="mt-7 grid gap-4 md:grid-cols-3">
-              {toolCards.map((item, index) => {
-                const Icon = item.icon;
+              {toolKeys.map((key, index) => {
+                const Icon = toolIcons[key];
+                const itemTitle = t(`tools.${key}.title`);
 
                 return (
                   <Link
-                    key={item.title}
+                    key={itemTitle}
                     href={toolHrefs[index]}
                     className="rounded-lg border border-white/10 bg-white/[0.045] p-6 transition-colors hover:border-primary/50 hover:bg-white/[0.07]"
                   >
                     <Icon className="h-5 w-5 text-primary" />
                     <h3 className="mt-4 text-lg font-semibold tracking-normal">
-                      {item.title}
+                      {itemTitle}
                     </h3>
                     <p className="mt-3 text-sm leading-6 text-slate-400">
-                      {item.description}
+                      {t(`tools.${key}.description`)}
                     </p>
                     <span className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-primary">
-                      Open tool
+                      {t("howCalyraHelps.openTool")}
                       <ArrowRight className="h-4 w-4" />
                     </span>
                   </Link>
@@ -373,32 +313,24 @@ export default async function RoyaltyFreeAiMusicGeneratorPage({
             <div className="mx-auto max-w-4xl rounded-lg border border-white/10 bg-[#0f1117] p-6 md:p-8">
               <ShieldCheck className="h-6 w-6 text-primary" />
               <h2 className="mt-4 text-3xl font-bold tracking-normal md:text-4xl">
-                Before using AI music commercially
+                {t("commercial.title")}
               </h2>
               <p className="mt-4 text-base leading-8 text-slate-300">
-                For commercial use, always check your plan, usage rights, and
-                platform terms. Calyra AI is designed for creator projects, but
-                users should avoid assuming that any AI-generated track is
-                guaranteed to be copyright-free or risk-free in every
-                situation.
+                {t("commercial.body")}
               </p>
               <div className="mt-6 rounded-lg border border-white/10 bg-white/[0.045] p-5">
                 <h3 className="text-lg font-semibold tracking-normal">
-                  Commercial use with paid plans
+                  {t("commercial.paidTitle")}
                 </h3>
                 <p className="mt-3 text-sm leading-7 text-slate-300">
-                  Paid users can use downloaded Calyra AI tracks in creator and
-                  commercial projects such as YouTube videos, TikTok content,
-                  podcasts, social media posts, ads, games, and brand videos,
-                  subject to Calyra AI Terms.
+                  {t("commercial.paidBody")}
                 </p>
                 <p className="mt-3 text-sm leading-7 text-slate-400">
-                  Free users can test song ideas, but commercial use and
-                  long-term downloads may depend on the selected plan.
+                  {t("commercial.freeNote")}
                 </p>
               </div>
               <Button asChild className="mt-6">
-                <Link href={termsHref}>Read Terms</Link>
+                <Link href={termsHref}>{t("commercial.readTerms")}</Link>
               </Button>
             </div>
           </div>
@@ -408,7 +340,7 @@ export default async function RoyaltyFreeAiMusicGeneratorPage({
           <div className="container px-4 md:px-6">
             <div className="mx-auto max-w-4xl">
               <h2 className="text-3xl font-bold tracking-normal md:text-4xl">
-                Royalty-Free AI Music FAQ
+                {t("faqTitle")}
               </h2>
               <div className="mt-6 grid gap-3">
                 {faqs.map((item, index) => (
@@ -433,15 +365,14 @@ export default async function RoyaltyFreeAiMusicGeneratorPage({
         <section className="border-t border-white/10 py-12 md:py-16">
           <div className="container px-4 text-center md:px-6">
             <h2 className="mx-auto max-w-3xl text-3xl font-bold tracking-normal md:text-4xl">
-              Make AI music for your next creator project
+              {t("closing.title")}
             </h2>
             <p className="mx-auto mt-4 max-w-2xl text-base leading-7 text-slate-300">
-              Create songs for videos, podcasts, games, ads, and social media
-              with Calyra AI.
+              {t("closing.body")}
             </p>
             <Button asChild size="lg" className="mt-8 gap-2">
               <Link href={songMakerHref}>
-                Start with AI Song Maker
+                {t("closing.cta")}
                 <ArrowRight className="h-4 w-4" />
               </Link>
             </Button>

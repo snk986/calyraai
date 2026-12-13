@@ -1,0 +1,89 @@
+# Calyra AI
+
+> Calyra AI is an AI music creation platform that turns text prompts, lyrics, or personal stories into songs with vocals and instruments. You can generate lyrics, generate audio, and publish a shareable song page. This file provides a fuller reference for AI assistants: a description of each tool, plus licensing and contact information.
+
+### AI Song Maker
+
+https://calyraai.com/ai-song-maker
+
+Start from a prompt or lyrics, choose a style, and generate a complete AI song. The workflow takes a creative brief and produces structured lyrics and playable audio. You describe the mood, story, audience, vocal tone, and purpose, then select genre, energy, instruments, vocals, and arrangement. The result is a song with vocals, instruments, and a shareable report.
+
+### AI Text to Song
+
+https://calyraai.com/ai-text-to-song
+
+Turn a text prompt into a complete AI song. You describe a mood, story, genre, vocal style, or use case, and provide a title. The generator produces lyrics and audio from your text. This is suited to starting from a feeling, scene, or content idea when you do not have finished lyrics yet.
+
+### AI Lyrics to Song
+
+https://calyraai.com/ai-lyrics-to-song
+
+Turn existing lyrics into a full AI song. You paste your lyrics and add notes about emotion, chorus energy, vocal tone, or arrangement, then choose a style and title. The generator produces a track with vocals and instruments from your words.
+
+### AI Lyrics Generator
+
+https://calyraai.com/ai-lyrics-generator
+
+Generate structured song lyrics from a theme, story, or mood. You type a topic and choose a style and title. The result is ready-to-use lyrics with a clear verse and chorus structure that you can edit, then convert into a full song with vocals.
+
+### Rap Lyrics Generator
+
+https://calyraai.com/rap-lyrics-generator
+
+Write original rap lyrics without starting from a blank page. You describe a topic, mood, and delivery (rhyme style and structure). The generator writes verses, a hook, and rhyme schemes you can edit, then you can turn the lyrics into a full rap song with a beat and vocals.
+
+### AI Rap Generator
+
+https://calyraai.com/ai-rap-generator
+
+Turn a line, mood, or story into a complete rap song. You describe the topic and energy, then set the flow and vocal character and give the track a title. The result is an original rap with verses, a hook, and a beat matching your direction.
+
+### AI Parody Song Generator
+
+https://calyraai.com/ai-parody-song-generator
+
+Create an original funny parody song. You describe the subject you want to poke fun at, the tone, and the musical style. The generator writes original words and a new tune, so it does not copy the lyrics or melody of any existing song.
+
+### AI Birthday Song Generator
+
+https://calyraai.com/ai-birthday-song-generator
+
+Create a personalized birthday song. You provide a name, who the song is for, a personal message or memory, and a music style. The generator produces a happy birthday song with personalized lyrics and style.
+
+### Royalty-Free AI Music Generator
+
+https://calyraai.com/royalty-free-ai-music-generator
+
+A commercial-use guide for creating AI music for creator and commercial projects such as YouTube videos, TikTok, podcasts, games, ads, and social media. It explains what royalty-free means and how commercial use follows your plan and Calyra AI Terms. Actual music creation happens in the main tools.
+
+### World Cup Song Generator
+
+https://calyraai.com/world-cup-song-generator
+
+Create World Cup fan chants, country songs, soccer video music, and match-day tracks. You choose a country and vibe, and the generator produces a stadium-style song for YouTube, TikTok, podcasts, ads, and social media.
+
+### Christmas Song Generator
+
+https://calyraai.com/christmas-song-generator
+
+Create a personalized Christmas song. You provide a name, who it is for, a holiday message, and a music style. The generator prepares an original holiday song with vocals and instruments for gifts, cards, or video soundtracks.
+
+### Free Lyrics to Song Generator
+
+https://calyraai.com/free-ai-lyrics-generator
+
+Choose ready-made lyrics and matched music styles, then turn the lyrics into a complete AI song. This page offers a library of song templates with lyrics and style pairings as a starting point.
+
+## Pricing and licensing
+
+Calyra AI offers credit packs and subscriptions. Paid features include credit packs and subscription plans; charges are processed by payment providers, and refund eligibility is governed by the Refund Policy.
+
+Subscriptions are offered as Basic and Pro plans with monthly or yearly billing. Free accounts start with a limited number of credits for a few complete songs, and free-user songs are stored for a limited time. Songs generated during an active subscription are kept long-term.
+
+You retain rights to the inputs you submit, and, subject to the Terms of Service, you may use the outputs generated for your account. Paid users can download generated songs and use them commercially for creator and business projects, within the rights described in the Terms of Service. Commercial use and long-term downloads for free users depend on the selected plan. Always check your plan, usage rights, and platform terms before using music commercially.
+
+See [Pricing](https://calyraai.com/pricing) for current plans, and the [Terms of Service](https://calyraai.com/terms) for the full rules.
+
+## Contact
+
+Contact support at support@calyraai.com.

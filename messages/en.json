@@ -1316,6 +1316,130 @@
           "home": "Calyra AI home"
         }
       }
+    },
+    "royaltyFreeAiMusicGenerator": {
+      "seo": {
+        "title": "Royalty-Free AI Music Generator for Videos & Creators | Calyra AI",
+        "description": "Create royalty-free AI music for YouTube, TikTok, podcasts, games, ads, and social media. Generate songs with vocals for creator and commercial projects."
+      },
+      "hero": {
+        "eyebrow": "Commercial-use guide",
+        "title": "Royalty-Free AI Music Generator for Videos, Podcasts, Games, and Ads",
+        "description": "Need music you can use in creator or commercial projects? Calyra AI helps you create AI-generated songs for YouTube, TikTok, podcasts, games, ads, and social media - according to your plan and our terms.",
+        "ctaPrimary": "Start Creating Royalty-Free AI Music",
+        "ctaSecondary": "View Commercial Use Plans",
+        "useCases": {
+          "youtube": "YouTube Videos",
+          "tiktok": "TikTok & Shorts",
+          "podcasts": "Podcasts",
+          "games": "Games",
+          "ads": "Ads & Brand Videos",
+          "social": "Social Media Content"
+        }
+      },
+      "creatorContext": {
+        "eyebrow": "Creator-ready context",
+        "title": "Music for creators who need usable tracks",
+        "body1": "When creators search for royalty-free AI music, they are usually not just looking for a music generator. They want to know if the music can be used in real projects like videos, ads, podcasts, games, and social media content.",
+        "body2": "Calyra AI is designed to help creators turn simple music ideas, lyrics, or style directions into AI-generated songs that can support real content projects."
+      },
+      "whereToUse": {
+        "title": "Where you can use AI-generated music",
+        "items": {
+          "youtube": {
+            "title": "YouTube Videos",
+            "description": "Songs for intro tracks, outro music, and creator videos."
+          },
+          "tiktok": {
+            "title": "TikTok & Shorts",
+            "description": "Short-form music ideas for social videos, edits, and reels."
+          },
+          "podcasts": {
+            "title": "Podcasts",
+            "description": "Intro music, transitions, and branded audio for episodes."
+          },
+          "games": {
+            "title": "Games",
+            "description": "Songs for indie game trailers, demos, and stream content."
+          },
+          "ads": {
+            "title": "Ads & Brand Videos",
+            "description": "Music for product videos, social ads, and landing page videos."
+          },
+          "social": {
+            "title": "Social Media Content",
+            "description": "Music for Instagram, Reels, creator posts, and lifestyle content."
+          }
+        }
+      },
+      "whatRoyaltyFreeMeans": {
+        "title": "What does royalty-free mean?",
+        "body1": "Royalty-free does not always mean free to download or free from all rules. It usually means you do not need to pay extra royalties every time the music is played, published, or used, as long as your use follows the license or terms that apply.",
+        "body2Prefix": "With Calyra AI, commercial use should follow the user's",
+        "body2Plans": "plans",
+        "body2Middle": "and Calyra AI",
+        "body2Terms": "terms",
+        "body2Suffix": "."
+      },
+      "howCalyraHelps": {
+        "title": "How Calyra AI helps",
+        "body": "Calyra AI helps you turn a simple idea, lyrics, or music style into a complete AI-generated song. This page is a use-case guide; actual music creation happens in the existing Calyra AI tools.",
+        "openTool": "Open tool"
+      },
+      "tools": {
+        "songMaker": {
+          "title": "AI Song Maker",
+          "description": "For creating a complete AI-generated song from a simple prompt or idea."
+        },
+        "textToSong": {
+          "title": "Text to Song",
+          "description": "For turning a short idea, mood, scene, or concept into music."
+        },
+        "lyricsToSong": {
+          "title": "Lyrics to Song",
+          "description": "For turning existing lyrics into a complete AI-generated song."
+        }
+      },
+      "commercial": {
+        "title": "Before using AI music commercially",
+        "body": "For commercial use, always check your plan, usage rights, and platform terms. Calyra AI is designed for creator projects, but users should avoid assuming that any AI-generated track is guaranteed to be copyright-free or risk-free in every situation.",
+        "paidTitle": "Commercial use with paid plans",
+        "paidBody": "Paid users can use downloaded Calyra AI tracks in creator and commercial projects such as YouTube videos, TikTok content, podcasts, social media posts, ads, games, and brand videos, subject to Calyra AI Terms.",
+        "freeNote": "Free users can test song ideas, but commercial use and long-term downloads may depend on the selected plan.",
+        "readTerms": "Read Terms"
+      },
+      "faqTitle": "Royalty-Free AI Music FAQ",
+      "faq": {
+        "one": {
+          "question": "Is AI-generated music from Calyra AI royalty-free?",
+          "answer": "Calyra AI lets users generate music for creator and commercial projects according to their plan and our terms. Royalty-free generally means you do not need to pay extra royalties every time the track is used, but your use should always follow the license and terms that apply to your account."
+        },
+        "two": {
+          "question": "Can I use Calyra AI music on YouTube?",
+          "answer": "Yes, you can create AI songs for YouTube videos, intros, outros, and creator content according to your plan and our terms."
+        },
+        "three": {
+          "question": "Can I use the music for TikTok, Instagram, and Shorts?",
+          "answer": "Yes. You can generate short-form music ideas for TikTok, Instagram Reels, YouTube Shorts, and social media content."
+        },
+        "four": {
+          "question": "Can I generate royalty-free music for videos?",
+          "answer": "Yes. You can create AI-generated songs with vocals and use them in videos, podcasts, games, ads, and other projects according to your plan and our terms."
+        },
+        "five": {
+          "question": "Is royalty-free the same as copyright-free?",
+          "answer": "No. Royalty-free usually means you do not need to pay extra royalties for each use under the license terms. It does not always mean there is no copyright or no usage rules."
+        },
+        "six": {
+          "question": "Do I need music skills to use Calyra AI?",
+          "answer": "No. You can describe your idea in simple words, choose a style, and let Calyra AI generate the song."
+        }
+      },
+      "closing": {
+        "title": "Make AI music for your next creator project",
+        "body": "Create songs for videos, podcasts, games, ads, and social media with Calyra AI.",
+        "cta": "Start with AI Song Maker"
+      }
     }
   },
   "create": {
