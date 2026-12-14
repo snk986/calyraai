@@ -287,6 +287,8 @@ export default async function Home({ params }: HomePageProps) {
     "q12",
     "q13",
     "q14",
+    "q15",
+    "q16",
   ].map((key) => ({
     question: t(`faq.${key}`),
     answer: t(`faq.${key.replace("q", "a")}`),

@@ -304,7 +304,11 @@
       "q13": "Posso continuar usando meu plano depois de cancelar a assinatura?",
       "a13": "Sim. Se você cancelar, seu plano continua ativo até o fim do período de cobrança atual, e você mantém os benefícios do plano até essa data.",
       "q14": "Recebo meus créditos de volta se uma música não for gerada?",
-      "a14": "Sim. Se uma música não for gerada, os créditos usados naquela geração são devolvidos à sua conta automaticamente."
+      "a14": "Sim. Se uma música não for gerada, os créditos usados naquela geração são devolvidos à sua conta automaticamente.",
+      "q15": "Como funcionam os direitos comerciais e quem é responsável pelas minhas letras e prompts?",
+      "a15": "Você mantém os direitos sobre as letras e os prompts que envia. Você é responsável pela atividade da sua conta e por cumprir a lei, e não deve enviar conteúdo ilegal, infrator ou prejudicial. Usuários pagos podem usar comercialmente as músicas baixadas dentro dos direitos descritos em nossos Termos de Serviço.",
+      "q16": "Existe um app do Calyra AI?",
+      "a16": "Não há um app separado. Você pode usar o Calyra AI diretamente no navegador do seu celular ou do seu computador."
     },
     "toolsDirectory": {
       "eyebrow": "Todas as ferramentas de música",
