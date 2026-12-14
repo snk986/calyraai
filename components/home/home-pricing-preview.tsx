@@ -3,6 +3,8 @@
 import { useState } from "react";
 import { Check } from "lucide-react";
 import { trackClarityEvent } from "@/lib/analytics/clarity";
+import { PricingBuyButton } from "@/components/pricing/pricing-buy-button";
+import type { Locale } from "@/i18n/routing";
 
 export type HomePlanData = {
   tierId: string;
@@ -12,6 +14,7 @@ export type HomePlanData = {
   perSong: number;
   features: string[];
   bestValue: boolean;
+  originalPrice: number | null;
 };
 
 export type HomePricingPreviewProps = {
@@ -24,7 +27,7 @@ export type HomePricingPreviewProps = {
     basic: HomePlanData;
     pro: HomePlanData;
   };
-  creditPacks: { name: string; price: string; songs: number }[];
+  creditPacks: { name: string; price: string; songs: number; tierId: string }[];
   discountPercent: number;
   labels: {
     monthly: string;
@@ -45,6 +48,7 @@ export type HomePricingPreviewProps = {
   pricingHref: string;
   refundHref: string;
   termsHref: string;
+  locale: Locale;
 };
 
 export function HomePricingPreview({
@@ -56,6 +60,7 @@ export function HomePricingPreview({
   pricingHref,
   refundHref,
   termsHref,
+  locale,
 }: HomePricingPreviewProps) {
   const [billing, setBilling] = useState<"monthly" | "yearly">("monthly");
   const basic = billing === "monthly" ? monthly.basic : yearly.basic;
@@ -90,7 +95,7 @@ export function HomePricingPreview({
             {labels.yearly}
           </button>
         </div>
-        {billing === "yearly" && (
+        {billing === "yearly" && discountPercent > 0 && (
           <span className="ml-3 rounded-full bg-emerald-500/20 px-3 py-1 text-xs font-semibold text-emerald-200">
             {labels.savePrefix} {discountPercent}%
           </span>
@@ -117,6 +122,11 @@ export function HomePricingPreview({
         <article className="flex flex-col rounded-2xl border border-white/10 bg-white/[0.055] p-5 text-left">
           <h3 className="text-lg font-bold">{basic.name}</h3>
           <p className="mt-3 text-3xl font-black">
+            {basic.originalPrice != null ? (
+              <span className="mr-2 text-base font-normal text-slate-500 line-through">
+                ${basic.originalPrice.toFixed(2)}
+              </span>
+            ) : null}
             {`$${basic.price}`}
             <span className="ml-1 text-base font-normal text-slate-400">
               {perPeriod}
@@ -146,6 +156,11 @@ export function HomePricingPreview({
           )}
           <h3 className="text-lg font-bold">{pro.name}</h3>
           <p className="mt-3 text-3xl font-black">
+            {pro.originalPrice != null ? (
+              <span className="mr-2 text-base font-normal text-slate-500 line-through">
+                ${pro.originalPrice.toFixed(2)}
+              </span>
+            ) : null}
             {`$${pro.price}`}
             <span className="ml-1 text-base font-normal text-slate-400">
               {perPeriod}
@@ -169,25 +184,35 @@ export function HomePricingPreview({
       </div>
 
       {creditPacks.length > 0 && (
-        <div className="mt-5 flex flex-col items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.04] px-5 py-4 sm:flex-row sm:justify-between">
+        <div className="mt-5 grid gap-3 rounded-2xl border border-white/10 bg-white/[0.04] px-5 py-4">
           <p className="text-sm text-slate-300">{labels.creditPacksLabel}</p>
-          <div className="flex flex-wrap items-center justify-center gap-3">
+          <div className="grid gap-3 sm:grid-cols-2">
             {creditPacks.map((pack) => (
-              <span
-                key={pack.name}
-                className="rounded-full border border-white/10 bg-white/[0.06] px-3 py-1 text-sm text-slate-200"
+              <div
+                key={pack.tierId}
+                className="flex flex-col items-center gap-3 rounded-xl border border-white/10 bg-white/[0.05] p-4 text-center"
               >
-                {pack.name} — {pack.price} ({`${pack.songs} ${labels.songsUnit}`})
-              </span>
+                <span className="text-base font-bold text-white">
+                  {pack.name}
+                </span>
+                <span className="text-sm text-slate-300">
+                  {pack.price} ({`${pack.songs} ${labels.songsUnit}`})
+                </span>
+                <PricingBuyButton
+                  tierId={pack.tierId}
+                  locale={locale}
+                  featured={pack.tierId === "standard"}
+                />
+              </div>
             ))}
-            <a
-              href={pricingHref}
-              onClick={() => trackClarityEvent("pricing_cta_clicked")}
-              className="text-sm font-semibold text-emerald-300 hover:underline"
-            >
-              {labels.creditPacksLink}
-            </a>
           </div>
+          <a
+            href={pricingHref}
+            onClick={() => trackClarityEvent("pricing_cta_clicked")}
+            className="text-sm font-semibold text-emerald-300 hover:underline"
+          >
+            {labels.creditPacksLink}
+          </a>
         </div>
       )}
 

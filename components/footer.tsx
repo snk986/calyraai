@@ -11,6 +11,8 @@ type FooterLink = {
   prefetch?: boolean;
   rel?: string;
   target?: string;
+  /** 静态文件链接（如 llms.txt），不走 i18n 前缀。 */
+  raw?: boolean;
 };
 
 type FooterLinkGroup = {
@@ -21,7 +23,7 @@ type FooterLinkGroup = {
 export function Footer() {
   const t = useTranslations("footer");
   const locale = useLocale();
-  const productLinks: FooterLink[] = [
+  const musicToolsLinks: FooterLink[] = [
     { label: t("aiSongMaker"), href: "/ai-song-maker", prefetch: false },
     { label: t("textToSong"), href: "/ai-text-to-song", prefetch: false },
     {
@@ -29,7 +31,15 @@ export function Footer() {
       href: "/ai-lyrics-to-song",
       prefetch: false,
     },
+    {
+      label: t("royaltyFreeAiMusic"),
+      href: "/royalty-free-ai-music-generator",
+    },
+  ];
+  const lyricsAndNamesLinks: FooterLink[] = [
     { label: t("aiLyricsGenerator"), href: "/ai-lyrics-generator" },
+    { label: t("rapLyricsGenerator"), href: "/rap-lyrics-generator" },
+    { label: t("aiRapGenerator"), href: "/ai-rap-generator" },
     {
       label: t("aiBirthdaySongGenerator"),
       href: "/ai-birthday-song-generator",
@@ -38,16 +48,11 @@ export function Footer() {
       label: t("christmasSongGenerator"),
       href: "/christmas-song-generator",
     },
-    { label: t("aiRapGenerator"), href: "/ai-rap-generator" },
-    { label: t("rapLyricsGenerator"), href: "/rap-lyrics-generator" },
     {
       label: t("aiParodySongGenerator"),
       href: "/ai-parody-song-generator",
     },
-    {
-      label: "Royalty-Free AI Music",
-      href: "/royalty-free-ai-music-generator",
-    },
+    { label: t("freeLyricsTemplates"), href: "/free-ai-lyrics-generator" },
     ...(locale === defaultLocale
       ? [
           {
@@ -56,16 +61,36 @@ export function Footer() {
           },
         ]
       : []),
+  ];
+  const resourcesLinks: FooterLink[] = [
     { label: t("pricing"), href: "/pricing", prefetch: false },
+    { label: t("about"), href: "/about" },
+    { label: t("blog"), href: "/blog" },
+    {
+      label: "llms.txt",
+      href: "/llms.txt",
+      prefetch: false,
+      raw: true,
+    },
+    {
+      label: "llms-full.txt",
+      href: "/llms-full.txt",
+      prefetch: false,
+      raw: true,
+    },
   ];
   const footerLinks: FooterLinkGroup[] = [
     {
-      title: t("product"),
-      links: productLinks,
+      title: t("musicTools"),
+      links: musicToolsLinks,
     },
     {
-      title: t("company"),
-      links: [{ label: t("about"), href: "/about" }],
+      title: t("lyricsAndNames"),
+      links: lyricsAndNamesLinks,
+    },
+    {
+      title: t("resources"),
+      links: resourcesLinks,
     },
     {
       title: t("legal"),
@@ -108,18 +133,30 @@ export function Footer() {
               <div key={group.title} className="min-w-0 flex flex-col gap-3">
                 <h3 className="text-sm font-medium">{group.title}</h3>
                 <nav className="flex flex-col gap-2">
-                  {group.links.map((link) => (
-                    <Link
-                      key={link.href}
-                      href={link.href}
-                      prefetch={link.prefetch}
-                      target={link.target}
-                      rel={link.rel}
-                      className="break-words text-sm text-muted-foreground transition-colors hover:text-primary"
-                    >
-                      {link.label}
-                    </Link>
-                  ))}
+                  {group.links.map((link) =>
+                    link.raw ? (
+                      <a
+                        key={link.href}
+                        href={link.href}
+                        target={link.target}
+                        rel={link.rel}
+                        className="break-words text-sm text-muted-foreground transition-colors hover:text-primary"
+                      >
+                        {link.label}
+                      </a>
+                    ) : (
+                      <Link
+                        key={link.href}
+                        href={link.href}
+                        prefetch={link.prefetch}
+                        target={link.target}
+                        rel={link.rel}
+                        className="break-words text-sm text-muted-foreground transition-colors hover:text-primary"
+                      >
+                        {link.label}
+                      </Link>
+                    ),
+                  )}
                 </nav>
               </div>
             ))}

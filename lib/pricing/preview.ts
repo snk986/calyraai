@@ -8,12 +8,15 @@ export type PricingPreviewPlan = {
   perSong: number;
   features: string[];
   bestValue: boolean;
+  /** 划线原价（仅当能从月付价×12 与年付价算出折扣时才有值）。 */
+  originalPrice: number | null;
 };
 
 export type PricingPreviewCreditPack = {
   name: string;
   price: string;
   songs: number;
+  tierId: string;
 };
 
 export type PricingPreviewData = {
@@ -88,6 +91,7 @@ export function buildPricingPreviewData(
     perSong: perSong(basicMonthly?.priceValue ?? 0, basicMonthlySongs),
     features: features.basic,
     bestValue: false,
+    originalPrice: null,
   };
   const proMonthlyPlan: PricingPreviewPlan = {
     tierId: proMonthly?.id ?? "pro_monthly",
@@ -97,6 +101,7 @@ export function buildPricingPreviewData(
     perSong: perSong(proMonthly?.priceValue ?? 0, proMonthlySongs),
     features: features.pro,
     bestValue: true,
+    originalPrice: null,
   };
 
   // Yearly tiers store creditAmount for the full year. To keep the card's
@@ -107,6 +112,22 @@ export function buildPricingPreviewData(
   const basicYearlySongs = Math.round(basicYearlyTotalSongs / 12);
   const proYearlySongs = Math.round(proYearlyTotalSongs / 12);
 
+  // 划线原价 = 月付价 × 12。只有月付价、年付价都存在且月付价 > 0 时，
+  // 才能算出有意义的折扣，才显示划线原价；否则显示 null（不显示）。
+  function yearlyOriginalPrice(
+    monthlyPrice: number | undefined,
+    yearlyPrice: number | undefined,
+  ): number | null {
+    if (!monthlyPrice || monthlyPrice <= 0 || !yearlyPrice || yearlyPrice <= 0) {
+      return null;
+    }
+    const yearlyEquivalent = monthlyPrice * 12;
+    if (yearlyEquivalent <= yearlyPrice) {
+      return null;
+    }
+    return yearlyEquivalent;
+  }
+
   const basicYearlyPlan: PricingPreviewPlan = {
     tierId: basicYearly?.id ?? "basic_yearly",
     name: names.basic,
@@ -115,6 +136,10 @@ export function buildPricingPreviewData(
     perSong: perSong(basicYearly?.priceValue ?? 0, basicYearlyTotalSongs),
     features: features.basic,
     bestValue: false,
+    originalPrice: yearlyOriginalPrice(
+      basicMonthly?.priceValue,
+      basicYearly?.priceValue,
+    ),
   };
   const proYearlyPlan: PricingPreviewPlan = {
     tierId: proYearly?.id ?? "pro_yearly",
@@ -124,6 +149,10 @@ export function buildPricingPreviewData(
     perSong: perSong(proYearly?.priceValue ?? 0, proYearlyTotalSongs),
     features: features.pro,
     bestValue: true,
+    originalPrice: yearlyOriginalPrice(
+      proMonthly?.priceValue,
+      proYearly?.priceValue,
+    ),
   };
 
   const discountPercent = computeYearlyDiscountPercent(
@@ -145,6 +174,7 @@ export function buildPricingPreviewData(
       name: pack.name,
       price: pack.price,
       songs: tierSongs(pack),
+      tierId: pack.id,
     })),
     discountPercent,
   };

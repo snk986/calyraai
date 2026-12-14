@@ -41,6 +41,8 @@ import { buildMarketingMetadata } from "@/lib/seo/metadata";
 import { createServiceRoleClient } from "@/utils/supabase/service-role";
 import { RelatedTools } from "@/components/seo/related-tools";
 import { relatedTools } from "@/config/related-tools";
+import { TOOL_DIRECTORY_GROUPS } from "@/config/tools-directory";
+import { baseUrl } from "@/lib/i18n/urls";
 
 interface HomePageProps {
   params: Promise<{ locale: Locale }>;
@@ -283,6 +285,8 @@ export default async function Home({ params }: HomePageProps) {
     "q10",
     "q11",
     "q12",
+    "q13",
+    "q14",
   ].map((key) => ({
     question: t(`faq.${key}`),
     answer: t(`faq.${key.replace("q", "a")}`),
@@ -475,6 +479,53 @@ export default async function Home({ params }: HomePageProps) {
           </p>
         </div>
         <MusicGallery songs={gallerySongs} />
+      </section>
+
+      <section className="bg-[#050509] py-16">
+        <div className="container px-4 md:px-6">
+          <div className="grid gap-8 rounded-[36px] border border-white/20 bg-[radial-gradient(circle_at_15%_0%,rgba(139,92,246,0.16),transparent_30%),rgba(255,255,255,0.052)] px-6 py-10 md:px-10 lg:grid-cols-2 lg:items-center">
+            <div>
+              <p className="text-sm font-black uppercase text-violet-300">
+                {t("publicSong.eyebrow")}
+              </p>
+              <h2 className="mt-3 text-4xl font-black leading-tight tracking-normal md:text-5xl">
+                {t("publicSong.title")}
+              </h2>
+              <p className="mt-4 max-w-xl leading-8 text-slate-400">
+                {t("publicSong.subtitle")}
+              </p>
+              <ul className="mt-5 max-w-xl space-y-2.5">
+                {["lyrics", "cover", "play", "report"].map((key) => (
+                  <li
+                    key={key}
+                    className="flex items-start gap-2.5 text-sm leading-6 text-slate-300"
+                  >
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-violet-400" />
+                    {t(`publicSong.points.${key}`)}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div className="flex flex-col items-start gap-4 lg:items-end">
+              <div className="flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.06] p-4">
+                <span className="text-2xl font-black text-white">
+                  {t("publicSong.exampleTitle")}
+                </span>
+              </div>
+              <Button
+                asChild
+                className="h-12 rounded-2xl bg-gradient-to-br from-violet-500 to-pink-600 px-5 font-black"
+              >
+                <Link
+                  href="/song/a865f561-4821-4029-ac17-403dbbe11484"
+                  prefetch={false}
+                >
+                  {t("publicSong.exampleCta")}
+                </Link>
+              </Button>
+            </div>
+          </div>
+        </div>
       </section>
 
       <MarketingSection
@@ -689,6 +740,7 @@ export default async function Home({ params }: HomePageProps) {
               yearly={pricingData.yearly}
               creditPacks={pricingData.creditPacks}
               discountPercent={pricingData.discountPercent}
+              locale={locale}
               labels={{
                 monthly: t("pricingPreview.monthly"),
                 yearly: t("pricingPreview.yearly"),
@@ -769,6 +821,78 @@ export default async function Home({ params }: HomePageProps) {
               </details>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="border-t border-white/10 bg-[#0a0c10] py-16">
+        <div className="container px-4 md:px-6">
+          <div className="mb-8 max-w-3xl">
+            <p className="text-sm font-black uppercase text-violet-300">
+              {t("toolsDirectory.eyebrow")}
+            </p>
+            <h2 className="mt-3 text-4xl font-black leading-tight tracking-normal md:text-5xl">
+              {t("toolsDirectory.title")}
+            </h2>
+            <p className="mt-4 leading-8 text-slate-400">
+              {t("toolsDirectory.subtitle")}
+            </p>
+          </div>
+          {TOOL_DIRECTORY_GROUPS.map((group) => (
+            <div key={group.key} className="mt-8">
+              <h3 className="text-lg font-bold tracking-normal text-slate-200">
+                {t(`toolsDirectory.groups.${group.key}`)}
+              </h3>
+              <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                {group.items.map((item) => (
+                  <article
+                    key={item.id}
+                    className="flex flex-col rounded-2xl border border-white/10 bg-white/[0.055] p-5 transition hover:border-white/20 hover:bg-white/[0.085]"
+                  >
+                    <h4 className="text-base font-bold text-white">
+                      <Link
+                        href={item.href}
+                        prefetch={false}
+                        className="hover:underline"
+                      >
+                        {t(`toolsDirectory.items.${item.id}.name`)}
+                      </Link>
+                    </h4>
+                    <p className="mt-2 text-sm leading-6 text-slate-400">
+                      {t(`toolsDirectory.items.${item.id}.blurb`)}
+                    </p>
+                    <ul className="mt-3 flex-1 space-y-1.5">
+                      {[0, 1, 2].map((i) => {
+                        const point = t.has(
+                          `toolsDirectory.items.${item.id}.points.${i}`,
+                        )
+                          ? t(`toolsDirectory.items.${item.id}.points.${i}`)
+                          : null;
+                        if (!point) return null;
+                        return (
+                          <li
+                            key={i}
+                            className="flex items-start gap-2 text-sm leading-6 text-slate-400"
+                          >
+                            <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-violet-400" />
+                            {point}
+                          </li>
+                        );
+                      })}
+                    </ul>
+                    <div className="mt-4">
+                      <Link
+                        href={item.href}
+                        prefetch={false}
+                        className="text-sm font-semibold text-violet-300 hover:underline"
+                      >
+                        {t(`toolsDirectory.items.${item.id}.name`)}
+                      </Link>
+                    </div>
+                  </article>
+                ))}
+              </div>
+            </div>
+          ))}
         </div>
       </section>
 

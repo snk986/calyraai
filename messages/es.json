@@ -38,6 +38,12 @@
     "gallery": "Galeria",
     "styles": "Estilos",
     "create": "Crear",
+    "musicTools": "Herramientas de música",
+    "lyricsAndNames": "Letras y nombres",
+    "resources": "Recursos",
+    "blog": "Blog",
+    "royaltyFreeAiMusic": "Música IA libre de regalías",
+    "freeLyricsTemplates": "Plantillas de letras para canciones",
     "textToSong": "Texto a canción",
     "lyricsToSong": "Letra a canción",
     "aiLyricsGenerator": "Generador de letras con IA",
@@ -294,7 +300,143 @@
       "q11": "¿Dos canciones con IA pueden sonar parecidas?",
       "a11": "Sí, instrucciones y estilos similares pueden producir resultados parecidos. Para obtener pistas más distintivas, varía tu instrucción, género, tipo de voz e instrumentos entre generaciones.",
       "q12": "¿Qué formato de archivo y duración recibo?",
-      "a12": "Los planes pagos descargan las canciones como archivos MP3, normalmente de 2 a 3 minutos de duración. La duración exacta varía según tu instrucción y estilo."
+      "a12": "Los planes pagos descargan las canciones como archivos MP3, normalmente de 2 a 3 minutos de duración. La duración exacta varía según tu instrucción y estilo.",
+      "q13": "¿Puedo seguir usando mi plan después de cancelar la suscripción?",
+      "a13": "Sí. Si cancelas, tu plan sigue activo hasta el final del período de facturación actual y conservas los beneficios del plan hasta esa fecha.",
+      "q14": "¿Recupero mis créditos si una canción no se genera?",
+      "a14": "Sí. Si una canción no se genera, los créditos usados para esa generación se devuelven a tu cuenta automáticamente."
+    },
+    "toolsDirectory": {
+      "eyebrow": "Todas las herramientas de música",
+      "title": "Encuentra la herramienta adecuada para tu canción",
+      "subtitle": "Cada herramienta de abajo es una página real de Calyra AI. Elige la que coincida con lo que quieres crear.",
+      "groups": {
+        "musicTools": "Herramientas de música",
+        "lyricsAndNames": "Letras y nombres"
+      },
+      "items": {
+        "aiSongMaker": {
+          "name": "AI Song Maker",
+          "blurb": "Crea canciones completas con IA desde prompts de texto, letras, estilos e ideas con voces e instrumentos.",
+          "points": [
+            "Empieza desde un prompt o tus propias letras",
+            "Elige género, voces y arreglo",
+            "Genera una canción completa con un informe compartible"
+          ]
+        },
+        "aiTextToSong": {
+          "name": "AI Text to Song",
+          "blurb": "Convierte prompts de texto, estados de ánimo, historias e ideas en canciones con IA con voces e instrumentos.",
+          "points": [
+            "Empieza desde cualquier idea, ánimo o historia",
+            "Describe género, tono vocal y audiencia",
+            "Genera letras y música desde tu texto"
+          ]
+        },
+        "aiLyricsToSong": {
+          "name": "AI Lyrics to Song",
+          "blurb": "Pega tus letras y conviértelas en una canción con IA con voces, instrumentos, arreglo y dirección de estilo.",
+          "points": [
+            "Conserva tus propias palabras",
+            "Añade dirección vocal y de arreglo",
+            "Genera una pista completa desde tus letras"
+          ]
+        },
+        "royaltyFreeAiMusic": {
+          "name": "Royalty-Free AI Music Generator",
+          "blurb": "Crea música con IA libre de regalías para YouTube, TikTok, podcasts, juegos, anuncios y redes sociales.",
+          "points": [
+            "Música para proyectos de creador y comerciales",
+            "Canciones con voces para videos, anuncios y juegos",
+            "Usa según tu plan y los términos"
+          ]
+        },
+        "aiLyricsGenerator": {
+          "name": "AI Lyrics Generator",
+          "blurb": "Genera letras de canciones completas desde un tema, ánimo, palabra clave o título, y luego conviértelas en una canción completa.",
+          "points": [
+            "Consigue ideas de estrofa y estribillo al instante",
+            "Edita las letras",
+            "Convierte letras en una canción completa con voces"
+          ]
+        },
+        "rapLyricsGenerator": {
+          "name": "Rap Lyrics Generator",
+          "blurb": "Escribe letras de rap originales con estrofas y ganchos, y luego conviértelas en una canción completa.",
+          "points": [
+            "Describe tu tema y entrega",
+            "Genera estrofas, ganchos y rimas",
+            "Convierte letras en una canción de rap con ritmo"
+          ]
+        },
+        "aiRapGenerator": {
+          "name": "AI Rap Generator",
+          "blurb": "Genera canciones de rap originales desde prompts de texto con el flow, el ritmo y el estilo vocal que elijas.",
+          "points": [
+            "Describe el tema y la energía",
+            "Define flow, ritmo y carácter vocal",
+            "Genera una pista de rap completa"
+          ]
+        },
+        "aiBirthdaySongGenerator": {
+          "name": "AI Birthday Song Generator",
+          "blurb": "Crea una canción de cumpleaños personalizada con un nombre, historia, ánimo y estilo musical.",
+          "points": [
+            "Canción de cumpleaños con nombre",
+            "Letras y estilo personalizados",
+            "Gratis para empezar"
+          ]
+        },
+        "christmasSongGenerator": {
+          "name": "Christmas Song Generator",
+          "blurb": "Crea canciones de Navidad personalizadas con nombres y deseos festivos personales.",
+          "points": [
+            "Un nombre y un mensaje festivo cálido",
+            "Un estilo musical que eliges",
+            "Para regalos, tarjetas y videos"
+          ]
+        },
+        "aiParodySongGenerator": {
+          "name": "AI Parody Song Generator",
+          "blurb": "Crea canciones de parodia divertidas y originales desde tu propia idea sin copiar ninguna canción existente.",
+          "points": [
+            "Describe el tema y el tono",
+            "Letras originales y una melodía nueva",
+            "No copia canciones existentes"
+          ]
+        },
+        "freeLyricsTemplates": {
+          "name": "Free Lyrics to Song Templates",
+          "blurb": "Elige letras listas para usar y estilos musicales coincidentes, y convierte las letras en una canción completa con IA.",
+          "points": [
+            "Explora letras ya escritas",
+            "Estilos musicales coincidentes",
+            "Convierte una plantilla en una canción completa"
+          ]
+        },
+        "worldCupSongGenerator": {
+          "name": "World Cup Song Generator",
+          "blurb": "Crea cánticos de aficionados del Mundial, canciones de países y pistas de día de partido para YouTube, TikTok y redes sociales.",
+          "points": [
+            "Cánticos de aficionados y pistas de ánimo",
+            "Para videos, podcasts y fiestas",
+            "Sin afiliación con la FIFA ni ningún torneo oficial"
+          ]
+        }
+      }
+    },
+    "publicSong": {
+      "eyebrow": "Páginas públicas de canciones",
+      "title": "Cada canción tiene su propia página pública",
+      "subtitle": "Comparte un enlace donde cualquiera puede leer la letra, ver la portada, reproducir la pista y leer el informe estilo productor.",
+      "points": {
+        "lyrics": "Letra completa en la página",
+        "cover": "Portada para cada canción",
+        "play": "Reproductor de audio integrado",
+        "report": "Reseña estilo productor de la canción"
+      },
+      "exampleTitle": "World Cup Fire",
+      "exampleCta": "Ver una página de canción de ejemplo"
     },
     "whyChoose": {
       "eyebrow": "Por qué elegir Calyra",

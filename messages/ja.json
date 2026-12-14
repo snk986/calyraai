@@ -38,6 +38,12 @@
     "gallery": "ギャラリー",
     "styles": "スタイル",
     "create": "作成",
+    "musicTools": "音楽ツール",
+    "lyricsAndNames": "歌詞と名前",
+    "resources": "リソース",
+    "blog": "ブログ",
+    "royaltyFreeAiMusic": "ロイヤリティフリーAI音楽",
+    "freeLyricsTemplates": "無料の歌詞テンプレート",
     "textToSong": "テキストから曲",
     "lyricsToSong": "歌詞から曲",
     "aiLyricsGenerator": "AI歌詞ジェネレーター",
@@ -294,7 +300,143 @@
       "q11": "Can two AI songs sound similar?",
       "a11": "Yes, similar prompts and styles can produce similar-sounding results. To get more distinctive tracks, vary your prompt, genre, vocal type, and instruments between generations.",
       "q12": "What file format and length do I get?",
-      "a12": "Paid plans download songs as MP3 files, typically around 2-3 minutes long. Exact length varies depending on your prompt and style."
+      "a12": "Paid plans download songs as MP3 files, typically around 2-3 minutes long. Exact length varies depending on your prompt and style.",
+      "q13": "サブスクリプションを解約しても、プランは引き続き使えますか？",
+      "a13": "はい。解約しても、現在の請求期間が終了するまではプランが有効で、その日付まではプラン特典を引き続き利用できます。",
+      "q14": "曲の生成に失敗した場合、クレジットは戻りますか？",
+      "a14": "はい。曲の生成に失敗した場合、その生成に使用したクレジットは自動的にアカウントに返還されます。"
+    },
+    "toolsDirectory": {
+      "eyebrow": "すべての音楽ツール",
+      "title": "あなたの曲に合うツールを見つける",
+      "subtitle": "以下はすべて実際のCalyra AIのページです。作りたいものに合うものを選んでください。",
+      "groups": {
+        "musicTools": "音楽ツール",
+        "lyricsAndNames": "歌詞と名前"
+      },
+      "items": {
+        "aiSongMaker": {
+          "name": "AI Song Maker",
+          "blurb": "テキストプロンプト、歌詞、スタイル、アイデアから、ボーカルと楽器付きの完全なAI楽曲を作成します。",
+          "points": [
+            "プロンプトまたは自分の歌詞から始める",
+            "ジャンル、ボーカル、アレンジを選ぶ",
+            "共有できるレポート付きの楽曲を生成"
+          ]
+        },
+        "aiTextToSong": {
+          "name": "AI Text to Song",
+          "blurb": "テキストプロンプト、ムード、ストーリー、アイデアを、ボーカルと楽器付きのAI楽曲に変換します。",
+          "points": [
+            "あらゆるアイデア、ムード、ストーリーから始める",
+            "ジャンル、声質、対象を指定",
+            "テキストから歌詞と音楽を生成"
+          ]
+        },
+        "aiLyricsToSong": {
+          "name": "AI Lyrics to Song",
+          "blurb": "歌詞を貼り付けて、ボーカル、楽器、アレンジ、スタイルの方向性を加えたAI楽曲に変換します。",
+          "points": [
+            "自分の言葉をそのまま使う",
+            "ボーカルとアレンジの方向性を追加",
+            "歌詞から完全なトラックを生成"
+          ]
+        },
+        "royaltyFreeAiMusic": {
+          "name": "Royalty-Free AI Music Generator",
+          "blurb": "YouTube、TikTok、ポッドキャスト、ゲーム、広告、SNS向けのロイヤリティフリーAI音楽を作成します。",
+          "points": [
+            "クリエイター・商用プロジェクト向けの音楽",
+            "動画、広告、ゲーム向けのボーカル付き楽曲",
+            "プランと規約に従って利用"
+          ]
+        },
+        "aiLyricsGenerator": {
+          "name": "AI Lyrics Generator",
+          "blurb": "テーマ、ムード、キーワード、タイトルから歌詞を生成し、その後完全な楽曲に変換します。",
+          "points": [
+            "ヴァースとコーラスのアイデアを即座に取得",
+            "歌詞を編集",
+            "歌詞をボーカル付きの楽曲に変換"
+          ]
+        },
+        "rapLyricsGenerator": {
+          "name": "Rap Lyrics Generator",
+          "blurb": "ヴァースとフック付きのオリジナルラップ歌詞を作成し、その後完全な楽曲に変換します。",
+          "points": [
+            "テーマと語り口を指定",
+            "ヴァース、フック、押韻を生成",
+            "歌詞をビート付きのラップ楽曲に変換"
+          ]
+        },
+        "aiRapGenerator": {
+          "name": "AI Rap Generator",
+          "blurb": "テキストプロンプトから、フロー、ビート、声質を選んでオリジナルのラップ楽曲を生成します。",
+          "points": [
+            "テーマとエネルギーを指定",
+            "フロー、ビート、声質を設定",
+            "完全なラップトラックを生成"
+          ]
+        },
+        "aiBirthdaySongGenerator": {
+          "name": "AI Birthday Song Generator",
+          "blurb": "名前、ストーリー、ムード、音楽スタイルを入れてパーソナライズされた誕生日ソングを作成します。",
+          "points": [
+            "名前入りの誕生日ソング",
+            "パーソナライズされた歌詞とスタイル",
+            "無料で始められる"
+          ]
+        },
+        "christmasSongGenerator": {
+          "name": "Christmas Song Generator",
+          "blurb": "名前と個人的なホリデーメッセージを入れたクリスマスソングを作成します。",
+          "points": [
+            "名前と温かいホリデーメッセージ",
+            "選べる音楽スタイル",
+            "プレゼント、カード、動画向け"
+          ]
+        },
+        "aiParodySongGenerator": {
+          "name": "AI Parody Song Generator",
+          "blurb": "既存の曲をコピーせず、自分のアイデアからオリジナルの面白いパロディソングを作成します。",
+          "points": [
+            "題材とトーンを指定",
+            "オリジナルの歌詞と新しいメロディー",
+            "既存の曲をコピーしない"
+          ]
+        },
+        "freeLyricsTemplates": {
+          "name": "Free Lyrics to Song Templates",
+          "blurb": "完成済みの歌詞と対応する音楽スタイルを選び、歌詞を完全なAI楽曲に変換します。",
+          "points": [
+            "書き上げられた歌詞を閲覧",
+            "対応する音楽スタイル",
+            "テンプレートを完全な楽曲に変換"
+          ]
+        },
+        "worldCupSongGenerator": {
+          "name": "World Cup Song Generator",
+          "blurb": "YouTube、TikTok、SNS向けにワールドカップの応援チャント、国別ソング、試合日トラックを作成します。",
+          "points": [
+            "応援チャントと盛り上げトラック",
+            "動画、ポッドキャスト、観戦会向け",
+            "FIFAや公式大会とは無関係"
+          ]
+        }
+      }
+    },
+    "publicSong": {
+      "eyebrow": "公開曲ページ",
+      "title": "すべての曲に専用の公開ページ",
+      "subtitle": "歌詞を読んだり、カバーを見たり、曲を再生したり、プロデューサー風レビューを読めるリンクを共有できます。",
+      "points": {
+        "lyrics": "ページに完全な歌詞",
+        "cover": "各曲のカバーアート",
+        "play": "内蔵オーディオプレイヤー",
+        "report": "プロデューサー風の楽曲レビュー"
+      },
+      "exampleTitle": "World Cup Fire",
+      "exampleCta": "曲ページの例を見る"
     },
     "whyChoose": {
       "eyebrow": "Why Choose Calyra",

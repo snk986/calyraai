@@ -37,6 +37,12 @@
     "gallery": "Gallery",
     "styles": "Styles",
     "create": "Create",
+    "musicTools": "Music tools",
+    "lyricsAndNames": "Lyrics & names",
+    "resources": "Resources",
+    "blog": "Blog",
+    "royaltyFreeAiMusic": "Royalty-Free AI Music",
+    "freeLyricsTemplates": "Free Lyrics to Song Templates",
     "textToSong": "Text to Song",
     "lyricsToSong": "Lyrics to Song",
     "aiLyricsGenerator": "AI Lyrics Generator",
@@ -340,7 +346,143 @@
       "q11": "Can two AI songs sound similar?",
       "a11": "Yes, similar prompts and styles can produce similar-sounding results. To get more distinctive tracks, vary your prompt, genre, vocal type, and instruments between generations.",
       "q12": "What file format and length do I get?",
-      "a12": "Paid plans download songs as MP3 files, typically around 2-3 minutes long. Exact length varies depending on your prompt and style."
+      "a12": "Paid plans download songs as MP3 files, typically around 2-3 minutes long. Exact length varies depending on your prompt and style.",
+      "q13": "Can I still use my plan after I cancel my subscription?",
+      "a13": "Yes. If you cancel, your plan stays active until the end of the current billing period, and you keep access to your plan benefits until that date.",
+      "q14": "Do I get my credits back if a song fails to generate?",
+      "a14": "Yes. If a song fails to generate, the credits used for that generation are returned to your account automatically."
+    },
+    "toolsDirectory": {
+      "eyebrow": "All music tools",
+      "title": "Find the right tool for your song",
+      "subtitle": "Every tool below is a real Calyra AI page. Pick the one that matches what you want to make.",
+      "groups": {
+        "musicTools": "Music tools",
+        "lyricsAndNames": "Lyrics & names"
+      },
+      "items": {
+        "aiSongMaker": {
+          "name": "AI Song Maker",
+          "blurb": "Create complete AI songs from text prompts, lyrics, styles, and ideas with vocals and instruments.",
+          "points": [
+            "Start from a prompt or your own lyrics",
+            "Choose genre, vocals, and arrangement",
+            "Generate a complete song with a shareable report"
+          ]
+        },
+        "aiTextToSong": {
+          "name": "AI Text to Song",
+          "blurb": "Turn text prompts, moods, stories, and ideas into AI songs with vocals and instruments.",
+          "points": [
+            "Start from any idea, mood, or story",
+            "Describe genre, vocal tone, and audience",
+            "Generate lyrics and music from your text"
+          ]
+        },
+        "aiLyricsToSong": {
+          "name": "AI Lyrics to Song",
+          "blurb": "Paste your lyrics and turn them into an AI song with vocals, instruments, arrangement, and style direction.",
+          "points": [
+            "Keep your own words",
+            "Add vocal and arrangement direction",
+            "Generate a full track from your lyrics"
+          ]
+        },
+        "royaltyFreeAiMusic": {
+          "name": "Royalty-Free AI Music Generator",
+          "blurb": "Create royalty-free AI music for YouTube, TikTok, podcasts, games, ads, and social media.",
+          "points": [
+            "Music for creator and commercial projects",
+            "Songs with vocals for videos, ads, and games",
+            "Use according to your plan and terms"
+          ]
+        },
+        "aiLyricsGenerator": {
+          "name": "AI Lyrics Generator",
+          "blurb": "Generate complete song lyrics from a topic, mood, keyword, or title, then turn them into a full song.",
+          "points": [
+            "Get verse and chorus ideas instantly",
+            "Edit the lyrics",
+            "Convert lyrics into a full song with vocals"
+          ]
+        },
+        "rapLyricsGenerator": {
+          "name": "Rap Lyrics Generator",
+          "blurb": "Write original rap lyrics with verses and hooks, then turn your lyrics into a full song.",
+          "points": [
+            "Describe your topic and delivery",
+            "Generate verses, hooks, and rhyme schemes",
+            "Turn lyrics into a rap song with a beat"
+          ]
+        },
+        "aiRapGenerator": {
+          "name": "AI Rap Generator",
+          "blurb": "Generate original rap songs from text prompts with a flow, beat, and vocal style you choose.",
+          "points": [
+            "Describe the topic and energy",
+            "Set the flow, beat, and vocal character",
+            "Generate a complete rap track"
+          ]
+        },
+        "aiBirthdaySongGenerator": {
+          "name": "AI Birthday Song Generator",
+          "blurb": "Create a personalized happy birthday song with a name, story, mood, and music style.",
+          "points": [
+            "Birthday song with a name",
+            "Personalized lyrics and style",
+            "Free to start"
+          ]
+        },
+        "christmasSongGenerator": {
+          "name": "Christmas Song Generator",
+          "blurb": "Create custom Christmas songs with names and personal holiday wishes.",
+          "points": [
+            "A name and a warm holiday message",
+            "A music style you pick",
+            "For gifts, cards, and videos"
+          ]
+        },
+        "aiParodySongGenerator": {
+          "name": "AI Parody Song Generator",
+          "blurb": "Create original funny parody songs from your own idea without copying any existing song.",
+          "points": [
+            "Describe the subject and tone",
+            "Original lyrics and a new tune",
+            "Does not copy existing songs"
+          ]
+        },
+        "freeLyricsTemplates": {
+          "name": "Free Lyrics to Song Templates",
+          "blurb": "Choose ready-made lyrics and matched music styles, then turn lyrics into a complete AI song.",
+          "points": [
+            "Browse ready-written lyrics",
+            "Matched music styles",
+            "Turn a template into a full song"
+          ]
+        },
+        "worldCupSongGenerator": {
+          "name": "World Cup Song Generator",
+          "blurb": "Create World Cup fan chants, country songs, and match-day tracks for YouTube, TikTok, and social media.",
+          "points": [
+            "Country fan chants and hype tracks",
+            "For videos, podcasts, and watch parties",
+            "Not affiliated with FIFA or any official tournament"
+          ]
+        }
+      }
+    },
+    "publicSong": {
+      "eyebrow": "Public song pages",
+      "title": "Every song gets its own public page",
+      "subtitle": "Share a link where anyone can read the lyrics, see the cover, play the track, and read the producer-style report.",
+      "points": {
+        "lyrics": "Full lyrics on the page",
+        "cover": "Cover art for every song",
+        "play": "Built-in audio player",
+        "report": "Producer-style review of the song"
+      },
+      "exampleTitle": "World Cup Fire",
+      "exampleCta": "See an example song page"
     }
   },
   "seoPages": {

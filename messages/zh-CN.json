@@ -38,6 +38,12 @@
     "gallery": "作品库",
     "styles": "风格",
     "create": "创作",
+    "musicTools": "音乐工具",
+    "lyricsAndNames": "歌词与名字",
+    "resources": "资源",
+    "blog": "博客",
+    "royaltyFreeAiMusic": "免版税 AI 音乐",
+    "freeLyricsTemplates": "免费歌词模板",
     "textToSong": "Text to Song",
     "lyricsToSong": "Lyrics to Song",
     "aiLyricsGenerator": "AI Lyrics Generator",
@@ -294,7 +300,143 @@
       "q11": "Can two AI songs sound similar?",
       "a11": "Yes, similar prompts and styles can produce similar-sounding results. To get more distinctive tracks, vary your prompt, genre, vocal type, and instruments between generations.",
       "q12": "What file format and length do I get?",
-      "a12": "Paid plans download songs as MP3 files, typically around 2-3 minutes long. Exact length varies depending on your prompt and style."
+      "a12": "Paid plans download songs as MP3 files, typically around 2-3 minutes long. Exact length varies depending on your prompt and style.",
+      "q13": "取消订阅后还能继续使用我的套餐吗？",
+      "a13": "可以。取消后，你的套餐在当前计费周期结束前仍保持有效，你可以继续享受套餐权益直到那一天。",
+      "q14": "如果歌曲生成失败，积分会退还吗？",
+      "a14": "会。如果歌曲生成失败，用于该次生成的积分会自动退还到你的账户。"
+    },
+    "toolsDirectory": {
+      "eyebrow": "全部音乐工具",
+      "title": "为你的歌曲找到合适的工具",
+      "subtitle": "以下是 Calyra AI 真实的工具页面。选择符合你想创作内容的工具。",
+      "groups": {
+        "musicTools": "音乐工具",
+        "lyricsAndNames": "歌词与名字"
+      },
+      "items": {
+        "aiSongMaker": {
+          "name": "AI Song Maker",
+          "blurb": "从文本提示词、歌词、风格和创意生成带人声与乐器的完整 AI 歌曲。",
+          "points": [
+            "从提示词或你自己的歌词开始",
+            "选择曲风、人声与编曲",
+            "生成带可分享报告的完整歌曲"
+          ]
+        },
+        "aiTextToSong": {
+          "name": "AI Text to Song",
+          "blurb": "将文本提示词、情绪、故事和创意转化为带人声与乐器的 AI 歌曲。",
+          "points": [
+            "从任意想法、情绪或故事开始",
+            "描述曲风、人声与受众",
+            "从文本生成歌词和音乐"
+          ]
+        },
+        "aiLyricsToSong": {
+          "name": "AI Lyrics to Song",
+          "blurb": "粘贴你的歌词，转化为带人声、乐器、编曲和风格方向的 AI 歌曲。",
+          "points": [
+            "保留你自己的歌词",
+            "添加人声与编曲方向",
+            "从歌词生成完整曲目"
+          ]
+        },
+        "royaltyFreeAiMusic": {
+          "name": "Royalty-Free AI Music Generator",
+          "blurb": "为 YouTube、TikTok、播客、游戏、广告和社交媒体生成免版税 AI 音乐。",
+          "points": [
+            "面向创作者和商业项目的音乐",
+            "带人声、可用于视频广告游戏的歌曲",
+            "按你的套餐和条款使用"
+          ]
+        },
+        "aiLyricsGenerator": {
+          "name": "AI Lyrics Generator",
+          "blurb": "从主题、情绪、关键词或标题生成完整歌词，再转化为完整歌曲。",
+          "points": [
+            "即时获得主歌和副歌灵感",
+            "编辑歌词",
+            "将歌词转化为带人声的完整歌曲"
+          ]
+        },
+        "rapLyricsGenerator": {
+          "name": "Rap Lyrics Generator",
+          "blurb": "创作带主歌和副歌的原创说唱歌词，再转化为完整歌曲。",
+          "points": [
+            "描述主题和表达方式",
+            "生成主歌、副歌和押韵",
+            "将歌词转化为带节拍的说唱歌曲"
+          ]
+        },
+        "aiRapGenerator": {
+          "name": "AI Rap Generator",
+          "blurb": "通过文本提示词，选择 flow、节拍和人声风格生成原创说唱歌曲。",
+          "points": [
+            "描述主题和能量",
+            "设定 flow、节拍和人声特点",
+            "生成完整说唱曲目"
+          ]
+        },
+        "aiBirthdaySongGenerator": {
+          "name": "AI Birthday Song Generator",
+          "blurb": "用名字、故事、情绪和音乐风格生成个性化生日歌曲。",
+          "points": [
+            "带名字的生日歌",
+            "个性化歌词和风格",
+            "免费开始"
+          ]
+        },
+        "christmasSongGenerator": {
+          "name": "Christmas Song Generator",
+          "blurb": "用名字和个性化节日祝福生成定制圣诞歌曲。",
+          "points": [
+            "名字和温暖的节日祝福",
+            "自选音乐风格",
+            "用于礼物、贺卡和视频"
+          ]
+        },
+        "aiParodySongGenerator": {
+          "name": "AI Parody Song Generator",
+          "blurb": "从你自己的创意生成原创有趣的恶搞歌曲，不复制任何现有歌曲。",
+          "points": [
+            "描述主题和语气",
+            "原创歌词和全新旋律",
+            "不复制现有歌曲"
+          ]
+        },
+        "freeLyricsTemplates": {
+          "name": "Free Lyrics to Song Templates",
+          "blurb": "选择现成歌词和匹配的音乐风格，将歌词转化为完整 AI 歌曲。",
+          "points": [
+            "浏览现成歌词",
+            "匹配的音乐风格",
+            "将模板转化为完整歌曲"
+          ]
+        },
+        "worldCupSongGenerator": {
+          "name": "World Cup Song Generator",
+          "blurb": "为 YouTube、TikTok 和社交媒体生成世界杯球迷助威、国家歌曲和比赛日曲目。",
+          "points": [
+            "球迷助威和助兴曲目",
+            "用于视频、播客和观赛派对",
+            "与 FIFA 及任何官方赛事无关"
+          ]
+        }
+      }
+    },
+    "publicSong": {
+      "eyebrow": "公开歌曲页",
+      "title": "每首歌都有专属的公开页面",
+      "subtitle": "分享一个链接，任何人都可以阅读歌词、查看封面、播放歌曲，并阅读制作人风格点评。",
+      "points": {
+        "lyrics": "页面上展示完整歌词",
+        "cover": "每首歌都有封面",
+        "play": "内置音频播放器",
+        "report": "制作人风格的歌曲点评"
+      },
+      "exampleTitle": "World Cup Fire",
+      "exampleCta": "查看示例歌曲页"
     },
     "whyChoose": {
       "eyebrow": "Why Choose Calyra",
