@@ -27,6 +27,8 @@ export type SeoPageKey =
   | "christmasSongGenerator"
   | "royaltyFreeAiMusicGenerator"
   | "worldCupSongGenerator"
+  | "aiSongNameGenerator"
+  | "albumNameGenerator"
   | "freeAiLyricsGenerator"
   | "about";
 
@@ -57,6 +59,8 @@ const MARKETING_PAGE_KEYS: ReadonlySet<SeoPageKey> = new Set<SeoPageKey>([
   "aiParodySongGenerator",
   "christmasSongGenerator",
   "royaltyFreeAiMusicGenerator",
+  "aiSongNameGenerator",
+  "albumNameGenerator",
   "about",
 ]);
 
@@ -73,6 +77,8 @@ const ES_INDEXABLE_PAGE_KEYS: ReadonlySet<SeoPageKey> = new Set<SeoPageKey>([
   "aiBirthdaySongGenerator",
   "aiLyricsGenerator",
   "royaltyFreeAiMusicGenerator",
+  "aiSongNameGenerator",
+  "albumNameGenerator",
 ]);
 
 export function isLocalePageIndexable(

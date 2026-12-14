@@ -364,6 +364,24 @@
             "歌詞をボーカル付きの楽曲に変換"
           ]
         },
+        "aiSongNameGenerator": {
+          "name": "AI Song Name Generator",
+          "blurb": "テーマ、ムード、ジャンル、キーワードからオリジナルの曲名アイデアを生成します。",
+          "points": [
+            "一度に10個のオリジナル曲名",
+            "実在のアーティストや曲名を回避",
+            "ジャンルとムードに合わせて調整"
+          ]
+        },
+        "albumNameGenerator": {
+          "name": "Album Name Generator",
+          "blurb": "テーマ、ムード、ジャンル、キーワードからオリジナルのアルバム名アイデアを生成します。",
+          "points": [
+            "一度に10個のオリジナルアルバム名",
+            "実在のアルバムやバンドを回避",
+            "レコードに合わせて名前を形作る"
+          ]
+        },
         "rapLyricsGenerator": {
           "name": "Rap Lyrics Generator",
           "blurb": "ヴァースとフック付きのオリジナルラップ歌詞を作成し、その後完全な楽曲に変換します。",
@@ -1308,11 +1326,30 @@
         "four": {
           "question": "生成した曲を商用利用できますか？",
           "answer": "サブスクユーザーは生成曲をダウンロードし、最新の規約に従って商用利用できます。"
+        },
+        "five": {
+          "question": "曲の生成には何クレジットかかりますか？",
+          "answer": "1曲あたり100クレジットです。新規アカウントには300無料クレジットが付与され、3曲分を生成できます。"
+        },
+        "six": {
+          "question": "生成する前に曲名を付けられますか？",
+          "answer": "はい。AI Song Name Generator でオリジナルのタイトル案を見つけ、それをタイトルとプロンプトとしてソングメーカーに持ち込めます。"
         }
       },
       "finalCta": {
         "title": "次のAI楽曲を作成",
         "description": "AIソングメーカーで、プロンプト、歌詞のアイデア、完成した歌詞をフル楽曲へ変えましょう。"
+      },
+      "related": {
+        "title": "他のツールを見る",
+        "links": {
+          "songName": "AI Song Name Generator",
+          "albumName": "Album Name Generator",
+          "textToSong": "AI Text to Song",
+          "lyricsToSong": "AI Lyrics to Song",
+          "songMaker": "AI Song Maker",
+          "lyricsGenerator": "AI Lyrics Generator"
+        }
       }
     },
     "aiTextToSong": {
@@ -1393,11 +1430,30 @@
         "four": {
           "question": "曲を商用利用できますか？",
           "answer": "サブスクユーザーは生成曲をダウンロードし、最新の規約に従って商用利用できます。"
+        },
+        "five": {
+          "question": "テキストから曲と歌詞から曲はどう違いますか？",
+          "answer": "テキストから曲はアイデア、ムード、ストーリーから始まり、歌詞と音楽の両方を生成します。歌詞から曲は、すでに書いた歌詞から始まり、その歌詞を中心に音楽を作ります。"
+        },
+        "six": {
+          "question": "曲の生成には何クレジットかかりますか？",
+          "answer": "1曲あたり100クレジットです。新規アカウントには300無料クレジットが付与され、3曲分を生成できます。"
         }
       },
       "finalCta": {
         "title": "テキストを音楽に変えますか？",
         "description": "明確なプロンプトから始め、ボーカルと楽器入りのAI楽曲を生成しましょう。"
+      },
+      "related": {
+        "title": "他のツールを見る",
+        "links": {
+          "songName": "AI Song Name Generator",
+          "albumName": "Album Name Generator",
+          "textToSong": "AI Text to Song",
+          "lyricsToSong": "AI Lyrics to Song",
+          "songMaker": "AI Song Maker",
+          "lyricsGenerator": "AI Lyrics Generator"
+        }
       }
     },
     "aiLyricsToSong": {
@@ -1478,11 +1534,30 @@
         "four": {
           "question": "送信後はどうなりますか？",
           "answer": "歌詞から曲モードが選択されたワークスペースへ進み、トラックを生成できます。"
+        },
+        "five": {
+          "question": "歌詞から曲とテキストから曲はどう違いますか？",
+          "answer": "歌詞から曲は、すでに書いた歌詞から始まり、その歌詞を中心に音楽を作ります。テキストから曲は、アイデア、ムード、ストーリーから始まり、歌詞と音楽の両方を生成します。"
+        },
+        "six": {
+          "question": "曲の生成には何クレジットかかりますか？",
+          "answer": "1曲あたり100クレジットです。新規アカウントには300無料クレジットが付与され、3曲分を生成できます。"
         }
       },
       "finalCta": {
         "title": "歌詞は準備できていますか？",
         "description": "AI歌詞から曲のワークフローに貼り付け、言葉を中心に音楽を形にしましょう。"
+      },
+      "related": {
+        "title": "他のツールを見る",
+        "links": {
+          "songName": "AI Song Name Generator",
+          "albumName": "Album Name Generator",
+          "textToSong": "AI Text to Song",
+          "lyricsToSong": "AI Lyrics to Song",
+          "songMaker": "AI Song Maker",
+          "lyricsGenerator": "AI Lyrics Generator"
+        }
       }
     },
     "aiBirthdaySongGenerator": {
@@ -2256,6 +2331,224 @@
         "title": "Make AI music for your next creator project",
         "body": "Create songs for videos, podcasts, games, ads, and social media with Calyra AI.",
         "cta": "Start with AI Song Maker"
+      }
+    },
+    "aiSongNameGenerator": {
+      "seo": {
+        "title": "AI Song Name Generator - オリジナル曲名のアイデア | Calyra AI",
+        "description": "テーマ、ムード、ジャンルからオリジナルの曲名アイデアを生成します。実在のアーティストや曲名をコピーせずに、10個のAI曲名を取得できます。"
+      },
+      "hero": {
+        "eyebrow": "AI Song Name Generator",
+        "title": "AI Song Name Generator",
+        "description": "テーマ、ムード、ジャンル、いくつかのキーワードを入力すると、オリジナルの曲名アイデアを10個取得できます。すべての名前は、実在のアーティスト、バンド、曲、アルバムを避けて生成されるため、既存のものをコピーする心配なく曲に名前を付けられます。"
+      },
+      "cta": {
+        "secondary": "Album Name Generator を試す"
+      },
+      "form": {
+        "theme": "テーマ",
+        "themePlaceholder": "名付けたい曲を説明してください。深夜のドライブや新たなスタートなど。",
+        "genre": "ジャンル",
+        "genrePlaceholder": "ポップ、ロック、ローファイ",
+        "mood": "ムード",
+        "moodPlaceholder": "メランコリック、希望的",
+        "keywords": "キーワード",
+        "keywordsPlaceholder": "海、夏、旅立ち",
+        "submit": "曲名を生成",
+        "submitting": "名前を生成中",
+        "signInTitle": "名前を生成するにはログインが必要です",
+        "signInDescription": "オリジナルの曲名アイデアを生成するには、アカウントを作成してください。",
+        "signInCta": "ログイン",
+        "errorFallback": "名前を生成できませんでした",
+        "resultEyebrow": "曲名のアイデア",
+        "maxLengthHint": "テーマ、ジャンル、ムード、キーワードの合計は200文字以内に収めてください。"
+      },
+      "benefits": {
+        "title": "ゼロから始めずに曲に名前を付ける",
+        "description": "良い曲名は短く、記憶に残り、オリジナルです。ジェネレーターは、白紙を見つめる代わりに、磨き上げられる出発点となるリストを提供します。",
+        "items": {
+          "one": {
+            "title": "オリジナル設計",
+            "description": "各名前は実在のアーティスト、バンド、曲、アルバムを避けて生成されるため、実際に使える新鮮なタイトル案を得られます。"
+          },
+          "two": {
+            "title": "アイデアに合わせて調整",
+            "description": "テーマ、ジャンル、ムード、キーワードを追加して、制作中の曲に合わせた名前を作れます。"
+          },
+          "three": {
+            "title": "一度に10個",
+            "description": "一度に10個の候補を得て、最適なものを選び、しっくりくるまで組み合わせたり言い換えたりできます。"
+          }
+        }
+      },
+      "steps": {
+        "title": "曲名ジェネレーターの仕組み",
+        "description": "大まかなアイデアから使える曲名の候補リストまで、短い3ステップで進めます。",
+        "items": {
+          "one": {
+            "title": "曲を説明する",
+            "description": "テーマを入力し、必要に応じて曲の内容を表すジャンル、ムード、キーワードを追加します。"
+          },
+          "two": {
+            "title": "名前を生成",
+            "description": "ジェネレーターがあなたの指示に基づいて10個のオリジナルのタイトル案を返します。実在のアーティストや曲はコピーされません。"
+          },
+          "three": {
+            "title": "選んで磨く",
+            "description": "最も気に入ったタイトルを選んで調整するか、別のムードやキーワードで再生成して新しいリストを得ます。"
+          }
+        }
+      },
+      "faq": {
+        "title": "曲名ジェネレーターFAQ",
+        "one": {
+          "question": "生成された名前はオリジナルですか？",
+          "answer": "各名前は実在のアーティスト、バンド、曲、アルバムを避けて生成されるため、得られるタイトルは既存名のコピーではなくオリジナルの提案です。"
+        },
+        "two": {
+          "question": "名前を生成するにはログインが必要ですか？",
+          "answer": "はい。歌詞生成と同様に、名前の生成には無料アカウントが必要です。ログインすれば、曲クレジットを使わずに名前を生成できます。"
+        },
+        "three": {
+          "question": "名前の生成にクレジットは使われますか？",
+          "answer": "いいえ。曲名の生成で曲クレジットは消費されません。クレジットはフル曲の生成などのアクションで使用されます。"
+        },
+        "four": {
+          "question": "生成した名前を自分の曲に使えますか？",
+          "answer": "送信した入力の権利はあなたに帰属し、適用される法律と当社の規約に従って、アカウント向けに生成された出力を使用できます。"
+        },
+        "five": {
+          "question": "各欄には何を入力すればよいですか？",
+          "answer": "テーマは必須です。ジャンル、ムード、キーワードは任意ですが、名付けたい曲のトーンに合わせる助けになります。"
+        },
+        "six": {
+          "question": "曲名をフル曲にできますか？",
+          "answer": "はい。AI Song Maker を使えば、タイトルとアイデアからボーカルと楽器入りの完全な曲を作成できます。"
+        }
+      },
+      "related": {
+        "title": "さらに探索する"
+      },
+      "examples": {
+        "title": "曲名の例",
+        "subtitle": "このジェネレーターが生成する名前の例をいくつか紹介します。",
+        "items": {
+          "one": "真夜中の巻き戻し",
+          "two": "紙灯籠",
+          "three": "静電気のハート",
+          "four": "駆け抜ける夏",
+          "five": "黄金の時間のドライブ"
+        }
+      }
+    },
+    "albumNameGenerator": {
+      "seo": {
+        "title": "Album Name Generator - オリジナルアルバム名のアイデア | Calyra AI",
+        "description": "テーマ、ムード、ジャンルからオリジナルのアルバム名アイデアを生成します。実在のアルバムやバンドをコピーせずに、10個のAIアルバム名を取得できます。"
+      },
+      "hero": {
+        "eyebrow": "Album Name Generator",
+        "title": "Album Name Generator",
+        "description": "アルバムのテーマを説明し、ジャンル、ムード、いくつかのキーワードを加えると、オリジナルのアルバム名アイデアを10個取得できます。すべての名前は実在のバンド、アルバム、曲、アーティストを避けて生成されるため、あなたの作品に独自のタイトルを付けられます。"
+      },
+      "cta": {
+        "secondary": "Song Name Generator を試す"
+      },
+      "form": {
+        "theme": "テーマ",
+        "themePlaceholder": "名付けたいアルバムを説明してください。家で過ごした夏など。",
+        "genre": "ジャンル",
+        "genrePlaceholder": "インディー、エレクトロニック",
+        "mood": "ムード",
+        "moodPlaceholder": "ノスタルジック、明るい",
+        "keywords": "キーワード",
+        "keywordsPlaceholder": "空、街、記憶",
+        "submit": "アルバム名を生成",
+        "submitting": "名前を生成中",
+        "signInTitle": "名前を生成するにはログインが必要です",
+        "signInDescription": "オリジナルのアルバム名アイデアを生成するには、アカウントを作成してください。",
+        "signInCta": "ログイン",
+        "errorFallback": "名前を生成できませんでした",
+        "resultEyebrow": "アルバム名のアイデア",
+        "maxLengthHint": "テーマ、ジャンル、ムード、キーワードの合計は200文字以内に収めてください。"
+      },
+      "benefits": {
+        "title": "白紙の状態からではなくアルバムに名前を付ける",
+        "description": "アルバムタイトルはプロジェクト全体のトーンを決めます。ジェネレーターは、発展させられるオリジナルの候補リストを提供します。",
+        "items": {
+          "one": {
+            "title": "オリジナル設計",
+            "description": "各名前は実在のバンド、アルバム、曲、アーティストを避けて生成されるため、あなたの作品に新鮮なタイトル案を得られます。"
+          },
+          "two": {
+            "title": "テーマに合わせて形成",
+            "description": "テーマ、ジャンル、ムード、キーワードを追加して、アルバム特有の雰囲気に名前を寄せられます。"
+          },
+          "three": {
+            "title": "一度に10個",
+            "description": "1回の生成で10個のタイトル案を得て、選んだり、組み合わせたり、言い換えたりして作品の名前を決められます。"
+          }
+        }
+      },
+      "steps": {
+        "title": "アルバム名ジェネレーターの仕組み",
+        "description": "大まかなテーマからオリジナルのアルバム名候補リストまで、短い3ステップで進めます。",
+        "items": {
+          "one": {
+            "title": "アルバムを説明する",
+            "description": "テーマを入力し、必要に応じて作品の内容を表すジャンル、ムード、キーワードを追加します。"
+          },
+          "two": {
+            "title": "名前を生成",
+            "description": "ジェネレーターがあなたの指示に基づいて10個のオリジナルのアルバム名案を返します。実在のバンドやアルバムはコピーされません。"
+          },
+          "three": {
+            "title": "選んで磨く",
+            "description": "最も気に入ったタイトルを選んで調整するか、別のムードやキーワードで再生成して新しいリストを得ます。"
+          }
+        }
+      },
+      "faq": {
+        "title": "アルバム名ジェネレーターFAQ",
+        "one": {
+          "question": "生成されたアルバム名はオリジナルですか？",
+          "answer": "各名前は実在のバンド、アルバム、曲、アーティストを避けて生成されるため、得られるタイトルは既存名のコピーではなくオリジナルの提案です。"
+        },
+        "two": {
+          "question": "名前を生成するにはログインが必要ですか？",
+          "answer": "はい。歌詞生成と同様に、アルバム名の生成には無料アカウントが必要です。ログインすれば、曲クレジットを使わずに名前を生成できます。"
+        },
+        "three": {
+          "question": "名前の生成にクレジットは使われますか？",
+          "answer": "いいえ。アルバム名の生成で曲クレジットは消費されません。クレジットはフル曲の生成などのアクションで使用されます。"
+        },
+        "four": {
+          "question": "生成した名前を自分のアルバムに使えますか？",
+          "answer": "送信した入力の権利はあなたに帰属し、適用される法律と当社の規約に従って、アカウント向けに生成された出力を使用できます。"
+        },
+        "five": {
+          "question": "各欄には何を入力すればよいですか？",
+          "answer": "テーマは必須です。ジャンル、ムード、キーワードは任意ですが、名付けたい作品のトーンに合わせる助けになります。"
+        },
+        "six": {
+          "question": "アルバム名をフル曲にできますか？",
+          "answer": "はい。AI Song Maker を使えば、タイトルとアイデアからボーカルと楽器入りの完全な曲を作成できます。"
+        }
+      },
+      "related": {
+        "title": "さらに探索する"
+      },
+      "examples": {
+        "title": "アルバム名の例",
+        "subtitle": "このジェネレーターが生成する名前の例をいくつか紹介します。",
+        "items": {
+          "one": "大きくなり過ぎた部屋",
+          "two": "どこへも行けない途中",
+          "three": "ノイズの季節",
+          "four": "借りものの光",
+          "five": "遠回りの帰り道"
+        }
       }
     }
   },

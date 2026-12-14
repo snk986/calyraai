@@ -3,12 +3,18 @@ import {
   buildAnalyzeInputPrompt,
   buildJudgeReportPrompt,
   buildLyricsPrompt,
+  buildNamesPrompt,
   type InputAnalysis,
   type JudgeReportPromptInput,
   type LyricsDraft,
 } from "./prompts";
-import { AiProviderError, extractJson, normalizeJudgeReport } from "./shared";
-import type { AiProvider, LyricsPromptInput } from "./types";
+import {
+  AiProviderError,
+  extractJson,
+  normalizeJudgeReport,
+  normalizeNames,
+} from "./shared";
+import type { AiProvider, LyricsPromptInput, NamesPromptInput } from "./types";
 import type { JudgeReport } from "@/types/judge";
 
 const ENDPOINT_ID = "openrouter/router";
@@ -141,5 +147,15 @@ export const falLlmProvider: AiProvider = {
     const report = extractJson<JudgeReport>(extractText(data), "FAL");
 
     return normalizeJudgeReport(report);
+  },
+
+  async generateNames(input: NamesPromptInput): Promise<string[]> {
+    const data = await requestFalLlm(buildNamesPrompt(input), {
+      maxTokens: 600,
+      temperature: 0.9,
+    });
+    const parsed = extractJson<{ names?: unknown }>(extractText(data), "FAL");
+
+    return normalizeNames(parsed.names);
   },
 };

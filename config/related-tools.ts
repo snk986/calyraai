@@ -9,8 +9,22 @@ export const aiRapGeneratorHref = SEO_TOOL_PAGE_PATHS.aiRapGenerator;
 export const aiParodyGeneratorHref = SEO_TOOL_PAGE_PATHS.aiParodySongGenerator;
 export const aiBirthdayGeneratorHref =
   SEO_TOOL_PAGE_PATHS.aiBirthdaySongGenerator;
+export const aiSongNameGeneratorHref = SEO_TOOL_PAGE_PATHS.aiSongNameGenerator;
+export const albumNameGeneratorHref = SEO_TOOL_PAGE_PATHS.albumNameGenerator;
 
 export const relatedTools: RelatedTool[] = [
+  {
+    label: "AI Song Name Generator",
+    href: aiSongNameGeneratorHref,
+    description:
+      "Generate original song title ideas from a theme, mood, and genre.",
+  },
+  {
+    label: "Album Name Generator",
+    href: albumNameGeneratorHref,
+    description:
+      "Generate original album title ideas for your next record or project.",
+  },
   {
     label: "Royalty-Free AI Music Generator",
     href: royaltyFreeHref,

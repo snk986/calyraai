@@ -2,12 +2,18 @@ import {
   buildAnalyzeInputPrompt,
   buildJudgeReportPrompt,
   buildLyricsPrompt,
+  buildNamesPrompt,
   type InputAnalysis,
   type JudgeReportPromptInput,
   type LyricsDraft,
 } from "./prompts";
-import { AiProviderError, extractJson, normalizeJudgeReport } from "./shared";
-import type { AiProvider, LyricsPromptInput } from "./types";
+import {
+  AiProviderError,
+  extractJson,
+  normalizeJudgeReport,
+  normalizeNames,
+} from "./shared";
+import type { AiProvider, LyricsPromptInput, NamesPromptInput } from "./types";
 import type { JudgeReport } from "@/types/judge";
 
 const DEFAULT_API_URL =
@@ -171,5 +177,15 @@ export const githubModelsProvider: AiProvider = {
     const report = extractJson<JudgeReport>(text, "GitHub Models");
 
     return normalizeJudgeReport(report);
+  },
+
+  async generateNames(input: NamesPromptInput): Promise<string[]> {
+    const text = await requestGitHubModels(buildNamesPrompt(input), {
+      maxTokens: 600,
+      temperature: 0.9,
+    });
+    const data = extractJson<{ names?: unknown }>(text, "GitHub Models");
+
+    return normalizeNames(data.names);
   },
 };

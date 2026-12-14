@@ -56,6 +56,12 @@ function normalizeStringArray(value: unknown) {
     .filter(Boolean);
 }
 
+export function normalizeNames(value: unknown): string[] {
+  const names = normalizeStringArray(value);
+
+  return Array.from(new Set(names)).slice(0, 10);
+}
+
 export function normalizeJudgeReport(report: JudgeReport): JudgeReport {
   const dimensionsByKey = new Map<ScoreDimension, DimensionScore>();
 

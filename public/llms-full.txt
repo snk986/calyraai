@@ -26,6 +26,18 @@ https://calyraai.com/ai-lyrics-generator
 
 Generate structured song lyrics from a theme, story, or mood. You type a topic and choose a style and title. The result is ready-to-use lyrics with a clear verse and chorus structure that you can edit, then convert into a full song with vocals.
 
+### AI Song Name Generator
+
+https://calyraai.com/ai-song-name-generator
+
+Generate original song title ideas. You describe a theme, and optionally a genre, mood, and keywords. The generator returns ten original song titles that avoid real artist, band, song, and album names.
+
+### Album Name Generator
+
+https://calyraai.com/album-name-generator
+
+Generate original album title ideas. You describe a theme, and optionally a genre, mood, and keywords. The generator returns ten original album titles that avoid real artist, band, song, and album names.
+
 ### Rap Lyrics Generator
 
 https://calyraai.com/rap-lyrics-generator

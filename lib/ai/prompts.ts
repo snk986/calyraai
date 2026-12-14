@@ -29,6 +29,46 @@ export interface JudgeReportPromptInput {
   locale: string;
 }
 
+export function buildNamesPrompt(input: {
+  kind: "song" | "album";
+  theme: string;
+  genre?: string;
+  mood?: string;
+  keywords?: string;
+  locale: string;
+}) {
+  const kindLabel = input.kind === "song" ? "song titles" : "album titles";
+  const parts = [
+    `Kind: ${input.kind === "song" ? "song title" : "album title"}`,
+    input.theme.trim() ? `Theme: ${input.theme.trim()}` : null,
+    input.genre?.trim() ? `Genre: ${input.genre.trim()}` : null,
+    input.mood?.trim() ? `Mood: ${input.mood.trim()}` : null,
+    input.keywords?.trim() ? `Keywords: ${input.keywords.trim()}` : null,
+  ].filter(Boolean);
+
+  return `You are a creative naming assistant for musicians.
+
+Generate exactly 10 original ${kindLabel} based on the brief below. Return only valid JSON with this exact shape:
+
+{
+  "names": string[]
+}
+
+Rules:
+- Return exactly 10 names, no more and no fewer.
+- Every name must be fully original. Do NOT use the name of any real artist, band, song, or album, and do not use names that sound like or closely resemble real artist, band, song, or album names.
+- Names must be short and memorable. Keep each name to at most 6 words.
+- For song titles, write titles that feel like a real song someone would want to hear. For album titles, write titles that feel like a cohesive record.
+- Write the names in locale "${input.locale}".
+- Vary the tone so the 10 names do not all sound the same.
+- Do not include numbering, quotes, or markdown fences. Return the names as a plain JSON array.
+
+Brief:
+${parts.join("\n")}
+
+Return valid JSON only.`;
+}
+
 export function buildAnalyzeInputPrompt(userInput: string, locale: string) {
   return `Analyze this user story for an AI song creation flow.
 

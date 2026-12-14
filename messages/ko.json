@@ -364,6 +364,24 @@
             "가사를 보컬이 있는 완성곡으로 변환"
           ]
         },
+        "aiSongNameGenerator": {
+          "name": "AI Song Name Generator",
+          "blurb": "주제, 분위기, 장르, 키워드로 독창적인 노래 제목 아이디어를 생성합니다.",
+          "points": [
+            "한 번에 독창적인 노래 제목 10개",
+            "실제 아티스트와 곡명 회피",
+            "장르와 분위기에 맞게 조정"
+          ]
+        },
+        "albumNameGenerator": {
+          "name": "Album Name Generator",
+          "blurb": "주제, 분위기, 장르, 키워드로 독창적인 앨범 제목 아이디어를 생성합니다.",
+          "points": [
+            "한 번에 독창적인 앨범 제목 10개",
+            "실제 앨범과 밴드 회피",
+            "내 음반에 맞게 이름 구성"
+          ]
+        },
         "rapLyricsGenerator": {
           "name": "Rap Lyrics Generator",
           "blurb": "벌스와 훅이 포함된 독창적인 랩 가사를 쓰고, 그 후 완성곡으로 바꿉니다.",
@@ -1308,11 +1326,30 @@
         "four": {
           "question": "생성된 노래를 상업적으로 사용할 수 있나요?",
           "answer": "구독자는 생성된 노래를 다운로드하고 최신 약관에 따라 상업적으로 사용할 수 있습니다."
+        },
+        "five": {
+          "question": "노래 생성에는 크레딧이 얼마나 드나요?",
+          "answer": "노래 한 곡은 100크레딧이 필요합니다. 모든 새 계정은 무료 크레딧 300개로 시작하며, 완성곡 3곡을 만들 수 있습니다."
+        },
+        "six": {
+          "question": "노래를 생성하기 전에 제목을 정할 수 있나요?",
+          "answer": "네. AI Song Name Generator로 독창적인 제목 아이디어를 찾은 뒤, 이를 제목과 프롬프트로 노래 메이커에 가져올 수 있습니다."
         }
       },
       "finalCta": {
         "title": "다음 AI 노래 만들기",
         "description": "AI 노래 메이커로 프롬프트, 가사 아이디어, 완성된 가사를 완성형 트랙으로 바꿔보세요."
+      },
+      "related": {
+        "title": "더 많은 도구 살펴보기",
+        "links": {
+          "songName": "AI Song Name Generator",
+          "albumName": "Album Name Generator",
+          "textToSong": "AI Text to Song",
+          "lyricsToSong": "AI Lyrics to Song",
+          "songMaker": "AI Song Maker",
+          "lyricsGenerator": "AI Lyrics Generator"
+        }
       }
     },
     "aiTextToSong": {
@@ -1393,11 +1430,30 @@
         "four": {
           "question": "노래를 상업적으로 사용할 수 있나요?",
           "answer": "구독자는 생성된 노래를 다운로드하고 최신 약관에 따라 상업적으로 사용할 수 있습니다."
+        },
+        "five": {
+          "question": "텍스트로 노래와 가사로 노래는 어떻게 다른가요?",
+          "answer": "텍스트로 노래는 아이디어, 분위기, 이야기에서 시작해 가사와 음악을 모두 생성합니다. 가사로 노래는 이미 쓴 가사에서 시작해 그 주변에 음악을 만듭니다."
+        },
+        "six": {
+          "question": "노래 생성에는 크레딧이 얼마나 드나요?",
+          "answer": "노래 한 곡은 100크레딧이 필요합니다. 모든 새 계정은 무료 크레딧 300개로 시작하며, 완성곡 3곡을 만들 수 있습니다."
         }
       },
       "finalCta": {
         "title": "텍스트를 음악으로 바꿀 준비가 되었나요?",
         "description": "명확한 프롬프트에서 시작해 보컬과 악기가 있는 완성형 AI 노래를 생성하세요."
+      },
+      "related": {
+        "title": "더 많은 도구 살펴보기",
+        "links": {
+          "songName": "AI Song Name Generator",
+          "albumName": "Album Name Generator",
+          "textToSong": "AI Text to Song",
+          "lyricsToSong": "AI Lyrics to Song",
+          "songMaker": "AI Song Maker",
+          "lyricsGenerator": "AI Lyrics Generator"
+        }
       }
     },
     "aiLyricsToSong": {
@@ -1478,11 +1534,30 @@
         "four": {
           "question": "제출 후에는 어떻게 되나요?",
           "answer": "가사로 노래 모드가 선택된 노래 워크스페이스로 이동해 트랙을 생성할 수 있습니다."
+        },
+        "five": {
+          "question": "가사로 노래와 텍스트로 노래는 어떻게 다른가요?",
+          "answer": "가사로 노래는 이미 쓴 가사에서 시작해 그 주변에 음악을 만듭니다. 텍스트로 노래는 아이디어, 분위기, 이야기에서 시작해 가사와 음악을 모두 생성합니다."
+        },
+        "six": {
+          "question": "노래 생성에는 크레딧이 얼마나 드나요?",
+          "answer": "노래 한 곡은 100크레딧이 필요합니다. 모든 새 계정은 무료 크레딧 300개로 시작하며, 완성곡 3곡을 만들 수 있습니다."
         }
       },
       "finalCta": {
         "title": "가사가 준비되었나요?",
         "description": "AI 가사로 노래 워크플로에 붙여넣고 당신의 말을 중심으로 음악을 만들어보세요."
+      },
+      "related": {
+        "title": "더 많은 도구 살펴보기",
+        "links": {
+          "songName": "AI Song Name Generator",
+          "albumName": "Album Name Generator",
+          "textToSong": "AI Text to Song",
+          "lyricsToSong": "AI Lyrics to Song",
+          "songMaker": "AI Song Maker",
+          "lyricsGenerator": "AI Lyrics Generator"
+        }
       }
     },
     "aiBirthdaySongGenerator": {
@@ -2256,6 +2331,224 @@
         "title": "Make AI music for your next creator project",
         "body": "Create songs for videos, podcasts, games, ads, and social media with Calyra AI.",
         "cta": "Start with AI Song Maker"
+      }
+    },
+    "aiSongNameGenerator": {
+      "seo": {
+        "title": "AI Song Name Generator - 독창적인 노래 제목 아이디어 | Calyra AI",
+        "description": "테마, 분위기, 장르에서 독창적인 노래 제목 아이디어를 생성하세요. 실제 아티스트나 곡 제목을 베끼지 않고 10개의 AI 노래 이름을 받아보세요."
+      },
+      "hero": {
+        "eyebrow": "AI Song Name Generator",
+        "title": "AI Song Name Generator",
+        "description": "테마, 분위기, 장르, 키워드 몇 개를 설명하면 독창적인 노래 제목 아이디어 10개를 받을 수 있습니다. 모든 이름은 실제 아티스트, 밴드, 노래, 앨범을 피하도록 생성되어, 이미 존재하는 것을 베낄 걱정 없이 트랙에 이름을 붙일 수 있습니다."
+      },
+      "cta": {
+        "secondary": "Album Name Generator 사용해보기"
+      },
+      "form": {
+        "theme": "테마",
+        "themePlaceholder": "이름을 붙일 노래를 설명하세요. 예: 한밤의 드라이브 또는 새로운 시작.",
+        "genre": "장르",
+        "genrePlaceholder": "팝, 록, lo-fi",
+        "mood": "분위기",
+        "moodPlaceholder": "우울한, 희망적인",
+        "keywords": "키워드",
+        "keywordsPlaceholder": "바다, 여름, 떠남",
+        "submit": "노래 이름 생성",
+        "submitting": "이름 생성 중",
+        "signInTitle": "이름을 생성하려면 로그인하세요",
+        "signInDescription": "계정을 만들어 독창적인 노래 이름 아이디어를 생성하세요.",
+        "signInCta": "로그인",
+        "errorFallback": "이름을 생성할 수 없습니다",
+        "resultEyebrow": "노래 이름 아이디어",
+        "maxLengthHint": "테마, 장르, 분위기, 키워드를 합쳐 200자 이내로 입력하세요."
+      },
+      "benefits": {
+        "title": "빈 화면 없이 노래 이름 짓기",
+        "description": "좋은 노래 제목은 짧고, 기억에 남고, 독창적입니다. 생성기는 빈 화면을 바라보는 대신 다듬을 수 있는 시작 목록을 제공합니다.",
+        "items": {
+          "one": {
+            "title": "처음부터 독창적으로",
+            "description": "각 이름은 실제 아티스트, 밴드, 노래, 앨범을 피하도록 생성되어, 실제로 사용할 수 있는 신선한 제목 아이디어를 받을 수 있습니다."
+          },
+          "two": {
+            "title": "내 아이디어에 맞춰 조정",
+            "description": "테마, 장르, 분위기, 키워드를 추가해 쓰고 있는 특정 트랙에 맞게 이름을 다듬으세요."
+          },
+          "three": {
+            "title": "한 번에 10개",
+            "description": "한 번에 10개의 선택지를 받고 가장 좋은 것을 고른 뒤, 제목이 마음에 들 때까지 조합하거나 바꿔 쓰세요."
+          }
+        }
+      },
+      "steps": {
+        "title": "노래 이름 생성기 작동 방식",
+        "description": "거친 아이디어에서 사용 가능한 노래 제목 후보까지 세 단계면 충분합니다.",
+        "items": {
+          "one": {
+            "title": "노래 설명하기",
+            "description": "테마를 입력하고, 원한다면 노래의 내용을 담아내는 장르, 분위기, 키워드를 추가하세요."
+          },
+          "two": {
+            "title": "이름 생성",
+            "description": "생성기가 브리프에 따라 독창적인 제목 아이디어 10개를 돌려주며, 어떤 것도 실제 아티스트나 노래를 베끼지 않습니다."
+          },
+          "three": {
+            "title": "고르고 다듬기",
+            "description": "가장 마음에 드는 제목을 골라 조정하거나, 다른 분위기나 키워드로 다시 생성해 새로운 목록을 받으세요."
+          }
+        }
+      },
+      "faq": {
+        "title": "노래 이름 생성기 FAQ",
+        "one": {
+          "question": "생성된 이름은 독창적인가요?",
+          "answer": "각 이름은 실제 아티스트, 밴드, 노래, 앨범을 피하도록 생성되므로, 받은 제목은 기존 이름의 복제가 아닌 독창적인 제안입니다."
+        },
+        "two": {
+          "question": "이름을 생성하려면 로그인해야 하나요?",
+          "answer": "네. 가사 생성처럼 이름 생성에도 무료 계정이 필요합니다. 로그인하면 곡 크레딧을 사용하지 않고 이름을 생성할 수 있습니다."
+        },
+        "three": {
+          "question": "이름 생성에 크레딧이 사용되나요?",
+          "answer": "아니요. 노래 이름 생성에는 곡 크레딧이 소모되지 않습니다. 크레딧은 완성곡 생성 같은 작업에 사용됩니다."
+        },
+        "four": {
+          "question": "생성된 이름을 내 노래에 사용할 수 있나요?",
+          "answer": "제출한 입력에 대한 권리는 귀하에게 있으며, 적용되는 법률과 당사 약관에 따라 계정에 생성된 결과물을 사용할 수 있습니다."
+        },
+        "five": {
+          "question": "입력란에 무엇을 넣어야 하나요?",
+          "answer": "테마는 필수입니다. 장르, 분위기, 키워드는 선택 사항이지만 이름을 붙일 노래의 톤에 맞추는 데 도움이 됩니다."
+        },
+        "six": {
+          "question": "노래 이름을 완성곡으로 만들 수 있나요?",
+          "answer": "네. AI Song Maker로 제목과 아이디어에서 보컬과 악기가 있는 완성곡을 만들 수 있습니다."
+        }
+      },
+      "related": {
+        "title": "계속 둘러보기"
+      },
+      "examples": {
+        "title": "예시 노래 이름",
+        "subtitle": "이 생성기가 만드는 이름의 느낌을 보여주는 독창적인 제목 아이디어 몇 가지입니다.",
+        "items": {
+          "one": "한밤의 리와인드",
+          "two": "종이 등불",
+          "three": "정적의 심장",
+          "four": "달아난 여름",
+          "five": "황금빛 드라이브"
+        }
+      }
+    },
+    "albumNameGenerator": {
+      "seo": {
+        "title": "Album Name Generator - 독창적인 앨범 제목 아이디어 | Calyra AI",
+        "description": "테마, 분위기, 장르에서 독창적인 앨범 제목 아이디어를 생성하세요. 실제 앨범이나 밴드를 베끼지 않고 10개의 AI 앨범 이름을 받아보세요."
+      },
+      "hero": {
+        "eyebrow": "Album Name Generator",
+        "title": "Album Name Generator",
+        "description": "앨범의 테마를 설명하고 장르, 분위기, 키워드 몇 개를 추가하면 독창적인 앨범 제목 아이디어 10개를 받을 수 있습니다. 모든 이름은 실제 밴드, 앨범, 노래, 아티스트를 피하도록 생성되어, 당신의 앨범이 그 자체로 고유한 제목을 가질 수 있습니다."
+      },
+      "cta": {
+        "secondary": "Song Name Generator 사용해보기"
+      },
+      "form": {
+        "theme": "테마",
+        "themePlaceholder": "이름을 붙일 앨범을 설명하세요. 예: 집에서 보낸 여름.",
+        "genre": "장르",
+        "genrePlaceholder": "인디, 일렉트로닉",
+        "mood": "분위기",
+        "moodPlaceholder": "향수 어린, 밝은",
+        "keywords": "키워드",
+        "keywordsPlaceholder": "하늘, 도시, 기억",
+        "submit": "앨범 이름 생성",
+        "submitting": "이름 생성 중",
+        "signInTitle": "이름을 생성하려면 로그인하세요",
+        "signInDescription": "계정을 만들어 독창적인 앨범 제목 아이디어를 생성하세요.",
+        "signInCta": "로그인",
+        "errorFallback": "이름을 생성할 수 없습니다",
+        "resultEyebrow": "앨범 이름 아이디어",
+        "maxLengthHint": "테마, 장르, 분위기, 키워드를 합쳐 200자 이내로 입력하세요."
+      },
+      "benefits": {
+        "title": "빈 화면 없이 앨범 이름 짓기",
+        "description": "앨범 제목은 프로젝트 전체의 분위기를 정합니다. 생성기는 기반으로 삼을 수 있는 독창적인 아이디어 후보를 제공합니다.",
+        "items": {
+          "one": {
+            "title": "처음부터 독창적으로",
+            "description": "각 이름은 실제 밴드, 앨범, 노래, 아티스트를 피하도록 생성되어, 앨범을 위한 신선한 제목 아이디어를 받을 수 있습니다."
+          },
+          "two": {
+            "title": "테마에 맞춰 형성",
+            "description": "테마, 장르, 분위기, 키워드를 추가해 이름이 앨범의 특정한 느낌을 향하도록 이끄세요."
+          },
+          "three": {
+            "title": "한 번에 10개 선택지",
+            "description": "한 번에 10개의 제목 아이디어를 받고, 앨범 이름이 정해질 때까지 고르고 조합하거나 바꿔 쓰세요."
+          }
+        }
+      },
+      "steps": {
+        "title": "앨범 이름 생성기 작동 방식",
+        "description": "거친 테마에서 독창적인 앨범 제목 후보까지 세 단계면 충분합니다.",
+        "items": {
+          "one": {
+            "title": "앨범 설명하기",
+            "description": "테마를 입력하고, 원한다면 앨범의 내용을 담아내는 장르, 분위기, 키워드를 추가하세요."
+          },
+          "two": {
+            "title": "이름 생성",
+            "description": "생성기가 브리프에 따라 독창적인 앨범 제목 아이디어 10개를 돌려주며, 어떤 것도 실제 밴드나 앨범을 베끼지 않습니다."
+          },
+          "three": {
+            "title": "고르고 다듬기",
+            "description": "가장 마음에 드는 제목을 골라 조정하거나, 다른 분위기나 키워드로 다시 생성해 새 목록을 받으세요."
+          }
+        }
+      },
+      "faq": {
+        "title": "앨범 이름 생성기 FAQ",
+        "one": {
+          "question": "생성된 앨범 이름은 독창적인가요?",
+          "answer": "각 이름은 실제 밴드, 앨범, 노래, 아티스트를 피하도록 생성되므로, 받은 제목은 기존 이름의 복제가 아닌 독창적인 제안입니다."
+        },
+        "two": {
+          "question": "이름을 생성하려면 로그인해야 하나요?",
+          "answer": "네. 가사 생성처럼 앨범 이름 생성에도 무료 계정이 필요합니다. 로그인하면 곡 크레딧을 사용하지 않고 이름을 생성할 수 있습니다."
+        },
+        "three": {
+          "question": "이름 생성에 크레딧이 사용되나요?",
+          "answer": "아니요. 앨범 이름 생성에는 곡 크레딧이 소모되지 않습니다. 크레딧은 완성곡 생성 같은 작업에 사용됩니다."
+        },
+        "four": {
+          "question": "생성된 이름을 내 앨범에 사용할 수 있나요?",
+          "answer": "제출한 입력에 대한 권리는 귀하에게 있으며, 적용되는 법률과 당사 약관에 따라 계정에 생성된 결과물을 사용할 수 있습니다."
+        },
+        "five": {
+          "question": "입력란에 무엇을 넣어야 하나요?",
+          "answer": "테마는 필수입니다. 장르, 분위기, 키워드는 선택 사항이지만 이름을 붙일 앨범의 톤에 맞추는 데 도움이 됩니다."
+        },
+        "six": {
+          "question": "앨범 이름을 완성곡으로 만들 수 있나요?",
+          "answer": "네. AI Song Maker로 제목과 아이디어에서 보컬과 악기가 있는 완성곡을 만들 수 있습니다."
+        }
+      },
+      "related": {
+        "title": "계속 둘러보기"
+      },
+      "examples": {
+        "title": "예시 앨범 이름",
+        "subtitle": "이 생성기가 만드는 이름의 느낌을 보여주는 독창적인 제목 아이디어 몇 가지입니다.",
+        "items": {
+          "one": "자라면서 떠난 방들",
+          "two": "아무 데도 아닌 곳의 중간",
+          "three": "정적의 계절",
+          "four": "빌린 빛",
+          "five": "집으로 가는 먼 길"
+        }
       }
     }
   },

@@ -159,7 +159,7 @@ export async function SongMakerRoutePage({
     initialWorkspaceSongs = (songs ?? []) as InitialWorkspaceSong[];
   }
 
-  const faqKeys = ["one", "two", "three", "four"] as const;
+  const faqKeys = ["one", "two", "three", "four", "five", "six"] as const;
   const faqs = faqKeys.map((key) => ({
     question: t(`faq.${key}.question`),
     answer: t(`faq.${key}.answer`),
@@ -411,6 +411,50 @@ export async function SongMakerRoutePage({
                 </p>
               </details>
             ))}
+          </div>
+        </section>
+
+        <section className="mx-auto mt-12 max-w-4xl">
+          <h2 className="text-3xl font-bold tracking-normal">
+            {t("related.title")}
+          </h2>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <Link
+              href={`${localePrefix(locale)}${SEO_TOOL_PAGE_PATHS.aiSongNameGenerator}`}
+              className="rounded-full border bg-card px-4 py-2 text-sm text-muted-foreground transition hover:border-primary hover:text-primary"
+            >
+              {t("related.links.songName")}
+            </Link>
+            <Link
+              href={`${localePrefix(locale)}${SEO_TOOL_PAGE_PATHS.albumNameGenerator}`}
+              className="rounded-full border bg-card px-4 py-2 text-sm text-muted-foreground transition hover:border-primary hover:text-primary"
+            >
+              {t("related.links.albumName")}
+            </Link>
+            <Link
+              href={`${localePrefix(locale)}${SEO_TOOL_PAGE_PATHS.aiTextToSong}`}
+              className="rounded-full border bg-card px-4 py-2 text-sm text-muted-foreground transition hover:border-primary hover:text-primary"
+            >
+              {t("related.links.textToSong")}
+            </Link>
+            <Link
+              href={`${localePrefix(locale)}${SEO_TOOL_PAGE_PATHS.aiLyricsToSong}`}
+              className="rounded-full border bg-card px-4 py-2 text-sm text-muted-foreground transition hover:border-primary hover:text-primary"
+            >
+              {t("related.links.lyricsToSong")}
+            </Link>
+            <Link
+              href={`${localePrefix(locale)}${SEO_TOOL_PAGE_PATHS.aiSongMaker}`}
+              className="rounded-full border bg-card px-4 py-2 text-sm text-muted-foreground transition hover:border-primary hover:text-primary"
+            >
+              {t("related.links.songMaker")}
+            </Link>
+            <Link
+              href={`${localePrefix(locale)}${SEO_TOOL_PAGE_PATHS.aiLyricsGenerator}`}
+              className="rounded-full border bg-card px-4 py-2 text-sm text-muted-foreground transition hover:border-primary hover:text-primary"
+            >
+              {t("related.links.lyricsGenerator")}
+            </Link>
           </div>
         </section>
       </div>

@@ -40,4 +40,7 @@ export const generateLyrics: AiProvider["generateLyrics"] = (...args) =>
 export const generateJudgeReport: AiProvider["generateJudgeReport"] = (...args) =>
   getAiProvider().generateJudgeReport(...args);
 
+export const generateNames: AiProvider["generateNames"] = (...args) =>
+  getAiProvider().generateNames(...args);
+
 export type { AiProvider, LyricsPromptInput } from "./types";

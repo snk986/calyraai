@@ -38,6 +38,11 @@ export const TOOL_DIRECTORY_GROUPS: ToolDirectoryGroup[] = [
       { id: "rapLyricsGenerator", href: SEO_TOOL_PAGE_PATHS.rapLyricsGenerator },
       { id: "aiRapGenerator", href: SEO_TOOL_PAGE_PATHS.aiRapGenerator },
       {
+        id: "aiSongNameGenerator",
+        href: SEO_TOOL_PAGE_PATHS.aiSongNameGenerator,
+      },
+      { id: "albumNameGenerator", href: SEO_TOOL_PAGE_PATHS.albumNameGenerator },
+      {
         id: "aiBirthdaySongGenerator",
         href: SEO_TOOL_PAGE_PATHS.aiBirthdaySongGenerator,
       },

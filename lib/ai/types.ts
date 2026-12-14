@@ -14,8 +14,18 @@ export interface LyricsPromptInput {
   previousLyrics?: string;
 }
 
+export interface NamesPromptInput {
+  kind: "song" | "album";
+  theme: string;
+  genre?: string;
+  mood?: string;
+  keywords?: string;
+  locale: string;
+}
+
 export interface AiProvider {
   analyzeInput(userInput: string, locale: string): Promise<InputAnalysis>;
   generateLyrics(input: LyricsPromptInput): Promise<LyricsDraft>;
   generateJudgeReport(input: JudgeReportPromptInput): Promise<JudgeReport>;
+  generateNames(input: NamesPromptInput): Promise<string[]>;
 }

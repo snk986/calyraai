@@ -364,6 +364,24 @@
             "将歌词转化为带人声的完整歌曲"
           ]
         },
+        "aiSongNameGenerator": {
+          "name": "AI Song Name Generator",
+          "blurb": "从主题、情绪、曲风和关键词生成原创歌名灵感。",
+          "points": [
+            "一次获得 10 个原创歌名",
+            "避免真实歌手和歌曲名",
+            "按曲风和情绪调整名字"
+          ]
+        },
+        "albumNameGenerator": {
+          "name": "Album Name Generator",
+          "blurb": "从主题、情绪、曲风和关键词生成原创专辑名灵感。",
+          "points": [
+            "一次获得 10 个原创专辑名",
+            "避免真实专辑和乐队名",
+            "围绕你的专辑塑造名字"
+          ]
+        },
         "rapLyricsGenerator": {
           "name": "Rap Lyrics Generator",
           "blurb": "创作带主歌和副歌的原创说唱歌词，再转化为完整歌曲。",
@@ -1308,11 +1326,30 @@
         "four": {
           "question": "Can I use generated songs commercially?",
           "answer": "Subscribers can download generated songs and use them commercially, subject to the latest terms."
+        },
+        "five": {
+          "question": "生成一首歌需要多少积分？",
+          "answer": "每首歌消耗 100 积分。每个新账号都赠送 300 免费积分，足够生成 3 首完整歌曲。"
+        },
+        "six": {
+          "question": "可以在生成歌曲之前先为歌曲起名吗？",
+          "answer": "可以。你可以先用 AI Song Name Generator 找一个原创歌名灵感，再把它作为标题和提示词带入 AI Song Maker。"
         }
       },
       "finalCta": {
         "title": "Create Your Next AI Song",
         "description": "Use the AI Song Maker to turn a prompt, lyric idea, or finished lyrics into a complete track."
+      },
+      "related": {
+        "title": "探索更多工具",
+        "links": {
+          "songName": "AI Song Name Generator",
+          "albumName": "Album Name Generator",
+          "textToSong": "AI Text to Song",
+          "lyricsToSong": "AI Lyrics to Song",
+          "songMaker": "AI Song Maker",
+          "lyricsGenerator": "AI Lyrics Generator"
+        }
       }
     },
     "aiTextToSong": {
@@ -1393,11 +1430,30 @@
         "four": {
           "question": "Can I use the song commercially?",
           "answer": "Subscribers can download generated songs and use them commercially, subject to the latest terms."
+        },
+        "five": {
+          "question": "Text to Song 和 Lyrics to Song 有什么区别？",
+          "answer": "Text to Song 从想法、情绪或故事出发，同时生成歌词和音乐；Lyrics to Song 则从你已经写好的歌词出发，围绕歌词来编曲。"
+        },
+        "six": {
+          "question": "生成一首歌需要多少积分？",
+          "answer": "每首歌消耗 100 积分。每个新账号都赠送 300 免费积分，足够生成 3 首完整歌曲。"
         }
       },
       "finalCta": {
         "title": "Ready to Turn Text Into Music?",
         "description": "Start with a clear prompt and generate a complete AI song with vocals and instruments."
+      },
+      "related": {
+        "title": "探索更多工具",
+        "links": {
+          "songName": "AI Song Name Generator",
+          "albumName": "Album Name Generator",
+          "textToSong": "AI Text to Song",
+          "lyricsToSong": "AI Lyrics to Song",
+          "songMaker": "AI Song Maker",
+          "lyricsGenerator": "AI Lyrics Generator"
+        }
       }
     },
     "aiLyricsToSong": {
@@ -1478,11 +1534,30 @@
         "four": {
           "question": "What happens after I submit?",
           "answer": "You continue to the song workspace with Lyrics to Song mode selected so you can generate the track."
+        },
+        "five": {
+          "question": "Lyrics to Song 和 Text to Song 有什么区别？",
+          "answer": "Lyrics to Song 从你已经写好的歌词出发，围绕歌词来编曲；Text to Song 从想法、情绪或故事出发，同时生成歌词和音乐。"
+        },
+        "six": {
+          "question": "生成一首歌需要多少积分？",
+          "answer": "每首歌消耗 100 积分。每个新账号都赠送 300 免费积分，足够生成 3 首完整歌曲。"
         }
       },
       "finalCta": {
         "title": "Have Lyrics Ready?",
         "description": "Paste them into the AI Lyrics to Song workflow and shape the music around your words."
+      },
+      "related": {
+        "title": "探索更多工具",
+        "links": {
+          "songName": "AI Song Name Generator",
+          "albumName": "Album Name Generator",
+          "textToSong": "AI Text to Song",
+          "lyricsToSong": "AI Lyrics to Song",
+          "songMaker": "AI Song Maker",
+          "lyricsGenerator": "AI Lyrics Generator"
+        }
       }
     },
     "aiBirthdaySongGenerator": {
@@ -2256,6 +2331,224 @@
         "title": "Make AI music for your next creator project",
         "body": "Create songs for videos, podcasts, games, ads, and social media with Calyra AI.",
         "cta": "Start with AI Song Maker"
+      }
+    },
+    "aiSongNameGenerator": {
+      "seo": {
+        "title": "AI Song Name Generator - 原创歌名灵感 | Calyra AI",
+        "description": "根据主题、情绪和曲风生成原创歌名灵感，一次获得 10 个不抄袭真实歌手或歌曲的 AI 歌名。"
+      },
+      "hero": {
+        "eyebrow": "AI Song Name Generator",
+        "title": "AI Song Name Generator",
+        "description": "描述一个主题、情绪、曲风和几个关键词，就能获得十个原创歌名灵感。每个名字生成时都会避开真实歌手、乐队、歌曲和专辑，让你放心为作品命名，不必担心撞名。"
+      },
+      "cta": {
+        "secondary": "试试 Album Name Generator"
+      },
+      "form": {
+        "theme": "主题",
+        "themePlaceholder": "描述你要命名的歌曲，比如「深夜开车」或「重新开始」。",
+        "genre": "曲风",
+        "genrePlaceholder": "流行、摇滚、lo-fi",
+        "mood": "情绪",
+        "moodPlaceholder": "忧郁、充满希望",
+        "keywords": "关键词",
+        "keywordsPlaceholder": "海洋、夏天、离开",
+        "submit": "生成歌名",
+        "submitting": "正在生成",
+        "signInTitle": "登录后生成歌名",
+        "signInDescription": "创建账号即可生成原创歌名灵感。",
+        "signInCta": "登录",
+        "errorFallback": "生成歌名失败",
+        "resultEyebrow": "你的歌名灵感",
+        "maxLengthHint": "主题、曲风、情绪和关键词的总字数请控制在 200 字以内。"
+      },
+      "benefits": {
+        "title": "为歌曲命名，不再从零开始",
+        "description": "好的歌名应该简短、好记且原创。生成器给你一份可继续打磨的候选清单，而不是对着空白页发呆。",
+        "items": {
+          "one": {
+            "title": "天然原创",
+            "description": "每个名字生成时都会避开真实歌手、乐队、歌曲和专辑，让你得到真正能用的新鲜歌名灵感。"
+          },
+          "two": {
+            "title": "贴合你的想法",
+            "description": "加上主题、曲风、情绪和关键词，让名字围绕你正在写的那首歌展开。"
+          },
+          "three": {
+            "title": "一次十个",
+            "description": "一次获得十个选项，挑出最棒的，再组合或改写，直到歌名恰到好处。"
+          }
+        }
+      },
+      "steps": {
+        "title": "歌名生成器如何工作",
+        "description": "只需三步，就能从一个粗略的想法变成一份可用的歌名候选清单。",
+        "items": {
+          "one": {
+            "title": "描述你的歌曲",
+            "description": "输入主题，也可以补充曲风、情绪和关键词，说明这首歌讲的是什么。"
+          },
+          "two": {
+            "title": "生成歌名",
+            "description": "生成器会根据你的描述返回十个原创歌名灵感，其中没有任何一个抄袭真实歌手或歌曲。"
+          },
+          "three": {
+            "title": "挑选并打磨",
+            "description": "选一个你最喜欢的歌名稍作调整，或换一个情绪或关键词重新生成，得到一份新清单。"
+          }
+        }
+      },
+      "faq": {
+        "title": "歌名生成器 FAQ",
+        "one": {
+          "question": "生成的名字是原创的吗？",
+          "answer": "每个名字生成时都会避开真实歌手、乐队、歌曲和专辑，因此你得到的歌名是原创建议，而不是对现有名字的抄袭。"
+        },
+        "two": {
+          "question": "生成歌名需要登录吗？",
+          "answer": "需要。和生成歌词一样，生成歌名需要免费账号。登录后即可生成歌名，且不消耗歌曲积分。"
+        },
+        "three": {
+          "question": "生成歌名会消耗积分吗？",
+          "answer": "不会。生成歌名不消耗歌曲积分。积分用于生成完整歌曲等操作。"
+        },
+        "four": {
+          "question": "我可以把生成的名字用在自己的歌曲上吗？",
+          "answer": "你保留对所提交输入内容的权利，也可以在适用法律和我们的条款允许范围内，使用为你的账号生成的输出内容。"
+        },
+        "five": {
+          "question": "各字段应该填什么？",
+          "answer": "主题是必填项。曲风、情绪和关键词为选填，但有助于生成器匹配你要命名的歌曲的基调。"
+        },
+        "six": {
+          "question": "可以把歌名变成一首完整的歌曲吗？",
+          "answer": "可以。使用 AI Song Maker，就能根据你的歌名和想法创作一首带人声和乐器的完整歌曲。"
+        }
+      },
+      "related": {
+        "title": "继续探索"
+      },
+      "examples": {
+        "title": "歌名示例",
+        "subtitle": "几个原创歌名灵感，展示这个生成器产出的名字风格。",
+        "items": {
+          "one": "午夜倒带",
+          "two": "纸灯笼",
+          "three": "静电之心",
+          "four": "逃跑的夏天",
+          "five": "金色时刻兜风"
+        }
+      }
+    },
+    "albumNameGenerator": {
+      "seo": {
+        "title": "Album Name Generator - 原创专辑名灵感 | Calyra AI",
+        "description": "根据主题、情绪和曲风生成原创专辑名灵感，一次获得 10 个不抄袭真实专辑或乐队的 AI 专辑名。"
+      },
+      "hero": {
+        "eyebrow": "Album Name Generator",
+        "title": "Album Name Generator",
+        "description": "描述你唱片的主题，加上曲风、情绪和几个关键词，就能获得十个原创专辑名灵感。每个名字生成时都会避开真实乐队、专辑、歌曲和歌手，让你的唱片拥有属于自己的名字。"
+      },
+      "cta": {
+        "secondary": "试试 Song Name Generator"
+      },
+      "form": {
+        "theme": "主题",
+        "themePlaceholder": "描述你要命名的专辑，比如「在家度过的夏天」。",
+        "genre": "曲风",
+        "genrePlaceholder": "独立、电子",
+        "mood": "情绪",
+        "moodPlaceholder": "怀旧、明亮",
+        "keywords": "关键词",
+        "keywordsPlaceholder": "天空、城市、回忆",
+        "submit": "生成专辑名",
+        "submitting": "正在生成",
+        "signInTitle": "登录后生成专辑名",
+        "signInDescription": "创建账号即可生成原创专辑名灵感。",
+        "signInCta": "登录",
+        "errorFallback": "生成专辑名失败",
+        "resultEyebrow": "你的专辑名灵感",
+        "maxLengthHint": "主题、曲风、情绪和关键词的总字数请控制在 200 字以内。"
+      },
+      "benefits": {
+        "title": "为专辑命名，不再面对空白",
+        "description": "专辑名奠定整张作品的基调。生成器给你一份可以继续打磨的原创候选清单。",
+        "items": {
+          "one": {
+            "title": "天然原创",
+            "description": "每个名字生成时都会避开真实乐队、专辑、歌曲和歌手，让你的唱片拥有新鲜的命名灵感。"
+          },
+          "two": {
+            "title": "贴合你的主题",
+            "description": "加上主题、曲风、情绪和关键词，让名字朝你专辑特定的感觉靠拢。"
+          },
+          "three": {
+            "title": "一次十个选项",
+            "description": "一次获得十个专辑名灵感，然后挑选、组合或改写，直到唱片有了自己的名字。"
+          }
+        }
+      },
+      "steps": {
+        "title": "专辑名生成器如何工作",
+        "description": "只需三步，就能从一个粗略的主题变成一份原创专辑名候选清单。",
+        "items": {
+          "one": {
+            "title": "描述你的专辑",
+            "description": "输入主题，也可以补充曲风、情绪和关键词，说明这张唱片讲的是什么。"
+          },
+          "two": {
+            "title": "生成专辑名",
+            "description": "生成器会根据你的描述返回十个原创专辑名灵感，其中没有任何一个抄袭真实乐队或专辑。"
+          },
+          "three": {
+            "title": "挑选并打磨",
+            "description": "选一个你最喜欢的专辑名稍作调整，或换一个情绪或关键词重新生成，得到一份新清单。"
+          }
+        }
+      },
+      "faq": {
+        "title": "专辑名生成器 FAQ",
+        "one": {
+          "question": "生成的专辑名是原创的吗？",
+          "answer": "每个名字生成时都会避开真实乐队、专辑、歌曲和歌手，因此你得到的专辑名是原创建议，而不是对现有名字的抄袭。"
+        },
+        "two": {
+          "question": "生成专辑名需要登录吗？",
+          "answer": "需要。和生成歌词一样，生成专辑名需要免费账号。登录后即可生成专辑名，且不消耗歌曲积分。"
+        },
+        "three": {
+          "question": "生成专辑名会消耗积分吗？",
+          "answer": "不会。生成专辑名不消耗歌曲积分。积分用于生成完整歌曲等操作。"
+        },
+        "four": {
+          "question": "我可以把生成的名字用在自己的专辑上吗？",
+          "answer": "你保留对所提交输入内容的权利，也可以在适用法律和我们的条款允许范围内，使用为你的账号生成的输出内容。"
+        },
+        "five": {
+          "question": "各字段应该填什么？",
+          "answer": "主题是必填项。曲风、情绪和关键词为选填，但有助于生成器匹配你要命名的专辑的基调。"
+        },
+        "six": {
+          "question": "可以把专辑名变成一首完整的歌曲吗？",
+          "answer": "可以。使用 AI Song Maker，就能根据你的专辑名和想法创作一首带人声和乐器的完整歌曲。"
+        }
+      },
+      "related": {
+        "title": "继续探索"
+      },
+      "examples": {
+        "title": "专辑名示例",
+        "subtitle": "几个原创专辑名灵感，展示这个生成器产出的名字风格。",
+        "items": {
+          "one": "我们再也回不去的房间",
+          "two": "无处可去的半途",
+          "three": "静止的季节",
+          "four": "借来的光",
+          "five": "漫长的归途"
+        }
       }
     }
   },

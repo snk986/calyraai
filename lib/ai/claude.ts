@@ -2,12 +2,13 @@ import {
   buildAnalyzeInputPrompt,
   buildJudgeReportPrompt,
   buildLyricsPrompt,
+  buildNamesPrompt,
   type InputAnalysis,
   type JudgeReportPromptInput,
   type LyricsDraft,
 } from "./prompts";
-import { AiProviderError, extractJson, normalizeJudgeReport } from "./shared";
-import type { AiProvider, LyricsPromptInput } from "./types";
+import { AiProviderError, extractJson, normalizeJudgeReport, normalizeNames } from "./shared";
+import type { AiProvider, LyricsPromptInput, NamesPromptInput } from "./types";
 import type { JudgeReport } from "@/types/judge";
 
 const CLAUDE_API_URL = "https://api.anthropic.com/v1/messages";
@@ -96,6 +97,15 @@ export const claudeProvider: AiProvider = {
       vocal_casting: draft.vocal_casting?.trim(),
       generation_notes: draft.generation_notes?.trim(),
     };
+  },
+
+  async generateNames(input: NamesPromptInput): Promise<string[]> {
+    const text = await requestClaude(
+      buildNamesPrompt(input),
+      { temperature: 0.9, maxTokens: 600 },
+    );
+    const data = extractJson<{ names?: unknown }>(text, "Claude");
+    return normalizeNames(data.names);
   },
 };
 

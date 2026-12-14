@@ -8,6 +8,8 @@
 - [AI Text to Song](https://calyraai.com/ai-text-to-song): Turn a text prompt, mood, or story into a full AI song.
 - [AI Lyrics to Song](https://calyraai.com/ai-lyrics-to-song): Turn existing lyrics into a full AI song with vocals and arrangement.
 - [AI Lyrics Generator](https://calyraai.com/ai-lyrics-generator): Generate structured song lyrics from a theme, mood, or title.
+- [AI Song Name Generator](https://calyraai.com/ai-song-name-generator): Generate original song title ideas from a theme, mood, genre, and keywords.
+- [Album Name Generator](https://calyraai.com/album-name-generator): Generate original album title ideas for your next record or project.
 - [Rap Lyrics Generator](https://calyraai.com/rap-lyrics-generator): Write original rap verses and hooks from a topic and style.
 - [AI Rap Generator](https://calyraai.com/ai-rap-generator): Turn a line, mood, or story into a complete rap song with a beat.
 - [AI Parody Song Generator](https://calyraai.com/ai-parody-song-generator): Create an original funny parody song with new lyrics and music.

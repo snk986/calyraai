@@ -364,6 +364,24 @@
             "Converta letras em uma música completa com vozes"
           ]
         },
+        "aiSongNameGenerator": {
+          "name": "AI Song Name Generator",
+          "blurb": "Gere ideias originais de títulos de músicas a partir de um tema, clima, gênero e palavras-chave.",
+          "points": [
+            "Dez títulos de músicas originais de uma vez",
+            "Evita artistas e nomes de músicas reais",
+            "Ajuste os nomes ao seu gênero e clima"
+          ]
+        },
+        "albumNameGenerator": {
+          "name": "Album Name Generator",
+          "blurb": "Gere ideias originais de títulos de álbuns a partir de um tema, clima, gênero e palavras-chave.",
+          "points": [
+            "Dez títulos de álbuns originais de uma vez",
+            "Evita álbuns e bandas reais",
+            "Molde os nomes ao seu disco"
+          ]
+        },
         "rapLyricsGenerator": {
           "name": "Rap Lyrics Generator",
           "blurb": "Escreva letras de rap originais com versos e ganchos, e depois transforme-as em uma música completa.",
@@ -1308,11 +1326,30 @@
         "four": {
           "question": "Posso usar músicas geradas comercialmente?",
           "answer": "Assinantes podem baixar músicas geradas e usá-las comercialmente, conforme os termos vigentes."
+        },
+        "five": {
+          "question": "Quantos créditos custa gerar uma música?",
+          "answer": "Cada música custa 100 créditos. Toda conta nova começa com 300 créditos grátis, o suficiente para 3 músicas completas."
+        },
+        "six": {
+          "question": "Posso dar um nome à minha música antes de gerá-la?",
+          "answer": "Sim. Use o Gerador de Nomes de Músicas com IA para encontrar uma ideia de título original e depois leve-a para o criador de músicas como título e instrução."
         }
       },
       "finalCta": {
         "title": "Crie sua próxima música com IA",
         "description": "Use o criador de músicas com IA para transformar uma instrução, ideia de letra ou letra finalizada em uma faixa completa."
+      },
+      "related": {
+        "title": "Continue explorando",
+        "links": {
+          "songName": "Gerador de Nomes de Músicas com IA",
+          "albumName": "Gerador de Nomes de Álbum",
+          "textToSong": "Texto para Música",
+          "lyricsToSong": "Letras para Música",
+          "songMaker": "AI Song Maker",
+          "lyricsGenerator": "Gerador de letras com IA"
+        }
       }
     },
     "aiTextToSong": {
@@ -1393,11 +1430,30 @@
         "four": {
           "question": "Posso usar a música comercialmente?",
           "answer": "Assinantes podem baixar músicas geradas e usá-las comercialmente, conforme os termos vigentes."
+        },
+        "five": {
+          "question": "Qual é a diferença entre texto para música e letra para música?",
+          "answer": "Texto para música parte de uma ideia, clima ou história e gera a letra e a música. Letra para música parte de letras que você já escreveu e constrói a música ao redor delas."
+        },
+        "six": {
+          "question": "Quantos créditos custa gerar uma música?",
+          "answer": "Cada música custa 100 créditos. Toda conta nova começa com 300 créditos grátis, o suficiente para 3 músicas completas."
         }
       },
       "finalCta": {
         "title": "Pronto para transformar texto em música?",
         "description": "Comece com uma instrução clara e gere uma música completa com vozes e instrumentos."
+      },
+      "related": {
+        "title": "Continue explorando",
+        "links": {
+          "songName": "Gerador de Nomes de Músicas com IA",
+          "albumName": "Gerador de Nomes de Álbum",
+          "textToSong": "Texto para Música",
+          "lyricsToSong": "Letras para Música",
+          "songMaker": "AI Song Maker",
+          "lyricsGenerator": "Gerador de letras com IA"
+        }
       }
     },
     "aiLyricsToSong": {
@@ -1478,11 +1534,30 @@
         "four": {
           "question": "O que acontece depois de enviar?",
           "answer": "Você continuará para o espaço de trabalho com o modo Letra para música selecionado para gerar a faixa."
+        },
+        "five": {
+          "question": "Qual é a diferença entre letra para música e texto para música?",
+          "answer": "Letra para música parte de letras que você já escreveu e constrói a música ao redor delas. Texto para música parte de uma ideia, clima ou história e gera a letra e a música."
+        },
+        "six": {
+          "question": "Quantos créditos custa gerar uma música?",
+          "answer": "Cada música custa 100 créditos. Toda conta nova começa com 300 créditos grátis, o suficiente para 3 músicas completas."
         }
       },
       "finalCta": {
         "title": "Já tem letras prontas?",
         "description": "Cole-as no fluxo de letra para música com IA e molde a música ao redor das suas palavras."
+      },
+      "related": {
+        "title": "Continue explorando",
+        "links": {
+          "songName": "Gerador de Nomes de Músicas com IA",
+          "albumName": "Gerador de Nomes de Álbum",
+          "textToSong": "Texto para Música",
+          "lyricsToSong": "Letras para Música",
+          "songMaker": "AI Song Maker",
+          "lyricsGenerator": "Gerador de letras com IA"
+        }
       }
     },
     "aiBirthdaySongGenerator": {
@@ -2256,6 +2331,224 @@
         "title": "Crie música IA para o seu próximo projeto de criador",
         "body": "Crie músicas para vídeos, podcasts, jogos, anúncios e redes sociais com o Calyra AI.",
         "cta": "Comece com o Criador de Músicas IA"
+      }
+    },
+    "aiSongNameGenerator": {
+      "seo": {
+        "title": "Gerador de Nomes de Músicas IA | Calyra AI",
+        "description": "Gere ideias originais de títulos de músicas a partir de um tema, clima e gênero. Receba 10 nomes com IA sem copiar artistas nem títulos reais."
+      },
+      "hero": {
+        "eyebrow": "Gerador de Nomes de Músicas com IA",
+        "title": "Gerador de Nomes de Músicas com IA",
+        "description": "Descreva um tema, clima, gênero e algumas palavras-chave e receba dez ideias originais de títulos de músicas. Cada nome é gerado para evitar artistas, bandas, músicas e álbuns reais, então você pode batizar a sua faixa sem se preocupar em copiar algo que já existe."
+      },
+      "cta": {
+        "secondary": "Experimente o Gerador de Nomes de Álbum"
+      },
+      "form": {
+        "theme": "Tema",
+        "themePlaceholder": "Descreva a música que você está batizando, como uma viagem noturna ou um recomeço.",
+        "genre": "Gênero",
+        "genrePlaceholder": "Pop, rock e lo-fi",
+        "mood": "Clima",
+        "moodPlaceholder": "Melancólico, esperançoso",
+        "keywords": "Palavras-chave",
+        "keywordsPlaceholder": "Oceano, verão, partida",
+        "submit": "Gerar Nomes de Músicas",
+        "submitting": "Gerando nomes",
+        "signInTitle": "Entre para gerar nomes",
+        "signInDescription": "Crie uma conta para gerar ideias originais de nomes de músicas.",
+        "signInCta": "Entrar",
+        "errorFallback": "Não foi possível gerar os nomes",
+        "resultEyebrow": "Suas ideias de nomes de músicas",
+        "maxLengthHint": "Tema, gênero, clima e palavras-chave juntos devem ficar dentro de 200 caracteres."
+      },
+      "benefits": {
+        "title": "Batize a sua música sem começar do zero",
+        "description": "Um bom título de música é curto, marcante e original. O gerador oferece uma lista inicial que você pode refinar em vez de ficar olhando para uma página em branco.",
+        "items": {
+          "one": {
+            "title": "Original por natureza",
+            "description": "Cada nome é gerado para evitar artistas, bandas, músicas e álbuns reais, então você recebe ideias de títulos novas que pode realmente usar."
+          },
+          "two": {
+            "title": "Ajustado à sua ideia",
+            "description": "Adicione um tema, gênero, clima e palavras-chave para moldar os nomes ao redor da faixa específica que você está escrevendo."
+          },
+          "three": {
+            "title": "Dez de uma vez",
+            "description": "Receba dez opções de uma vez, escolha a mais forte e combine ou reformule até o título parecer certo."
+          }
+        }
+      },
+      "steps": {
+        "title": "Como o gerador de nomes de músicas funciona",
+        "description": "São três passos curtos para ir de uma ideia vaga a uma lista de títulos de músicas utilizáveis.",
+        "items": {
+          "one": {
+            "title": "Descreva a sua música",
+            "description": "Digite o tema e, se quiser, um gênero, clima e palavras-chave que capturem o que a música é."
+          },
+          "two": {
+            "title": "Gere nomes",
+            "description": "O gerador devolve dez ideias originais de títulos com base no seu briefing, sem copiar artistas nem músicas reais."
+          },
+          "three": {
+            "title": "Escolha e refine",
+            "description": "Escolha o título que mais gostar e ajuste, ou gere de novo com um clima ou palavra-chave diferente para uma lista nova."
+          }
+        }
+      },
+      "faq": {
+        "title": "Perguntas frequentes sobre o gerador de nomes de músicas",
+        "one": {
+          "question": "Os nomes gerados são originais?",
+          "answer": "Cada nome é gerado para evitar artistas, bandas, músicas e álbuns reais, então os títulos que você recebe são sugestões originais, e não cópias de nomes existentes."
+        },
+        "two": {
+          "question": "Preciso entrar para gerar nomes?",
+          "answer": "Sim. Assim como a geração de letras, a geração de nomes exige uma conta gratuita. Entre e você poderá gerar nomes sem usar créditos de música."
+        },
+        "three": {
+          "question": "Gerar nomes usa créditos?",
+          "answer": "Não. Gerar nomes de músicas não consome créditos de música. Os créditos são usados para ações como gerar uma música completa."
+        },
+        "four": {
+          "question": "Posso usar um nome gerado na minha própria música?",
+          "answer": "Você mantém os direitos sobre os dados que enviar e pode usar os resultados gerados para a sua conta, sujeito à lei aplicável e aos nossos termos."
+        },
+        "five": {
+          "question": "O que devo colocar nos campos?",
+          "answer": "O tema é obrigatório. Gênero, clima e palavras-chave são opcionais, mas ajudam o gerador a combinar o tom da música que você está batizando."
+        },
+        "six": {
+          "question": "Posso transformar o nome da minha música em uma música completa?",
+          "answer": "Sim. Use o AI Song Maker para criar uma música completa com vozes e instrumentos a partir do seu título e ideia."
+        }
+      },
+      "related": {
+        "title": "Continue explorando"
+      },
+      "examples": {
+        "title": "Exemplos de nomes de músicas",
+        "subtitle": "Algumas ideias originais de títulos para mostrar o tipo de nome que este gerador produz.",
+        "items": {
+          "one": "Retrocesso da Meia-Noite",
+          "two": "Lanternas de Papel",
+          "three": "Corações Estáticos",
+          "four": "Verão em Fuga",
+          "five": "Viagem na Hora Dourada"
+        }
+      }
+    },
+    "albumNameGenerator": {
+      "seo": {
+        "title": "Gerador de Nomes de Álbuns IA | Calyra AI",
+        "description": "Gere ideias originais de títulos de álbuns a partir de um tema, clima e gênero. Receba 10 nomes de álbuns com IA sem copiar álbuns nem bandas reais."
+      },
+      "hero": {
+        "eyebrow": "Gerador de Nomes de Álbum",
+        "title": "Gerador de Nomes de Álbum",
+        "description": "Descreva o tema do seu disco, adicione um gênero, clima e algumas palavras-chave e receba dez ideias originais de títulos de álbuns. Cada nome é gerado para evitar bandas, álbuns, músicas e artistas reais, para que o seu disco tenha um título que seja só dele."
+      },
+      "cta": {
+        "secondary": "Experimente o Gerador de Nomes de Músicas"
+      },
+      "form": {
+        "theme": "Tema",
+        "themePlaceholder": "Descreva o álbum que você está batizando, como um verão passado em casa.",
+        "genre": "Gênero",
+        "genrePlaceholder": "Indie e eletrônico",
+        "mood": "Clima",
+        "moodPlaceholder": "Nostálgico, luminoso",
+        "keywords": "Palavras-chave",
+        "keywordsPlaceholder": "Céu, cidade, lembrança",
+        "submit": "Gerar Nomes de Álbuns",
+        "submitting": "Gerando nomes",
+        "signInTitle": "Entre para gerar nomes",
+        "signInDescription": "Crie uma conta para gerar ideias originais de títulos de álbuns.",
+        "signInCta": "Entrar",
+        "errorFallback": "Não foi possível gerar os nomes",
+        "resultEyebrow": "Suas ideias de nomes de álbuns",
+        "maxLengthHint": "Tema, gênero, clima e palavras-chave juntos devem ficar dentro de 200 caracteres."
+      },
+      "benefits": {
+        "title": "Batize o seu disco sem uma página em branco",
+        "description": "Um título de álbum define o tom de um projeto inteiro. O gerador oferece uma lista de ideias originais que você pode usar como base.",
+        "items": {
+          "one": {
+            "title": "Original por natureza",
+            "description": "Cada nome é gerado para evitar bandas, álbuns, músicas e artistas reais, então você recebe ideias de títulos novas para o seu disco."
+          },
+          "two": {
+            "title": "Moldado pelo seu tema",
+            "description": "Adicione um tema, gênero, clima e palavras-chave para direcionar os nomes ao clima específico do seu álbum."
+          },
+          "three": {
+            "title": "Dez opções de uma vez",
+            "description": "Receba dez ideias de títulos em uma única passada e depois escolha, combine ou reformule até o disco ter o seu nome."
+          }
+        }
+      },
+      "steps": {
+        "title": "Como o gerador de nomes de álbuns funciona",
+        "description": "Três passos curtos levam você de um tema vago a uma lista de títulos de álbuns originais.",
+        "items": {
+          "one": {
+            "title": "Descreva o seu álbum",
+            "description": "Digite o tema e, se quiser, um gênero, clima e palavras-chave que capturem o que o disco é."
+          },
+          "two": {
+            "title": "Gere nomes",
+            "description": "O gerador devolve dez ideias originais de títulos de álbuns com base no seu briefing, sem copiar bandas nem álbuns reais."
+          },
+          "three": {
+            "title": "Escolha e refine",
+            "description": "Escolha o título que mais gostar e ajuste, ou gere de novo com um clima ou palavra-chave diferente para uma lista nova."
+          }
+        }
+      },
+      "faq": {
+        "title": "Perguntas frequentes sobre o gerador de nomes de álbuns",
+        "one": {
+          "question": "Os nomes de álbuns gerados são originais?",
+          "answer": "Cada nome é gerado para evitar bandas, álbuns, músicas e artistas reais, então os títulos que você recebe são sugestões originais, e não cópias de nomes existentes."
+        },
+        "two": {
+          "question": "Preciso entrar para gerar nomes?",
+          "answer": "Sim. Assim como a geração de letras, a geração de nomes de álbuns exige uma conta gratuita. Entre e você poderá gerar nomes sem usar créditos de música."
+        },
+        "three": {
+          "question": "Gerar nomes usa créditos?",
+          "answer": "Não. Gerar nomes de álbuns não consome créditos de música. Os créditos são usados para ações como gerar uma música completa."
+        },
+        "four": {
+          "question": "Posso usar um nome gerado no meu próprio álbum?",
+          "answer": "Você mantém os direitos sobre os dados que enviar e pode usar os resultados gerados para a sua conta, sujeito à lei aplicável e aos nossos termos."
+        },
+        "five": {
+          "question": "O que devo colocar nos campos?",
+          "answer": "O tema é obrigatório. Gênero, clima e palavras-chave são opcionais, mas ajudam o gerador a combinar o tom do disco que você está batizando."
+        },
+        "six": {
+          "question": "Posso transformar o nome do meu álbum em uma música completa?",
+          "answer": "Sim. Use o AI Song Maker para criar uma música completa com vozes e instrumentos a partir do seu título e ideia."
+        }
+      },
+      "related": {
+        "title": "Continue explorando"
+      },
+      "examples": {
+        "title": "Exemplos de nomes de álbuns",
+        "subtitle": "Algumas ideias originais de títulos para mostrar o tipo de nome que este gerador produz.",
+        "items": {
+          "one": "Quartos que Deixamos para Trás",
+          "two": "Meio Caminho para Lugar Nenhum",
+          "three": "Estação Estática",
+          "four": "Luz Emprestada",
+          "five": "O Caminho Mais Longo para Casa"
+        }
       }
     }
   },

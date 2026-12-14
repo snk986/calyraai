@@ -364,6 +364,24 @@
             "Convierte letras en una canción completa con voces"
           ]
         },
+        "aiSongNameGenerator": {
+          "name": "AI Song Name Generator",
+          "blurb": "Genera ideas originales de títulos de canciones desde un tema, ánimo, género y palabras clave.",
+          "points": [
+            "Diez títulos de canciones originales a la vez",
+            "Evita artistas y nombres de canciones reales",
+            "Ajusta los nombres a tu género y ánimo"
+          ]
+        },
+        "albumNameGenerator": {
+          "name": "Album Name Generator",
+          "blurb": "Genera ideas originales de títulos de álbumes desde un tema, ánimo, género y palabras clave.",
+          "points": [
+            "Diez títulos de álbumes originales a la vez",
+            "Evita álbumes y bandas reales",
+            "Moldea los nombres según tu disco"
+          ]
+        },
         "rapLyricsGenerator": {
           "name": "Rap Lyrics Generator",
           "blurb": "Escribe letras de rap originales con estrofas y ganchos, y luego conviértelas en una canción completa.",
@@ -1308,11 +1326,30 @@
         "four": {
           "question": "¿Puedo usar comercialmente las canciones generadas?",
           "answer": "Los suscriptores pueden descargar canciones generadas y usarlas comercialmente, sujeto a los términos vigentes."
+        },
+        "five": {
+          "question": "¿Cuántos créditos cuesta generar una canción?",
+          "answer": "Cada canción cuesta 100 créditos. Cada cuenta nueva empieza con 300 créditos gratis, suficientes para 3 canciones completas."
+        },
+        "six": {
+          "question": "¿Puedo nombrar mi canción antes de generarla?",
+          "answer": "Sí. Usa el Generador de Nombres de Canciones IA para encontrar una idea de título original, y luego llévala al creador de canciones como título e indicación."
         }
       },
       "finalCta": {
         "title": "Crea tu próxima canción con IA",
         "description": "Usa el creador de canciones con IA para convertir una indicación, idea de letra o letra terminada en una pista completa."
+      },
+      "related": {
+        "title": "Explora más herramientas",
+        "links": {
+          "songName": "Generador de Nombres de Canciones IA",
+          "albumName": "Generador de Nombres de Álbumes",
+          "textToSong": "Texto a Canción IA",
+          "lyricsToSong": "Letra a Canción IA",
+          "songMaker": "Creador de Canciones IA",
+          "lyricsGenerator": "Generador de Letras IA"
+        }
       }
     },
     "aiTextToSong": {
@@ -1393,11 +1430,30 @@
         "four": {
           "question": "¿Puedo usar la canción comercialmente?",
           "answer": "Los suscriptores pueden descargar canciones generadas y usarlas comercialmente, sujeto a los términos vigentes."
+        },
+        "five": {
+          "question": "¿En qué se diferencia texto a canción de letra a canción?",
+          "answer": "Texto a canción parte de una idea, ánimo o historia y genera tanto letra como música. Letra a canción parte de una letra que ya escribiste y construye la música a su alrededor."
+        },
+        "six": {
+          "question": "¿Cuántos créditos cuesta generar una canción?",
+          "answer": "Cada canción cuesta 100 créditos. Cada cuenta nueva empieza con 300 créditos gratis, suficientes para 3 canciones completas."
         }
       },
       "finalCta": {
         "title": "¿Listo para convertir texto en música?",
         "description": "Empieza con una indicación clara y genera una canción completa con voces e instrumentos."
+      },
+      "related": {
+        "title": "Explora más herramientas",
+        "links": {
+          "songName": "Generador de Nombres de Canciones IA",
+          "albumName": "Generador de Nombres de Álbumes",
+          "textToSong": "Texto a Canción IA",
+          "lyricsToSong": "Letra a Canción IA",
+          "songMaker": "Creador de Canciones IA",
+          "lyricsGenerator": "Generador de Letras IA"
+        }
       }
     },
     "aiLyricsToSong": {
@@ -1478,11 +1534,30 @@
         "four": {
           "question": "¿Qué pasa después de enviar?",
           "answer": "Continuarás al espacio de trabajo con el modo Letra a canción seleccionado para generar la pista."
+        },
+        "five": {
+          "question": "¿En qué se diferencia letra a canción de texto a canción?",
+          "answer": "Letra a canción parte de una letra que ya escribiste y construye la música a su alrededor. Texto a canción parte de una idea, ánimo o historia y genera tanto letra como música."
+        },
+        "six": {
+          "question": "¿Cuántos créditos cuesta generar una canción?",
+          "answer": "Cada canción cuesta 100 créditos. Cada cuenta nueva empieza con 300 créditos gratis, suficientes para 3 canciones completas."
         }
       },
       "finalCta": {
         "title": "¿Ya tienes letra?",
         "description": "Pégala en el flujo de letra a canción con IA y da forma a la música alrededor de tus palabras."
+      },
+      "related": {
+        "title": "Explora más herramientas",
+        "links": {
+          "songName": "Generador de Nombres de Canciones IA",
+          "albumName": "Generador de Nombres de Álbumes",
+          "textToSong": "Texto a Canción IA",
+          "lyricsToSong": "Letra a Canción IA",
+          "songMaker": "Creador de Canciones IA",
+          "lyricsGenerator": "Generador de Letras IA"
+        }
       }
     },
     "aiBirthdaySongGenerator": {
@@ -2256,6 +2331,224 @@
         "title": "Crea música IA para tu próximo proyecto de creador",
         "body": "Crea canciones para videos, podcasts, juegos, anuncios y redes sociales con Calyra AI.",
         "cta": "Empieza con el Creador de Canciones IA"
+      }
+    },
+    "aiSongNameGenerator": {
+      "seo": {
+        "title": "Generador de Nombres de Canciones IA | Calyra AI",
+        "description": "Genera ideas originales de títulos de canciones desde un tema, ánimo y género. Obtén 10 nombres sin copiar artistas ni canciones reales."
+      },
+      "hero": {
+        "eyebrow": "Generador de Nombres de Canciones IA",
+        "title": "Generador de Nombres de Canciones IA",
+        "description": "Describe un tema, un ánimo, un género y algunas palabras clave, y obtén diez ideas originales de títulos de canciones. Cada nombre se genera para evitar artistas, bandas, canciones y álbumes reales, para que puedas nombrar tu tema sin preocuparte por copiar algo que ya existe."
+      },
+      "cta": {
+        "secondary": "Prueba el Generador de Nombres de Álbumes"
+      },
+      "form": {
+        "theme": "Tema",
+        "themePlaceholder": "Describe la canción que vas a nombrar, como un viaje nocturno o un nuevo comienzo.",
+        "genre": "Género",
+        "genrePlaceholder": "Pop, rock, lo-fi",
+        "mood": "Ánimo",
+        "moodPlaceholder": "Melancólico, esperanzado",
+        "keywords": "Palabras clave",
+        "keywordsPlaceholder": "Océano, verano, partir",
+        "submit": "Generar Nombres de Canciones",
+        "submitting": "Generando nombres",
+        "signInTitle": "Inicia sesión para generar nombres",
+        "signInDescription": "Crea una cuenta para generar ideas originales de nombres de canciones.",
+        "signInCta": "Iniciar sesión",
+        "errorFallback": "No se pudieron generar nombres",
+        "resultEyebrow": "Tus ideas de nombres de canciones",
+        "maxLengthHint": "El tema, género, ánimo y palabras clave juntos deben estar dentro de 200 caracteres."
+      },
+      "benefits": {
+        "title": "Nombra tu canción sin empezar de cero",
+        "description": "Un buen título de canción es corto, memorable y original. El generador te da una lista inicial que puedes refinar en lugar de quedarte mirando una página en blanco.",
+        "items": {
+          "one": {
+            "title": "Original por diseño",
+            "description": "Cada nombre se genera para evitar artistas, bandas, canciones y álbumes reales, para que obtengas ideas de títulos frescas que puedes usar de verdad."
+          },
+          "two": {
+            "title": "Ajustado a tu idea",
+            "description": "Añade un tema, género, ánimo y palabras clave para moldear los nombres según la canción específica que estás escribiendo."
+          },
+          "three": {
+            "title": "Diez a la vez",
+            "description": "Obtén diez opciones de una vez, elige la más fuerte y combina o reformula hasta que el título se sienta bien."
+          }
+        }
+      },
+      "steps": {
+        "title": "Cómo funciona el generador de nombres de canciones",
+        "description": "Se necesitan tres pasos cortos para pasar de una idea aproximada a una lista de títulos de canciones utilizables.",
+        "items": {
+          "one": {
+            "title": "Describe tu canción",
+            "description": "Escribe el tema y, si quieres, un género, ánimo y palabras clave que capturen de qué trata la canción."
+          },
+          "two": {
+            "title": "Genera nombres",
+            "description": "El generador devuelve diez ideas de títulos originales según tu descripción, ninguna de las cuales copia artistas ni canciones reales."
+          },
+          "three": {
+            "title": "Elige y refina",
+            "description": "Elige el título que más te guste y ajústalo, o genera de nuevo con otro ánimo o palabra clave para una lista nueva."
+          }
+        }
+      },
+      "faq": {
+        "title": "Preguntas frecuentes del generador de nombres",
+        "one": {
+          "question": "¿Son originales los nombres generados?",
+          "answer": "Cada nombre se genera para evitar artistas, bandas, canciones y álbumes reales, así que los títulos que obtienes son sugerencias originales en lugar de copias de nombres existentes."
+        },
+        "two": {
+          "question": "¿Necesito iniciar sesión para generar nombres?",
+          "answer": "Sí. Como la generación de letras, la generación de nombres requiere una cuenta gratuita. Inicia sesión y podrás generar nombres sin usar créditos de canciones."
+        },
+        "three": {
+          "question": "¿Generar nombres consume créditos?",
+          "answer": "No. Generar nombres de canciones no consume créditos. Los créditos se usan para acciones como generar una canción completa."
+        },
+        "four": {
+          "question": "¿Puedo usar un nombre generado para mi propia canción?",
+          "answer": "Conservas los derechos sobre lo que envías y puedes usar los resultados generados para tu cuenta según la ley aplicable y nuestros términos."
+        },
+        "five": {
+          "question": "¿Qué debo poner en los campos?",
+          "answer": "El tema es obligatorio. El género, el ánimo y las palabras clave son opcionales pero ayudan al generador a coincidir con el tono de la canción que estás nombrando."
+        },
+        "six": {
+          "question": "¿Puedo convertir mi nombre de canción en una canción completa?",
+          "answer": "Sí. Usa el Creador de Canciones IA para crear una canción completa con voces e instrumentos desde tu título e idea."
+        }
+      },
+      "related": {
+        "title": "Sigue explorando"
+      },
+      "examples": {
+        "title": "Nombres de canciones de ejemplo",
+        "subtitle": "Algunas ideas de títulos originales para mostrar el tipo de nombres que produce este generador.",
+        "items": {
+          "one": "Rebobinado de Medianoche",
+          "two": "Faroles de Papel",
+          "three": "Corazones Estáticos",
+          "four": "Verano Fugitivo",
+          "five": "Conducción de Hora Dorada"
+        }
+      }
+    },
+    "albumNameGenerator": {
+      "seo": {
+        "title": "Generador de Nombres de Álbumes IA | Calyra AI",
+        "description": "Genera ideas originales de títulos de álbumes desde un tema, ánimo y género. Obtén 10 nombres sin copiar álbumes ni bandas reales."
+      },
+      "hero": {
+        "eyebrow": "Generador de Nombres de Álbumes",
+        "title": "Generador de Nombres de Álbumes",
+        "description": "Describe el tema de tu disco, añade un género, un ánimo y algunas palabras clave, y obtén diez ideas originales de títulos de álbumes. Cada nombre se genera para evitar bandas, álbumes, canciones y artistas reales, para que tu disco tenga un título propio."
+      },
+      "cta": {
+        "secondary": "Prueba el Generador de Nombres de Canciones"
+      },
+      "form": {
+        "theme": "Tema",
+        "themePlaceholder": "Describe el álbum que vas a nombrar, como un verano en casa.",
+        "genre": "Género",
+        "genrePlaceholder": "Indie, electrónica",
+        "mood": "Ánimo",
+        "moodPlaceholder": "Nostálgico, brillante",
+        "keywords": "Palabras clave",
+        "keywordsPlaceholder": "Cielo, ciudad, recuerdo",
+        "submit": "Generar Nombres de Álbumes",
+        "submitting": "Generando nombres",
+        "signInTitle": "Inicia sesión para generar nombres",
+        "signInDescription": "Crea una cuenta para generar ideas originales de nombres de álbumes.",
+        "signInCta": "Iniciar sesión",
+        "errorFallback": "No se pudieron generar nombres",
+        "resultEyebrow": "Tus ideas de nombres de álbumes",
+        "maxLengthHint": "El tema, género, ánimo y palabras clave juntos deben estar dentro de 200 caracteres."
+      },
+      "benefits": {
+        "title": "Nombra tu disco sin una página en blanco",
+        "description": "El título de un álbum marca el tono de todo un proyecto. El generador te da una lista de ideas originales sobre las que puedes construir.",
+        "items": {
+          "one": {
+            "title": "Original por diseño",
+            "description": "Cada nombre se genera para evitar bandas, álbumes, canciones y artistas reales, para que obtengas ideas de títulos frescas para tu disco."
+          },
+          "two": {
+            "title": "Moldeado por tu tema",
+            "description": "Añade un tema, género, ánimo y palabras clave para dirigir los nombres hacia el tono específico de tu álbum."
+          },
+          "three": {
+            "title": "Diez opciones a la vez",
+            "description": "Obtén diez ideas de títulos en una sola pasada, luego elige, combina o reformula hasta que el disco tenga su nombre."
+          }
+        }
+      },
+      "steps": {
+        "title": "Cómo funciona el generador de nombres de álbumes",
+        "description": "Tres pasos cortos te llevan de un tema aproximado a una lista de títulos de álbumes originales.",
+        "items": {
+          "one": {
+            "title": "Describe tu álbum",
+            "description": "Escribe el tema y, si quieres, un género, ánimo y palabras clave que capturen de qué trata el disco."
+          },
+          "two": {
+            "title": "Genera nombres",
+            "description": "El generador devuelve diez ideas de títulos de álbumes originales según tu descripción, ninguna de las cuales copia bandas ni álbumes reales."
+          },
+          "three": {
+            "title": "Elige y refina",
+            "description": "Elige el título que más te guste y ajústalo, o genera de nuevo con otro ánimo o palabra clave para una lista nueva."
+          }
+        }
+      },
+      "faq": {
+        "title": "Preguntas frecuentes del generador de nombres de álbumes",
+        "one": {
+          "question": "¿Son originales los nombres de álbumes generados?",
+          "answer": "Cada nombre se genera para evitar bandas, álbumes, canciones y artistas reales, así que los títulos que obtienes son sugerencias originales en lugar de copias de nombres existentes."
+        },
+        "two": {
+          "question": "¿Necesito iniciar sesión para generar nombres?",
+          "answer": "Sí. Como la generación de letras, la generación de nombres de álbumes requiere una cuenta gratuita. Inicia sesión y podrás generar nombres sin usar créditos."
+        },
+        "three": {
+          "question": "¿Generar nombres consume créditos?",
+          "answer": "No. Generar nombres de álbumes no consume créditos. Los créditos se usan para acciones como generar una canción completa."
+        },
+        "four": {
+          "question": "¿Puedo usar un nombre generado para mi propio álbum?",
+          "answer": "Conservas los derechos sobre lo que envías y puedes usar los resultados generados para tu cuenta según la ley aplicable y nuestros términos."
+        },
+        "five": {
+          "question": "¿Qué debo poner en los campos?",
+          "answer": "El tema es obligatorio. El género, el ánimo y las palabras clave son opcionales pero ayudan al generador a coincidir con el tono del disco que estás nombrando."
+        },
+        "six": {
+          "question": "¿Puedo convertir mi nombre de álbum en una canción completa?",
+          "answer": "Sí. Usa el Creador de Canciones IA para crear una canción completa con voces e instrumentos desde tu título e idea."
+        }
+      },
+      "related": {
+        "title": "Sigue explorando"
+      },
+      "examples": {
+        "title": "Nombres de álbumes de ejemplo",
+        "subtitle": "Algunas ideas de títulos originales para mostrar el tipo de nombres que produce este generador.",
+        "items": {
+          "one": "Habitaciones Que Dejamos Atrás",
+          "two": "A Medio Camino de Ninguna Parte",
+          "three": "Temporada Estática",
+          "four": "Luz Prestada",
+          "five": "El Camino Largo a Casa"
+        }
       }
     }
   },
