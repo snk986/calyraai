@@ -159,31 +159,35 @@ export default async function AlbumNameGeneratorPage({
         ]}
       />
 
-      <section className="border-t py-12 md:py-16">
-        <div className="container px-4 md:px-6">
-          <div className="flex items-center gap-2">
-            <Disc3 className="h-5 w-5 text-primary" />
-            <h2 className="text-3xl font-bold tracking-normal md:text-4xl">
-              {t("examples.title")}
-            </h2>
+      {/* Example section hidden until real album-name results are provided.
+          Restore by removing the `false &&` guard below. */}
+      {false && (
+        <section className="border-t py-12 md:py-16">
+          <div className="container px-4 md:px-6">
+            <div className="flex items-center gap-2">
+              <Disc3 className="h-5 w-5 text-primary" />
+              <h2 className="text-3xl font-bold tracking-normal md:text-4xl">
+                {t("examples.title")}
+              </h2>
+            </div>
+            <p className="mt-3 max-w-3xl text-sm leading-6 text-muted-foreground md:text-base">
+              {t("examples.subtitle")}
+            </p>
+            <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+              {exampleKeys.map((key) => (
+                <div
+                  key={key}
+                  className="rounded-lg border bg-card p-4 text-center shadow-sm"
+                >
+                  <span className="text-base font-semibold">
+                    {t(`examples.items.${key}`)}
+                  </span>
+                </div>
+              ))}
+            </div>
           </div>
-          <p className="mt-3 max-w-3xl text-sm leading-6 text-muted-foreground md:text-base">
-            {t("examples.subtitle")}
-          </p>
-          <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
-            {exampleKeys.map((key) => (
-              <div
-                key={key}
-                className="rounded-lg border bg-card p-4 text-center shadow-sm"
-              >
-                <span className="text-base font-semibold">
-                  {t(`examples.items.${key}`)}
-                </span>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+        </section>
+      )}
 
       <RelatedTools
         variant="light"
