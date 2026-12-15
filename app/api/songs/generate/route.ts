@@ -3,6 +3,7 @@ import { z } from "zod";
 import { audioProvider } from "@/lib/audio";
 import { matchSongStyle } from "@/config/styles";
 import { createClient } from "@/utils/supabase/server";
+import { createServiceRoleClient } from "@/utils/supabase/service-role";
 import {
   getSongExpiryForEntitlements,
   getUserEntitlements,
@@ -278,7 +279,7 @@ export async function POST(request: NextRequest) {
     }
 
     const credit = await freezeAudioGenerationCredit({
-      supabase,
+      supabase: createServiceRoleClient(),
       userId: user.id,
       requestId,
       creditCost,
@@ -398,7 +399,7 @@ export async function POST(request: NextRequest) {
       }
       if (charged) {
         await refundAudioGenerationCredit({
-          supabase,
+          supabase: createServiceRoleClient(),
           userId,
           requestId,
           songId,

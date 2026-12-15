@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createClient } from "@/utils/supabase/server";
+import { createServiceRoleClient } from "@/utils/supabase/service-role";
 import { invalidJsonRequest, invalidRequest } from "@/lib/api/errors";
 
 type CustomerCredits = {
@@ -94,7 +95,10 @@ export async function POST(request: NextRequest) {
       typeof operation === "string" && operation.trim()
         ? operation.trim()
         : "credit_spend";
-    const { data: creditResult, error: spendError } = await supabase.rpc(
+    // Credit RPCs are security-definer and must run as the service role, not
+    // the user session client. The user id still comes from the session above.
+    const serviceSupabase = createServiceRoleClient();
+    const { data: creditResult, error: spendError } = await serviceSupabase.rpc(
       "freeze_credit",
       {
         p_user_id: user.id,

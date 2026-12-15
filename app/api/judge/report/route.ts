@@ -4,6 +4,7 @@ import { checkAchievements } from "@/lib/achievements/check-achievements";
 import { generateJudgeReport } from "@/lib/ai/provider";
 import { getUserEntitlements } from "@/lib/subscription/entitlements";
 import { createClient } from "@/utils/supabase/server";
+import { createServiceRoleClient } from "@/utils/supabase/service-role";
 import type { JudgeReport } from "@/types/judge";
 import { ERROR_CODES } from "@/lib/observability/error-codes";
 import {
@@ -37,8 +38,14 @@ async function getCreditBalance(supabase: SupabaseClient, userId: string) {
   return data?.credits_balance ?? null;
 }
 
+// Credit RPCs (freeze_credit / unfreeze_credit) are security-definer and must
+// run as the service role. The user id is still resolved from the session in
+// the route handler and passed in explicitly — never from the request body.
+function creditSupabase(): ReturnType<typeof createServiceRoleClient> {
+  return createServiceRoleClient();
+}
+
 async function freezeCreditIfNeeded(
-  supabase: SupabaseClient,
   userId: string,
   requestId: string,
   songId: string,
@@ -47,8 +54,9 @@ async function freezeCreditIfNeeded(
     return { enough: true, charged: false };
   }
 
-  const before = await getCreditBalance(supabase, userId);
-  const { data, error } = await supabase.rpc("freeze_credit", {
+  const serviceSupabase = creditSupabase();
+  const before = await getCreditBalance(serviceSupabase, userId);
+  const { data, error } = await serviceSupabase.rpc("freeze_credit", {
     p_user_id: userId,
     p_amount: REPORT_CREDIT_COST,
     p_description: "judge_report",
@@ -78,7 +86,7 @@ async function freezeCreditIfNeeded(
   }
 
   const enough = Boolean((data as { enough?: boolean } | null)?.enough);
-  const after = await getCreditBalance(supabase, userId);
+  const after = await getCreditBalance(serviceSupabase, userId);
   logInfo("credit_freeze", {
     request_id: requestId,
     user_id: userId,
@@ -96,7 +104,6 @@ async function freezeCreditIfNeeded(
 }
 
 async function refundCreditIfNeeded(
-  supabase: SupabaseClient,
   userId: string,
   charged: boolean,
   requestId: string,
@@ -106,8 +113,9 @@ async function refundCreditIfNeeded(
     return;
   }
 
-  const before = await getCreditBalance(supabase, userId);
-  const { error } = await supabase.rpc("unfreeze_credit", {
+  const serviceSupabase = creditSupabase();
+  const before = await getCreditBalance(serviceSupabase, userId);
+  const { error } = await serviceSupabase.rpc("unfreeze_credit", {
     p_user_id: userId,
     p_amount: REPORT_CREDIT_COST,
     p_description: "judge_report_refund",
@@ -136,7 +144,7 @@ async function refundCreditIfNeeded(
     return;
   }
 
-  const after = await getCreditBalance(supabase, userId);
+  const after = await getCreditBalance(serviceSupabase, userId);
   logInfo("credit_refund", {
     request_id: requestId,
     user_id: userId,
@@ -257,7 +265,6 @@ export async function POST(request: NextRequest) {
     }
 
     const credit = await freezeCreditIfNeeded(
-      supabase,
       user.id,
       requestId,
       song.id,
@@ -317,7 +324,7 @@ export async function POST(request: NextRequest) {
     });
   } catch (error) {
     if (userId) {
-      await refundCreditIfNeeded(supabase, userId, charged, requestId, songId);
+      await refundCreditIfNeeded(userId, charged, requestId, songId);
     }
 
     const providerError = classifyProviderError(error);
