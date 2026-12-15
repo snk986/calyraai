@@ -47,35 +47,22 @@ begin
     raise exception 'day limit must be positive';
   end if;
 
-  select count into v_minute_count
-  from public.rate_limit_events
-  where user_id = p_user_id
-    and endpoint = p_endpoint
-    and window_kind = 'minute'
-    and window_start = p_minute_window;
-
-  if v_minute_count >= p_minute_limit then
-    return json_build_object('allowed', false, 'limit_type', 'minute');
-  end if;
-
-  select count into v_day_count
-  from public.rate_limit_events
-  where user_id = p_user_id
-    and endpoint = p_endpoint
-    and window_kind = 'day'
-    and window_start = p_day_window;
-
-  if v_day_count >= p_day_limit then
-    return json_build_object('allowed', false, 'limit_type', 'day');
-  end if;
-
+  -- Single-statement atomic increment (insert ... on conflict do update
+  -- ... returning) — no separate SELECT then UPDATE, so no read-modify-write
+  -- race under concurrency. A fixed window naturally resets once window_start
+  -- rolls forward, so over-limit counters do not block future windows.
   insert into public.rate_limit_events
     (user_id, endpoint, window_kind, window_start, count)
   values (p_user_id, p_endpoint, 'minute', p_minute_window, 1)
   on conflict (user_id, endpoint, window_kind, window_start)
   do update set
     count = public.rate_limit_events.count + 1,
-    updated_at = now();
+    updated_at = now()
+  returning count into v_minute_count;
+
+  if v_minute_count > p_minute_limit then
+    return json_build_object('allowed', false, 'limit_type', 'minute');
+  end if;
 
   insert into public.rate_limit_events
     (user_id, endpoint, window_kind, window_start, count)
@@ -83,7 +70,12 @@ begin
   on conflict (user_id, endpoint, window_kind, window_start)
   do update set
     count = public.rate_limit_events.count + 1,
-    updated_at = now();
+    updated_at = now()
+  returning count into v_day_count;
+
+  if v_day_count > p_day_limit then
+    return json_build_object('allowed', false, 'limit_type', 'day');
+  end if;
 
   return json_build_object('allowed', true);
 end;

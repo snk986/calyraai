@@ -149,5 +149,29 @@ export async function GET(request: NextRequest) {
     }
   }
 
-  return NextResponse.json(stats);
+  // Prune stale rate-limit window rows (older than 2 days) so the counter
+  // table does not grow unbounded. Fixed windows are already useless past
+  // their horizon, so deleting them has no effect on active limits.
+  let rateLimitPruned = 0;
+  try {
+    const cutoff = new Date(Date.now() - 2 * 24 * 60 * 60 * 1000).toISOString();
+    const { data: pruned, error: pruneError } = await supabase
+      .from("rate_limit_events")
+      .delete()
+      .lt("window_start", cutoff)
+      .select("id");
+
+    if (pruneError) {
+      throw pruneError;
+    }
+
+    rateLimitPruned = pruned?.length ?? 0;
+  } catch (pruneFailure) {
+    console.error("Rate limit pruning failed:", {
+      error:
+        pruneFailure instanceof Error ? pruneFailure.message : "Unknown error",
+    });
+  }
+
+  return NextResponse.json({ ...stats, rateLimitPruned });
 }
