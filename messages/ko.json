@@ -308,7 +308,9 @@
       "q15": "상업적 권리는 어떻게 적용되고, 내 가사와 프롬프트는 누가 책임지나요?",
       "a15": "제출한 가사와 프롬프트에 대한 권리는 귀하에게 있습니다. 귀하는 계정 활동과 법률 준수에 대한 책임이 있으며, 불법적이거나 침해적이거나 유해한 콘텐츠를 업로드해서는 안 됩니다. 유료 사용자는 서비스 약관에 명시된 권리 범위 내에서 다운로드한 노래를 상업적으로 사용할 수 있습니다.",
       "q16": "Calyra AI 앱이 있나요?",
-      "a16": "별도의 앱은 없습니다. 휴대폰이나 컴퓨터의 브라우저에서 Calyra AI를 바로 사용할 수 있습니다."
+      "a16": "별도의 앱은 없습니다. 휴대폰이나 컴퓨터의 브라우저에서 Calyra AI를 바로 사용할 수 있습니다.",
+      "q17": "무료 플랜에서 만든 노래를 업그레이드 후에 상업적으로 사용할 수 있나요?",
+      "a17": "다운로드는 노래가 만들어진 시점이 아니라 다운로드하는 시점에 확인됩니다. 유료 플랜으로 업그레이드하면 노래를 다운로드할 수 있으며, 유료 사용자는 서비스 약관에 명시된 권리 범위 내에서 다운로드한 노래를 상업적으로 사용할 수 있습니다. 무료 플랜 노래는 30일 동안 보관되므로, 접근을 유지하려면 그 기간 내에 업그레이드하세요."
     },
     "toolsDirectory": {
       "eyebrow": "모든 음악 도구",
@@ -1694,7 +1696,8 @@
         "errorFallback": "가사를 생성할 수 없습니다",
         "resultEyebrow": "생성된 가사",
         "lyricsLabel": "생성된 가사",
-        "turnIntoSong": "노래로 만들기"
+        "turnIntoSong": "노래로 만들기",
+        "rateLimited": "가사를 너무 빠르게 생성하고 있습니다. 잠시 후 다시 시도해 주세요."
       },
       "benefits": {
         "title": "빠른 작사를 위해 설계",
@@ -2022,7 +2025,8 @@
         "errorFallback": "Something went wrong while generating lyrics. Please try again.",
         "resultEyebrow": "Your lyrics",
         "lyricsLabel": "Edit your lyrics",
-        "turnIntoSong": "Turn lyrics into a song"
+        "turnIntoSong": "Turn lyrics into a song",
+        "rateLimited": "가사를 너무 빠르게 생성하고 있습니다. 잠시 후 다시 시도해 주세요."
       },
       "benefits": {
         "title": "Write Verses, Hooks, and Rhymes That Land",
@@ -2361,6 +2365,7 @@
         "signInDescription": "계정을 만들어 독창적인 노래 이름 아이디어를 생성하세요.",
         "signInCta": "로그인",
         "errorFallback": "이름을 생성할 수 없습니다",
+        "rateLimited": "이름을 너무 빠르게 생성하고 있습니다. 잠시 후 다시 시도해 주세요.",
         "resultEyebrow": "노래 이름 아이디어",
         "maxLengthHint": "테마, 장르, 분위기, 키워드를 합쳐 200자 이내로 입력하세요."
       },
@@ -2470,6 +2475,7 @@
         "signInDescription": "계정을 만들어 독창적인 앨범 제목 아이디어를 생성하세요.",
         "signInCta": "로그인",
         "errorFallback": "이름을 생성할 수 없습니다",
+        "rateLimited": "이름을 너무 빠르게 생성하고 있습니다. 잠시 후 다시 시도해 주세요.",
         "resultEyebrow": "앨범 이름 아이디어",
         "maxLengthHint": "테마, 장르, 분위기, 키워드를 합쳐 200자 이내로 입력하세요."
       },

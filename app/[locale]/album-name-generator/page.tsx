@@ -120,6 +120,7 @@ export default async function AlbumNameGeneratorPage({
               signInDescription: t("form.signInDescription"),
               signInCta: t("form.signInCta"),
               errorFallback: t("form.errorFallback"),
+              rateLimited: t("form.rateLimited"),
               resultEyebrow: t("form.resultEyebrow"),
               maxLengthHint: t("form.maxLengthHint"),
             }}

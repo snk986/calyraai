@@ -308,7 +308,9 @@
       "q15": "Como funcionam os direitos comerciais e quem é responsável pelas minhas letras e prompts?",
       "a15": "Você mantém os direitos sobre as letras e os prompts que envia. Você é responsável pela atividade da sua conta e por cumprir a lei, e não deve enviar conteúdo ilegal, infrator ou prejudicial. Usuários pagos podem usar comercialmente as músicas baixadas dentro dos direitos descritos em nossos Termos de Serviço.",
       "q16": "Existe um app do Calyra AI?",
-      "a16": "Não há um app separado. Você pode usar o Calyra AI diretamente no navegador do seu celular ou do seu computador."
+      "a16": "Não há um app separado. Você pode usar o Calyra AI diretamente no navegador do seu celular ou do seu computador.",
+      "q17": "Posso usar comercialmente uma música que fiz no plano grátis depois de fazer upgrade?",
+      "a17": "Os downloads são verificados na hora do download, não quando a música foi criada. Depois de fazer upgrade para um plano pago, você pode baixar suas músicas, e usuários pagos podem usar comercialmente as músicas baixadas dentro dos direitos descritos em nossos Termos de Serviço. As músicas do plano grátis ficam armazenadas por 30 dias, então faça o upgrade dentro desse prazo para manter o acesso a elas."
     },
     "toolsDirectory": {
       "eyebrow": "Todas as ferramentas de música",
@@ -1694,7 +1696,8 @@
         "errorFallback": "Não foi possível gerar a letra",
         "resultEyebrow": "Letra gerada",
         "lyricsLabel": "Letra gerada",
-        "turnIntoSong": "Transformar em música"
+        "turnIntoSong": "Transformar em música",
+        "rateLimited": "Você está gerando letras rápido demais. Aguarde um momento e tente novamente."
       },
       "benefits": {
         "title": "Feito para escrever músicas rapidamente",
@@ -2022,7 +2025,8 @@
         "errorFallback": "Algo deu errado ao gerar as letras. Tente novamente.",
         "resultEyebrow": "Suas letras",
         "lyricsLabel": "Edite suas letras",
-        "turnIntoSong": "Transformar letras em uma música"
+        "turnIntoSong": "Transformar letras em uma música",
+        "rateLimited": "Você está gerando letras rápido demais. Aguarde um momento e tente novamente."
       },
       "benefits": {
         "title": "Escreva versos, refrões e rimas que funcionam",
@@ -2361,6 +2365,7 @@
         "signInDescription": "Crie uma conta para gerar ideias originais de nomes de músicas.",
         "signInCta": "Entrar",
         "errorFallback": "Não foi possível gerar os nomes",
+        "rateLimited": "Você está gerando nomes rápido demais. Aguarde um momento e tente novamente.",
         "resultEyebrow": "Suas ideias de nomes de músicas",
         "maxLengthHint": "Tema, gênero, clima e palavras-chave juntos devem ficar dentro de 200 caracteres."
       },
@@ -2470,6 +2475,7 @@
         "signInDescription": "Crie uma conta para gerar ideias originais de títulos de álbuns.",
         "signInCta": "Entrar",
         "errorFallback": "Não foi possível gerar os nomes",
+        "rateLimited": "Você está gerando nomes rápido demais. Aguarde um momento e tente novamente.",
         "resultEyebrow": "Suas ideias de nomes de álbuns",
         "maxLengthHint": "Tema, gênero, clima e palavras-chave juntos devem ficar dentro de 200 caracteres."
       },

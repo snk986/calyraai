@@ -354,7 +354,9 @@
       "q15": "How do commercial rights work, and who is responsible for my lyrics and prompts?",
       "a15": "You keep the rights to the lyrics and prompts you submit. You are responsible for the activity under your account and for complying with law, and you must not upload unlawful, infringing, or harmful content. Paid users can use downloaded songs commercially within the rights described in our Terms of Service.",
       "q16": "Is there a Calyra AI app?",
-      "a16": "There is no separate app. You can use Calyra AI directly in your browser on your phone or computer."
+      "a16": "There is no separate app. You can use Calyra AI directly in your browser on your phone or computer.",
+      "q17": "Can I use a song I made on the free plan commercially after I upgrade?",
+      "a17": "Downloads are checked when you download, not when the song was created. Once you upgrade to a paid plan, you can download your songs, and paid users can use downloaded songs commercially within the rights described in our Terms of Service. Free-plan songs are stored for 30 days, so upgrade within that window to keep access to them."
     },
     "toolsDirectory": {
       "eyebrow": "All music tools",
@@ -1023,7 +1025,8 @@
         "errorFallback": "Could not generate lyrics",
         "resultEyebrow": "Generated Lyrics",
         "lyricsLabel": "Generated lyrics",
-        "turnIntoSong": "Turn Into Song"
+        "turnIntoSong": "Turn Into Song",
+        "rateLimited": "You're generating lyrics too quickly. Please wait a moment and try again."
       },
       "benefits": {
         "title": "Built for Fast Songwriting",
@@ -1351,7 +1354,8 @@
         "errorFallback": "Something went wrong while generating lyrics. Please try again.",
         "resultEyebrow": "Your lyrics",
         "lyricsLabel": "Edit your lyrics",
-        "turnIntoSong": "Turn lyrics into a song"
+        "turnIntoSong": "Turn lyrics into a song",
+        "rateLimited": "You're generating lyrics too quickly. Please wait a moment and try again."
       },
       "benefits": {
         "title": "Write Verses, Hooks, and Rhymes That Land",
@@ -1690,6 +1694,7 @@
         "signInDescription": "Create an account to generate original song name ideas.",
         "signInCta": "Sign in",
         "errorFallback": "Could not generate names",
+        "rateLimited": "You're generating names too quickly. Please wait a moment and try again.",
         "resultEyebrow": "Your song name ideas",
         "maxLengthHint": "Theme, genre, mood, and keywords together should stay within 200 characters."
       },
@@ -1799,6 +1804,7 @@
         "signInDescription": "Create an account to generate original album title ideas.",
         "signInCta": "Sign in",
         "errorFallback": "Could not generate names",
+        "rateLimited": "You're generating names too quickly. Please wait a moment and try again.",
         "resultEyebrow": "Your album name ideas",
         "maxLengthHint": "Theme, genre, mood, and keywords together should stay within 200 characters."
       },

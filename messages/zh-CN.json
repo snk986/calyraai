@@ -308,7 +308,9 @@
       "q15": "商用权限如何计算，我的歌词和提示词由谁负责？",
       "a15": "你保留对所提交歌词和提示词的权利。你对自己账户下的活动负责，并需遵守法律，不得上传非法、侵权或有害的内容。付费用户可以在服务条款所述的权利范围内，将下载的歌曲用于商业用途。",
       "q16": "有没有 Calyra AI 的 App？",
-      "a16": "没有单独的 App。你可以在手机或电脑的浏览器里直接使用 Calyra AI。"
+      "a16": "没有单独的 App。你可以在手机或电脑的浏览器里直接使用 Calyra AI。",
+      "q17": "免费档生成的歌，升级后可以商用吗？",
+      "a17": "下载权限是在下载时判断的，而不是在歌曲生成时。升级到付费档后，你就可以下载歌曲，付费用户可以在服务条款所述的权利范围内，将下载的歌曲用于商业用途。免费档歌曲会保存 30 天，请在该期限内升级以保留访问权限。"
     },
     "toolsDirectory": {
       "eyebrow": "全部音乐工具",
@@ -1694,7 +1696,8 @@
         "errorFallback": "歌词生成失败",
         "resultEyebrow": "Generated Lyrics",
         "lyricsLabel": "生成的歌词",
-        "turnIntoSong": "一键生成歌曲"
+        "turnIntoSong": "一键生成歌曲",
+        "rateLimited": "你生成歌词太频繁了，请稍等片刻再试。"
       },
       "benefits": {
         "title": "为高效写歌而生",
@@ -2022,7 +2025,8 @@
         "errorFallback": "Something went wrong while generating lyrics. Please try again.",
         "resultEyebrow": "Your lyrics",
         "lyricsLabel": "Edit your lyrics",
-        "turnIntoSong": "Turn lyrics into a song"
+        "turnIntoSong": "Turn lyrics into a song",
+        "rateLimited": "你生成歌词太频繁了，请稍等片刻再试。"
       },
       "benefits": {
         "title": "Write Verses, Hooks, and Rhymes That Land",
@@ -2361,6 +2365,7 @@
         "signInDescription": "创建账号即可生成原创歌名灵感。",
         "signInCta": "登录",
         "errorFallback": "生成歌名失败",
+        "rateLimited": "你生成名字太频繁了，请稍等片刻再试。",
         "resultEyebrow": "你的歌名灵感",
         "maxLengthHint": "主题、曲风、情绪和关键词的总字数请控制在 200 字以内。"
       },
@@ -2470,6 +2475,7 @@
         "signInDescription": "创建账号即可生成原创专辑名灵感。",
         "signInCta": "登录",
         "errorFallback": "生成专辑名失败",
+        "rateLimited": "你生成名字太频繁了，请稍等片刻再试。",
         "resultEyebrow": "你的专辑名灵感",
         "maxLengthHint": "主题、曲风、情绪和关键词的总字数请控制在 200 字以内。"
       },

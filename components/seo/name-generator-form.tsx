@@ -24,6 +24,7 @@ interface NameGeneratorFormProps {
     signInDescription: string;
     signInCta: string;
     errorFallback: string;
+    rateLimited: string;
     resultEyebrow: string;
     maxLengthHint: string;
   };
@@ -75,6 +76,11 @@ export function NameGeneratorForm({ kind, labels }: NameGeneratorFormProps) {
 
       if (response.status === 401) {
         setNeedsSignIn(true);
+        return;
+      }
+
+      if (response.status === 429) {
+        setError(labels.rateLimited);
         return;
       }
 

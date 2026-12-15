@@ -42,6 +42,7 @@ interface LyricsOnlyGeneratorFormProps {
     signInDescription: string;
     signInCta: string;
     errorFallback: string;
+    rateLimited: string;
     resultEyebrow: string;
     lyricsLabel: string;
     turnIntoSong: string;
@@ -155,6 +156,12 @@ export function LyricsOnlyGeneratorForm({
       if (response.status === 401) {
         saveDraft();
         setNeedsSignIn(true);
+        return;
+      }
+
+      if (response.status === 429) {
+        setError(labels.rateLimited);
+        setErrorAction("error");
         return;
       }
 

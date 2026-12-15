@@ -143,6 +143,7 @@ export default async function RapLyricsGeneratorPage({
                   signInDescription: t("form.signInDescription"),
                   signInCta: t("form.signInCta"),
                   errorFallback: t("form.errorFallback"),
+                  rateLimited: t("form.rateLimited"),
                   resultEyebrow: t("form.resultEyebrow"),
                   lyricsLabel: t("form.lyricsLabel"),
                   turnIntoSong: t("form.turnIntoSong"),

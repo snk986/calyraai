@@ -11,6 +11,7 @@ import {
   logInfo,
 } from "@/lib/observability/log";
 import { invalidJsonRequest, validationError } from "@/lib/api/errors";
+import { checkRateLimit } from "@/lib/rate-limit";
 import {
   moderateText,
   refusalFor,
@@ -61,6 +62,21 @@ export async function POST(request: NextRequest) {
 
     if (authError || !user) {
       return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+    }
+
+    const rateLimit = await checkRateLimit("lyrics", user.id);
+    if (!rateLimit.allowed) {
+      return NextResponse.json(
+        {
+          error: "Too many requests",
+          code: "rate_limited",
+          retryAfterSeconds: rateLimit.retryAfterSeconds,
+        },
+        {
+          status: 429,
+          headers: { "Retry-After": String(rateLimit.retryAfterSeconds) },
+        },
+      );
     }
 
     logInfo("song_generate_start", {

@@ -308,7 +308,9 @@
       "q15": "¿Cómo funcionan los derechos comerciales y quién es responsable de mis letras y prompts?",
       "a15": "Conservas los derechos sobre las letras y los prompts que envías. Eres responsable de la actividad de tu cuenta y de cumplir la ley, y no debes subir contenido ilegal, infractor o dañino. Los usuarios de pago pueden usar comercialmente las canciones descargadas dentro de los derechos descritos en nuestros Términos de Servicio.",
       "q16": "¿Existe una app de Calyra AI?",
-      "a16": "No hay una app separada. Puedes usar Calyra AI directamente en el navegador de tu teléfono o de tu ordenador."
+      "a16": "No hay una app separada. Puedes usar Calyra AI directamente en el navegador de tu teléfono o de tu ordenador.",
+      "q17": "¿Puedo usar comercialmente una canción que hice con el plan gratis después de actualizar?",
+      "a17": "Las descargas se comprueban en el momento de descargar, no cuando se creó la canción. Una vez que te pasas a un plan de pago, puedes descargar tus canciones, y los usuarios de pago pueden usar comercialmente las canciones descargadas dentro de los derechos descritos en nuestros Términos de Servicio. Las canciones del plan gratis se guardan durante 30 días, así que actualiza dentro de ese plazo para mantener el acceso a ellas."
     },
     "toolsDirectory": {
       "eyebrow": "Todas las herramientas de música",
@@ -1694,7 +1696,8 @@
         "errorFallback": "No se pudo generar la letra",
         "resultEyebrow": "Letra generada",
         "lyricsLabel": "Letra generada",
-        "turnIntoSong": "Convertir en canción"
+        "turnIntoSong": "Convertir en canción",
+        "rateLimited": "Estás generando letras demasiado rápido. Espera un momento e inténtalo de nuevo."
       },
       "benefits": {
         "title": "Diseñado para escribir canciones rápido",
@@ -2022,7 +2025,8 @@
         "errorFallback": "Algo salió mal al generar las letras. Inténtalo de nuevo.",
         "resultEyebrow": "Tus letras",
         "lyricsLabel": "Edita tus letras",
-        "turnIntoSong": "Convierte las letras en una canción"
+        "turnIntoSong": "Convierte las letras en una canción",
+        "rateLimited": "Estás generando letras demasiado rápido. Espera un momento e inténtalo de nuevo."
       },
       "benefits": {
         "title": "Escribe versos, ganchos y rimas que funcionan",
@@ -2361,6 +2365,7 @@
         "signInDescription": "Crea una cuenta para generar ideas originales de nombres de canciones.",
         "signInCta": "Iniciar sesión",
         "errorFallback": "No se pudieron generar nombres",
+        "rateLimited": "Estás generando nombres demasiado rápido. Espera un momento e inténtalo de nuevo.",
         "resultEyebrow": "Tus ideas de nombres de canciones",
         "maxLengthHint": "El tema, género, ánimo y palabras clave juntos deben estar dentro de 200 caracteres."
       },
@@ -2470,6 +2475,7 @@
         "signInDescription": "Crea una cuenta para generar ideas originales de nombres de álbumes.",
         "signInCta": "Iniciar sesión",
         "errorFallback": "No se pudieron generar nombres",
+        "rateLimited": "Estás generando nombres demasiado rápido. Espera un momento e inténtalo de nuevo.",
         "resultEyebrow": "Tus ideas de nombres de álbumes",
         "maxLengthHint": "El tema, género, ánimo y palabras clave juntos deben estar dentro de 200 caracteres."
       },

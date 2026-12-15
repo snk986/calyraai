@@ -308,7 +308,9 @@
       "q15": "商用利用の権利はどう扱われ、歌詞やプロンプトの責任は誰にありますか？",
       "a15": "送信した歌詞とプロンプトの権利はあなたに帰属します。あなたは自身のアカウントでの活動と法令遵守に責任を負い、違法・権利侵害・有害なコンテンツをアップロードしてはなりません。有料ユーザーは、利用規約に記載された権利の範囲内で、ダウンロードした楽曲を商用利用できます。",
       "q16": "Calyra AIのアプリはありますか？",
-      "a16": "専用アプリはありません。スマートフォンやパソコンのブラウザでCalyra AIを直接利用できます。"
+      "a16": "専用アプリはありません。スマートフォンやパソコンのブラウザでCalyra AIを直接利用できます。",
+      "q17": "無料プランで作った曲を、アップグレードした後で商用利用できますか？",
+      "a17": "ダウンロードは、曲が作られた時点ではなく、ダウンロードする時点で確認されます。有料プランにアップグレードすると曲をダウンロードできるようになり、有料ユーザーは利用規約に記載された権利の範囲内で、ダウンロードした曲を商用利用できます。無料プランの曲は30日間保存されるため、アクセスを維持するにはその期間内にアップグレードしてください。"
     },
     "toolsDirectory": {
       "eyebrow": "すべての音楽ツール",
@@ -1694,7 +1696,8 @@
         "errorFallback": "歌詞を生成できませんでした",
         "resultEyebrow": "生成された歌詞",
         "lyricsLabel": "生成された歌詞",
-        "turnIntoSong": "曲にする"
+        "turnIntoSong": "曲にする",
+        "rateLimited": "歌詞の生成頻度が高すぎます。しばらく待ってからもう一度お試しください。"
       },
       "benefits": {
         "title": "素早い作詞のために設計",
@@ -2022,7 +2025,8 @@
         "errorFallback": "Something went wrong while generating lyrics. Please try again.",
         "resultEyebrow": "Your lyrics",
         "lyricsLabel": "Edit your lyrics",
-        "turnIntoSong": "Turn lyrics into a song"
+        "turnIntoSong": "Turn lyrics into a song",
+        "rateLimited": "歌詞の生成頻度が高すぎます。しばらく待ってからもう一度お試しください。"
       },
       "benefits": {
         "title": "Write Verses, Hooks, and Rhymes That Land",
@@ -2361,6 +2365,7 @@
         "signInDescription": "オリジナルの曲名アイデアを生成するには、アカウントを作成してください。",
         "signInCta": "ログイン",
         "errorFallback": "名前を生成できませんでした",
+        "rateLimited": "名前の生成頻度が高すぎます。しばらく待ってからもう一度お試しください。",
         "resultEyebrow": "曲名のアイデア",
         "maxLengthHint": "テーマ、ジャンル、ムード、キーワードの合計は200文字以内に収めてください。"
       },
@@ -2470,6 +2475,7 @@
         "signInDescription": "オリジナルのアルバム名アイデアを生成するには、アカウントを作成してください。",
         "signInCta": "ログイン",
         "errorFallback": "名前を生成できませんでした",
+        "rateLimited": "名前の生成頻度が高すぎます。しばらく待ってからもう一度お試しください。",
         "resultEyebrow": "アルバム名のアイデア",
         "maxLengthHint": "テーマ、ジャンル、ムード、キーワードの合計は200文字以内に収めてください。"
       },
