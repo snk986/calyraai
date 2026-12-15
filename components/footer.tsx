@@ -41,6 +41,11 @@ export function Footer() {
     { label: t("rapLyricsGenerator"), href: "/rap-lyrics-generator" },
     { label: t("aiRapGenerator"), href: "/ai-rap-generator" },
     {
+      label: t("aiSongNameGenerator"),
+      href: "/ai-song-name-generator",
+    },
+    { label: t("albumNameGenerator"), href: "/album-name-generator" },
+    {
       label: t("aiBirthdaySongGenerator"),
       href: "/ai-birthday-song-generator",
     },

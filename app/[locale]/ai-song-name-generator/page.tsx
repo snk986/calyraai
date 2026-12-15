@@ -53,7 +53,7 @@ export default async function AiSongNameGeneratorPage({
   const benefitKeys = ["one", "two", "three"] as const;
   const stepKeys = ["one", "two", "three"] as const;
   const faqKeys = ["one", "two", "three", "four", "five", "six"] as const;
-  const exampleKeys = ["one", "two", "three", "four", "five"] as const;
+  const exampleKeys = Array.from({ length: 40 }, (_, i) => String(i + 1));
   const faqs = faqKeys.map((key) => ({
     question: t(`faq.${key}.question`),
     answer: t(`faq.${key}.answer`),
