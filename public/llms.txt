@@ -10,6 +10,9 @@
 - [AI Lyrics Generator](https://calyraai.com/ai-lyrics-generator): Generate structured song lyrics from a theme, mood, or title.
 - [AI Song Name Generator](https://calyraai.com/ai-song-name-generator): Generate original song title ideas from a theme, mood, genre, and keywords.
 - [Album Name Generator](https://calyraai.com/album-name-generator): Generate original album title ideas for your next record or project.
+- [K-Pop Group Name Generator](https://calyraai.com/kpop-group-name-generator): Generate original K-pop group name ideas from a theme and mood.
+- [Rap Name Generator](https://calyraai.com/rap-name-generator): Generate original rap stage name ideas from a theme, mood, and style.
+- [AI Game Music Generator](https://calyraai.com/ai-game-music-generator): Create original game soundtracks from a mood, scene, or genre.
 - [Rap Lyrics Generator](https://calyraai.com/rap-lyrics-generator): Write original rap verses and hooks from a topic and style.
 - [AI Rap Generator](https://calyraai.com/ai-rap-generator): Turn a line, mood, or story into a complete rap song with a beat.
 - [AI Parody Song Generator](https://calyraai.com/ai-parody-song-generator): Create an original funny parody song with new lyrics and music.

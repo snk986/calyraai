@@ -19,7 +19,7 @@ import {
 } from "@/lib/moderation";
 
 const requestSchema = z.object({
-  kind: z.enum(["song", "album"]),
+  kind: z.enum(["song", "album", "kpop_group", "rap_name"]),
   theme: z.string().trim().min(2).max(200),
   genre: z.string().trim().max(100).optional(),
   mood: z.string().trim().max(100).optional(),

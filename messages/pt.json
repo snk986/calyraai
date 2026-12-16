@@ -368,6 +368,33 @@
             "Converta letras em uma música completa com vozes"
           ]
         },
+        "aiGameMusicGenerator": {
+          "name": "Gerador de Música para Jogos com IA",
+          "blurb": "Crie trilhas sonoras originais para jogos a partir de um clima, cena ou gênero.",
+          "points": [
+            "Descreva uma cena ou clima do jogo",
+            "Gere uma música completa com vozes e instrumentos",
+            "Baixe como MP3 em um plano pago"
+          ]
+        },
+        "kpopGroupNameGenerator": {
+          "name": "Gerador de Nomes de Grupos de K-Pop",
+          "blurb": "Gere ideias originais de nomes de grupos de K-pop a partir de um tema e clima.",
+          "points": [
+            "Receba 10 nomes de grupo originais",
+            "Os nomes nunca copiam um grupo real",
+            "Transforme um nome em uma música completa"
+          ]
+        },
+        "rapNameGenerator": {
+          "name": "Gerador de Nomes de Rap",
+          "blurb": "Gere nomes artísticos de rap originais a partir de um tema, clima e estilo.",
+          "points": [
+            "Receba 10 nomes de rap originais",
+            "Os nomes nunca copiam um artista real",
+            "Transforme um nome em uma música de rap completa"
+          ]
+        },
         "aiSongNameGenerator": {
           "name": "AI Song Name Generator",
           "blurb": "Gere ideias originais de títulos de músicas a partir de um tema, clima, gênero e palavras-chave.",
@@ -2561,6 +2588,303 @@
           "three": "Estação Estática",
           "four": "Luz Emprestada",
           "five": "O Caminho Mais Longo para Casa"
+        }
+      }
+    },
+    "kpopGroupNameGenerator": {
+      "seo": {
+        "title": "Gerador de Nomes de Grupos de K-Pop - Ideias de Nomes | Calyra AI",
+        "description": "Gere ideias originais de nomes de grupos de K-pop a partir de um tema e clima. Receba 10 nomes sem copiar nenhum grupo real."
+      },
+      "hero": {
+        "eyebrow": "Gerador de Nomes de Grupos de K-Pop",
+        "title": "Gere nomes originais de grupos de K-pop",
+        "description": "Digite um tema, clima ou palavra-chave e receba 10 ideias originais de nomes de grupos de K-pop. Cada nome é gerado do zero e não copia nenhum grupo ou artista real. Use para batizar um grupo, um projeto, um conceito de fãs ou um ato fictício em uma história."
+      },
+      "cta": {
+        "secondary": "Experimente o Gerador de Nomes de Rap"
+      },
+      "form": {
+        "theme": "Tema",
+        "themePlaceholder": "Descreva o grupo, como um grupo novato animado ou um girl group intenso.",
+        "genre": "Gênero",
+        "genrePlaceholder": "Pop, hip-hop e EDM",
+        "mood": "Clima",
+        "moodPlaceholder": "Energético, sonhador e poderoso",
+        "keywords": "Palavras-chave",
+        "keywordsPlaceholder": "Estrelas, fogo e juventude",
+        "submit": "Gerar Nomes de Grupos",
+        "submitting": "Gerando nomes",
+        "signInTitle": "Entre para gerar nomes",
+        "signInDescription": "Crie uma conta para gerar ideias originais de nomes de grupos de K-pop.",
+        "signInCta": "Entrar",
+        "errorFallback": "Não foi possível gerar os nomes",
+        "rateLimited": "Você está gerando nomes rápido demais. Aguarde um momento e tente novamente.",
+        "resultEyebrow": "Suas ideias de nomes de grupos",
+        "maxLengthHint": "Tema, gênero, clima e palavras-chave juntos devem ficar dentro de 200 caracteres."
+      },
+      "benefits": {
+        "title": "Por que usar este gerador de nomes de K-pop",
+        "description": "Nomes originais para o seu grupo, projeto ou conceito sem copiar nenhum grupo existente. Seja você formando um grupo novo, batizando um ato fictício ou fazendo um brainstorm de ideias para um projeto criativo, esta ferramenta oferece opções originais para você trabalhar.",
+        "items": {
+          "one": {
+            "title": "Original, não copiado",
+            "description": "Cada nome é gerado do zero e não usa nenhum grupo, artista ou música real, então você recebe um nome que é só seu."
+          },
+          "two": {
+            "title": "Com cara de K-pop",
+            "description": "Os nomes parecem de um grupo de ídolos de verdade: curtos, marcantes e fáceis de gritar, muitas vezes com números ou sílabas memoráveis."
+          },
+          "three": {
+            "title": "Dez ideias de uma vez",
+            "description": "Receba dez opções diferentes de uma só vez para comparar lado a lado e escolher a sua favorita."
+          }
+        }
+      },
+      "steps": {
+        "title": "Como gerar um nome de grupo de K-pop",
+        "description": "Três passos rápidos para chegar a um nome que você pode usar para o seu grupo, projeto ou conceito.",
+        "items": {
+          "one": {
+            "title": "Descreva o seu grupo",
+            "description": "Digite um tema, clima, gênero ou algumas palavras-chave que capturem o conceito do grupo, de um grupo novato animado a um girl group poderoso."
+          },
+          "two": {
+            "title": "Gere nomes",
+            "description": "A ferramenta devolve dez ideias originais de nomes de grupos com base no seu briefing, cada uma gerada do zero."
+          },
+          "three": {
+            "title": "Escolha a sua favorita",
+            "description": "Escolha o nome que combina com o seu conceito e use para o seu grupo, história ou projeto criativo."
+          }
+        }
+      },
+      "faq": {
+        "title": "Perguntas frequentes sobre o Gerador de Nomes de Grupos de K-Pop",
+        "one": {
+          "question": "Os nomes são originais?",
+          "answer": "Sim. O gerador é instruído a criar nomes totalmente originais e a não usar o nome de nenhum grupo, artista ou banda real."
+        },
+        "two": {
+          "question": "Preciso entrar para gerar nomes?",
+          "answer": "Sim. Você precisa entrar para gerar nomes. Criar nomes não consome créditos."
+        },
+        "three": {
+          "question": "Posso usar o nome comercialmente?",
+          "answer": "Você mantém os direitos sobre o que criar. Usuários pagos podem usar comercialmente as músicas baixadas dentro dos direitos descritos em nossos Termos de Serviço."
+        },
+        "four": {
+          "question": "Quantos nomes eu recebo?",
+          "answer": "Cada geração devolve dez ideias de nomes."
+        },
+        "five": {
+          "question": "Posso transformar um nome em uma música completa?",
+          "answer": "Sim. Depois de ter um nome, você pode usar o AI Song Maker para escrever letras e gerar uma música completa ao redor dele."
+        },
+        "six": {
+          "question": "Gerar nomes custa créditos?",
+          "answer": "Não. Gerar nomes não consome créditos. Os créditos são usados para gerar músicas completas, que custam 100 créditos cada."
+        }
+      },
+      "related": {
+        "title": "Continue explorando"
+      }
+    },
+    "rapNameGenerator": {
+      "seo": {
+        "title": "Gerador de Nomes de Rap - Nomes Artísticos Originais | Calyra AI",
+        "description": "Gere nomes artísticos de rap originais a partir de um tema, clima e estilo. Receba 10 nomes sem copiar nenhum artista real."
+      },
+      "hero": {
+        "eyebrow": "Gerador de Nomes de Rap",
+        "title": "Gere nomes artísticos de rap originais",
+        "description": "Digite um tema, clima ou palavra-chave e receba 10 ideias originais de nomes de rap. Cada nome é gerado do zero e não copia nenhum artista ou rapper real. Use para encontrar um nome artístico, um pseudônimo, um nome de personagem ou um nome de usuário para o seu projeto."
+      },
+      "cta": {
+        "secondary": "Experimente o Gerador de Nomes de Grupos de K-Pop"
+      },
+      "form": {
+        "theme": "Tema",
+        "themePlaceholder": "Descreva o rapper, como um letrista confiante ou um contador de histórias descontraído.",
+        "genre": "Gênero",
+        "genrePlaceholder": "Trap, boom bap e drill",
+        "mood": "Clima",
+        "moodPlaceholder": "Confiante, cru e tranquilo",
+        "keywords": "Palavras-chave",
+        "keywordsPlaceholder": "Flow, cidade e correria",
+        "submit": "Gerar Nomes de Rap",
+        "submitting": "Gerando nomes",
+        "signInTitle": "Entre para gerar nomes",
+        "signInDescription": "Crie uma conta para gerar ideias originais de nomes de rap.",
+        "signInCta": "Entrar",
+        "errorFallback": "Não foi possível gerar os nomes",
+        "rateLimited": "Você está gerando nomes rápido demais. Aguarde um momento e tente novamente.",
+        "resultEyebrow": "Suas ideias de nomes de rap",
+        "maxLengthHint": "Tema, gênero, clima e palavras-chave juntos devem ficar dentro de 200 caracteres."
+      },
+      "benefits": {
+        "title": "Por que usar este gerador de nomes de rap",
+        "description": "Nomes artísticos originais que combinam com a identidade de um rapper sem copiar nenhum artista real. Seja você escolhendo um nome artístico, batizando um personagem ou fazendo um brainstorm para uma marca, esta ferramenta oferece opções originais para você trabalhar.",
+        "items": {
+          "one": {
+            "title": "Original, não copiado",
+            "description": "Cada nome é gerado do zero e não usa nenhum artista, rapper ou banda real, então você recebe um nome que é só seu."
+          },
+          "two": {
+            "title": "Curto e impactante",
+            "description": "Os nomes parecem de um rapper de verdade: curtos, memoráveis e fáceis de falar no ritmo."
+          },
+          "three": {
+            "title": "Dez ideias de uma vez",
+            "description": "Receba dez opções diferentes de uma só vez para comparar lado a lado e escolher a sua favorita."
+          }
+        }
+      },
+      "steps": {
+        "title": "Como gerar um nome de rap",
+        "description": "Três passos rápidos para chegar a um nome artístico que você pode usar para a sua música, personagem ou projeto.",
+        "items": {
+          "one": {
+            "title": "Descreva o seu estilo",
+            "description": "Digite um tema, clima, gênero ou algumas palavras-chave que capturem o seu som, de um letrista confiante a um contador de histórias descontraído."
+          },
+          "two": {
+            "title": "Gere nomes",
+            "description": "A ferramenta devolve dez ideias originais de nomes de rap com base no seu briefing, cada uma gerada do zero."
+          },
+          "three": {
+            "title": "Escolha a sua favorita",
+            "description": "Escolha o nome que combina com a sua identidade e use para a sua música, personagem ou projeto."
+          }
+        }
+      },
+      "faq": {
+        "title": "Perguntas frequentes sobre o Gerador de Nomes de Rap",
+        "one": {
+          "question": "Os nomes são originais?",
+          "answer": "Sim. O gerador é instruído a criar nomes totalmente originais e a não usar o nome de nenhum artista, rapper ou banda real."
+        },
+        "two": {
+          "question": "Preciso entrar para gerar nomes?",
+          "answer": "Sim. Você precisa entrar para gerar nomes. Criar nomes não consome créditos."
+        },
+        "three": {
+          "question": "Posso usar o nome comercialmente?",
+          "answer": "Você mantém os direitos sobre o que criar. Usuários pagos podem usar comercialmente as músicas baixadas dentro dos direitos descritos em nossos Termos de Serviço."
+        },
+        "four": {
+          "question": "Quantos nomes eu recebo?",
+          "answer": "Cada geração devolve dez ideias de nomes. Você pode gerar de novo com um tema ou palavras-chave diferentes para receber mais opções."
+        },
+        "five": {
+          "question": "Posso transformar um nome em uma música completa?",
+          "answer": "Sim. Depois de ter um nome, você pode usar o AI Rap Generator para escrever uma música de rap completa ao redor dele."
+        },
+        "six": {
+          "question": "Gerar nomes custa créditos?",
+          "answer": "Não. Gerar nomes não consome créditos. Os créditos são usados para gerar músicas completas, que custam 100 créditos cada."
+        }
+      },
+      "related": {
+        "title": "Continue explorando"
+      }
+    },
+    "aiGameMusicGenerator": {
+      "seo": {
+        "title": "Gerador de Música de Jogo com IA - Trilhas Sonoras de Jogos | Calyra AI",
+        "description": "Crie trilhas sonoras originais de jogos a partir de um clima, cena ou gênero. Gere músicas completas para os seus projetos de jogo."
+      },
+      "hero": {
+        "eyebrow": "Gerador de Música de Jogo com IA",
+        "title": "Crie trilhas sonoras originais de jogos",
+        "description": "Descreva uma cena, clima ou gênero e gere uma música completa para o seu jogo. O Calyra AI transforma a sua ideia em uma faixa original com vozes e instrumentos. Use para telas de título, fases, cenas de corte, trailers ou qualquer parte do seu jogo que precise de música."
+      },
+      "form": {
+        "defaultStyle": "Trilha sonora de videogame, chiptune e energética"
+      },
+      "steps": {
+        "title": "Como fazer música de jogo",
+        "description": "Três passos rápidos para uma trilha sonora de jogo original.",
+        "items": {
+          "one": {
+            "title": "Descreva a sua cena",
+            "description": "Digite um prompt que descreva a cena, o clima ou o gênero do jogo para o qual você quer música, como uma luta tensa contra um chefe ou uma vila tranquila."
+          },
+          "two": {
+            "title": "Adicione direção de estilo",
+            "description": "Escolha um estilo que combine com o jogo, como chiptune, orquestral ou ambiente. Você pode descrever o gênero e os instrumentos com as suas próprias palavras."
+          },
+          "three": {
+            "title": "Gere e baixe",
+            "description": "Gere a música e ouça uma prévia no seu navegador. Usuários pagos podem baixá-la como um arquivo MP3."
+          }
+        }
+      },
+      "useCases": {
+        "title": "Formas de usar a música de jogo",
+        "description": "Trilhas sonoras originais para diferentes partes do seu jogo. Descreva a cena ou o clima e a ferramenta gera uma faixa correspondente.",
+        "items": {
+          "one": {
+            "title": "Telas de título e menus",
+            "description": "Gere um tema memorável para a tela de título ou o menu principal do seu jogo que define o tom na hora."
+          },
+          "two": {
+            "title": "Fases e jogabilidade",
+            "description": "Crie faixas energéticas para fases de ação ou faixas calmas e atmosféricas para exploração e quebra-cabeças."
+          },
+          "three": {
+            "title": "Cenas de corte e finais",
+            "description": "Gere música emocional para momentos de história, batalhas contra chefes e créditos finais."
+          },
+          "four": {
+            "title": "Trailers e divulgação",
+            "description": "Faça uma faixa para o trailer do seu jogo, a página da loja ou as postagens em redes sociais para divulgá-lo."
+          }
+        }
+      },
+      "faq": {
+        "title": "Perguntas frequentes sobre o Gerador de Música de Jogo com IA",
+        "one": {
+          "question": "Quanto tempo leva para gerar uma música?",
+          "answer": "A maioria das músicas costuma ficar pronta em cerca de 1-3 minutos, embora possa demorar mais em períodos movimentados. Você pode manter a aba aberta ou voltar ao painel."
+        },
+        "two": {
+          "question": "Qual formato e duração eu recebo?",
+          "answer": "Planos pagos baixam músicas como arquivos MP3, geralmente com cerca de 2-3 minutos de duração. A duração exata varia conforme o seu prompt e estilo."
+        },
+        "three": {
+          "question": "Posso usar a música no meu jogo comercialmente?",
+          "answer": "Usuários pagos podem baixar músicas geradas e usá-las comercialmente dentro dos direitos descritos em nossos Termos de Serviço."
+        },
+        "four": {
+          "question": "As músicas têm vozes?",
+          "answer": "As músicas são geradas com vozes e instrumentos. Descreva a sua cena e o estilo para moldar o resultado, como o gênero, o clima e os instrumentos que você quer."
+        },
+        "five": {
+          "question": "Quantos créditos custa uma música?",
+          "answer": "Cada música custa 100 créditos. Toda conta nova começa com 300 créditos grátis, o suficiente para 3 músicas completas."
+        },
+        "six": {
+          "question": "Posso usar a música no meu jogo comercialmente?",
+          "answer": "Usuários pagos podem baixar músicas geradas e usá-las comercialmente dentro dos direitos descritos em nossos Termos de Serviço."
+        }
+      },
+      "benefits": {
+        "title": "Por que usar este gerador de música de jogo",
+        "description": "Trilhas sonoras originais para o seu jogo sem contratar um compositor. Descreva o que você precisa e receba uma faixa correspondente em minutos.",
+        "items": {
+          "one": {
+            "title": "Música original",
+            "description": "Cada música é gerada a partir da sua descrição e não copia trilhas sonoras de jogos existentes nem temas famosos."
+          },
+          "two": {
+            "title": "Rápido e simples",
+            "description": "Descreva uma cena ou clima e receba uma música completa em cerca de 1-3 minutos, sem precisar de experiência em produção."
+          },
+          "three": {
+            "title": "Combina com o seu jogo",
+            "description": "Molde o estilo com um gênero ou clima que combine com a sua tela de título, fase, cena de corte ou trailer."
+          }
         }
       }
     }

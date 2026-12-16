@@ -38,6 +38,24 @@ https://calyraai.com/album-name-generator
 
 Generate original album title ideas. You describe a theme, and optionally a genre, mood, and keywords. The generator returns ten original album titles that avoid real artist, band, song, and album names.
 
+### K-Pop Group Name Generator
+
+https://calyraai.com/kpop-group-name-generator
+
+Generate original K-pop group name ideas. You describe a theme, and optionally a genre, mood, and keywords. The generator returns ten original group names that feel like a real idol group and avoid real artist, group, band, song, and album names.
+
+### Rap Name Generator
+
+https://calyraai.com/rap-name-generator
+
+Generate original rap stage name ideas. You describe a theme, and optionally a genre, mood, and keywords. The generator returns ten original rap names that feel like a real rapper's alias and avoid real artist, rapper, band, song, and album names.
+
+### AI Game Music Generator
+
+https://calyraai.com/ai-game-music-generator
+
+Create original game soundtracks. You describe a scene, mood, or genre, and optionally add style direction. The generator produces a full song with vocals and instruments that you can use for title screens, levels, cutscenes, and trailers.
+
 ### Rap Lyrics Generator
 
 https://calyraai.com/rap-lyrics-generator

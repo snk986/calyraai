@@ -29,6 +29,10 @@ export const TOOL_DIRECTORY_GROUPS: ToolDirectoryGroup[] = [
         id: "royaltyFreeAiMusic",
         href: SEO_TOOL_PAGE_PATHS.royaltyFreeAiMusicGenerator,
       },
+      {
+        id: "aiGameMusicGenerator",
+        href: SEO_TOOL_PAGE_PATHS.aiGameMusicGenerator,
+      },
     ],
   },
   {
@@ -42,6 +46,11 @@ export const TOOL_DIRECTORY_GROUPS: ToolDirectoryGroup[] = [
         href: SEO_TOOL_PAGE_PATHS.aiSongNameGenerator,
       },
       { id: "albumNameGenerator", href: SEO_TOOL_PAGE_PATHS.albumNameGenerator },
+      {
+        id: "kpopGroupNameGenerator",
+        href: SEO_TOOL_PAGE_PATHS.kpopGroupNameGenerator,
+      },
+      { id: "rapNameGenerator", href: SEO_TOOL_PAGE_PATHS.rapNameGenerator },
       {
         id: "aiBirthdaySongGenerator",
         href: SEO_TOOL_PAGE_PATHS.aiBirthdaySongGenerator,

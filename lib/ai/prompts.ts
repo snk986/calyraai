@@ -30,21 +30,45 @@ export interface JudgeReportPromptInput {
 }
 
 export function buildNamesPrompt(input: {
-  kind: "song" | "album";
+  kind: "song" | "album" | "kpop_group" | "rap_name";
   theme: string;
   genre?: string;
   mood?: string;
   keywords?: string;
   locale: string;
 }) {
-  const kindLabel = input.kind === "song" ? "song titles" : "album titles";
+  const kindLabel =
+    input.kind === "song"
+      ? "song titles"
+      : input.kind === "album"
+        ? "album titles"
+        : input.kind === "kpop_group"
+          ? "K-pop group names"
+          : "rap names";
+  const kindSingular =
+    input.kind === "song"
+      ? "song title"
+      : input.kind === "album"
+        ? "album title"
+        : input.kind === "kpop_group"
+          ? "K-pop group name"
+          : "rap name";
   const parts = [
-    `Kind: ${input.kind === "song" ? "song title" : "album title"}`,
+    `Kind: ${kindSingular}`,
     input.theme.trim() ? `Theme: ${input.theme.trim()}` : null,
     input.genre?.trim() ? `Genre: ${input.genre.trim()}` : null,
     input.mood?.trim() ? `Mood: ${input.mood.trim()}` : null,
     input.keywords?.trim() ? `Keywords: ${input.keywords.trim()}` : null,
   ].filter(Boolean);
+
+  const styleGuidance =
+    input.kind === "kpop_group"
+      ? "For K-pop group names, write names that feel like a real idol group: short, catchy, often with numbers or syllables, and easy to chant."
+      : input.kind === "rap_name"
+        ? "For rap names, write stage names that feel like a real rapper's alias: short, punchy, and memorable."
+        : input.kind === "song"
+          ? "For song titles, write titles that feel like a real song someone would want to hear."
+          : "For album titles, write titles that feel like a cohesive record.";
 
   return `You are a creative naming assistant for musicians.
 
@@ -56,9 +80,9 @@ Generate exactly 10 original ${kindLabel} based on the brief below. Return only 
 
 Rules:
 - Return exactly 10 names, no more and no fewer.
-- Every name must be fully original. Do NOT use the name of any real artist, band, song, or album, and do not use names that sound like or closely resemble real artist, band, song, or album names.
+- Every name must be fully original. Do NOT use the name of any real artist, band, group, song, or album, and do not use names that sound like or closely resemble real artist, band, group, song, or album names.
 - Names must be short and memorable. Keep each name to at most 6 words.
-- For song titles, write titles that feel like a real song someone would want to hear. For album titles, write titles that feel like a cohesive record.
+- ${styleGuidance}
 - Write the names in locale "${input.locale}".
 - Vary the tone so the 10 names do not all sound the same.
 - Do not include numbering, quotes, or markdown fences. Return the names as a plain JSON array.

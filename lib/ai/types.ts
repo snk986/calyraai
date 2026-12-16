@@ -15,7 +15,7 @@ export interface LyricsPromptInput {
 }
 
 export interface NamesPromptInput {
-  kind: "song" | "album";
+  kind: "song" | "album" | "kpop_group" | "rap_name";
   theme: string;
   genre?: string;
   mood?: string;

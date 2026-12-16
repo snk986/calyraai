@@ -12,6 +12,9 @@ export const SEO_TOOL_PAGE_PATHS = {
   aiParodySongGenerator: "/ai-parody-song-generator",
   aiSongNameGenerator: "/ai-song-name-generator",
   albumNameGenerator: "/album-name-generator",
+  kpopGroupNameGenerator: "/kpop-group-name-generator",
+  rapNameGenerator: "/rap-name-generator",
+  aiGameMusicGenerator: "/ai-game-music-generator",
 } as const;
 
 export type SeoToolPageKey = keyof typeof SEO_TOOL_PAGE_PATHS;

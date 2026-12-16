@@ -414,6 +414,33 @@
             "Convert lyrics into a full song with vocals"
           ]
         },
+        "aiGameMusicGenerator": {
+          "name": "AI Game Music Generator",
+          "blurb": "Create original game soundtracks from a mood, scene, or genre.",
+          "points": [
+            "Describe a game scene or mood",
+            "Generate a full song with vocals and instruments",
+            "Download as MP3 on a paid plan"
+          ]
+        },
+        "kpopGroupNameGenerator": {
+          "name": "K-Pop Group Name Generator",
+          "blurb": "Generate original K-pop group name ideas from a theme and mood.",
+          "points": [
+            "Get 10 original group names",
+            "Names never copy a real group",
+            "Turn a name into a full song"
+          ]
+        },
+        "rapNameGenerator": {
+          "name": "Rap Name Generator",
+          "blurb": "Generate original rap stage names from a theme, mood, and style.",
+          "points": [
+            "Get 10 original rap names",
+            "Names never copy a real artist",
+            "Turn a name into a full rap song"
+          ]
+        },
         "aiSongNameGenerator": {
           "name": "AI Song Name Generator",
           "blurb": "Generate original song title ideas from a theme, mood, genre, and keywords.",
@@ -1890,6 +1917,303 @@
           "three": "Static Season",
           "four": "Borrowed Light",
           "five": "The Long Way Home"
+        }
+      }
+    },
+    "kpopGroupNameGenerator": {
+      "seo": {
+        "title": "K-Pop Group Name Generator - Group Name Ideas | Calyra AI",
+        "description": "Generate original K-pop group name ideas from a theme and mood. Get 10 names without copying any real group."
+      },
+      "hero": {
+        "eyebrow": "K-Pop Group Name Generator",
+        "title": "Generate original K-pop group names",
+        "description": "Type a theme, mood, or keyword and get 10 original K-pop group name ideas. Every name is generated from scratch and does not copy any real group or artist. Use it to name a group, a project, a fan concept, or a fictional act in a story."
+      },
+      "cta": {
+        "secondary": "Try the Rap Name Generator"
+      },
+      "form": {
+        "theme": "Theme",
+        "themePlaceholder": "Describe the group, such as a bright rookie group or a fierce girl group.",
+        "genre": "Genre",
+        "genrePlaceholder": "Pop, hip-hop, EDM",
+        "mood": "Mood",
+        "moodPlaceholder": "Energetic, dreamy, powerful",
+        "keywords": "Keywords",
+        "keywordsPlaceholder": "Stars, fire, youth",
+        "submit": "Generate Group Names",
+        "submitting": "Generating names",
+        "signInTitle": "Sign in to generate names",
+        "signInDescription": "Create an account to generate original K-pop group name ideas.",
+        "signInCta": "Sign in",
+        "errorFallback": "Could not generate names",
+        "rateLimited": "You're generating names too quickly. Please wait a moment and try again.",
+        "resultEyebrow": "Your group name ideas",
+        "maxLengthHint": "Theme, genre, mood, and keywords together should stay within 200 characters."
+      },
+      "benefits": {
+        "title": "Why use this K-pop name generator",
+        "description": "Original names for your group, project, or concept without copying any existing group. Whether you are forming a new group, naming a fictional act, or brainstorming ideas for a creative project, this tool gives you original options to work from.",
+        "items": {
+          "one": {
+            "title": "Original, not copied",
+            "description": "Every name is generated from scratch and does not use any real group, artist, or song name, so you get a name that is your own."
+          },
+          "two": {
+            "title": "Fits a K-pop vibe",
+            "description": "Names feel like a real idol group: short, catchy, and easy to chant, often with numbers or memorable syllables."
+          },
+          "three": {
+            "title": "Ten ideas at once",
+            "description": "Get ten distinct options in one go so you can compare them side by side and pick your favorite."
+          }
+        }
+      },
+      "steps": {
+        "title": "How to generate a K-pop group name",
+        "description": "Three quick steps to a name you can use for your group, project, or concept.",
+        "items": {
+          "one": {
+            "title": "Describe your group",
+            "description": "Enter a theme, mood, genre, or a few keywords that capture the group's concept, from a bright rookie group to a powerful girl group."
+          },
+          "two": {
+            "title": "Generate names",
+            "description": "The tool returns ten original group name ideas based on your brief, each one generated from scratch."
+          },
+          "three": {
+            "title": "Pick your favorite",
+            "description": "Choose the name that fits your concept and use it for your group, story, or creative project."
+          }
+        }
+      },
+      "faq": {
+        "title": "K-Pop Group Name Generator FAQ",
+        "one": {
+          "question": "Are the names original?",
+          "answer": "Yes. The generator is instructed to create fully original names and not to use the name of any real group, artist, or band."
+        },
+        "two": {
+          "question": "Do I need to sign in?",
+          "answer": "Yes. You need to sign in to generate names. Creating names does not use credits."
+        },
+        "three": {
+          "question": "Can I use the name commercially?",
+          "answer": "You keep the rights to what you create. Paid users can use downloaded songs commercially within the rights described in our Terms of Service."
+        },
+        "four": {
+          "question": "How many names do I get?",
+          "answer": "Each generation returns ten name ideas."
+        },
+        "five": {
+          "question": "Can I turn a name into a full song?",
+          "answer": "Yes. Once you have a name, you can use the AI Song Maker to write lyrics and generate a full song around it."
+        },
+        "six": {
+          "question": "Does generating names cost credits?",
+          "answer": "No. Generating names does not use credits. Credits are used for generating full songs, which cost 100 credits each."
+        }
+      },
+      "related": {
+        "title": "Related tools"
+      }
+    },
+    "rapNameGenerator": {
+      "seo": {
+        "title": "Rap Name Generator - Original Rap Stage Names | Calyra AI",
+        "description": "Generate original rap stage names from a theme, mood, and style. Get 10 names without copying any real artist."
+      },
+      "hero": {
+        "eyebrow": "Rap Name Generator",
+        "title": "Generate original rap stage names",
+        "description": "Type a theme, mood, or keyword and get 10 original rap name ideas. Every name is generated from scratch and does not copy any real artist or rapper. Use it to find a stage name, an alias, a character name, or a username for your project."
+      },
+      "cta": {
+        "secondary": "Try the K-Pop Group Name Generator"
+      },
+      "form": {
+        "theme": "Theme",
+        "themePlaceholder": "Describe the rapper, such as a confident lyricist or a laid-back storyteller.",
+        "genre": "Genre",
+        "genrePlaceholder": "Trap, boom bap, drill",
+        "mood": "Mood",
+        "moodPlaceholder": "Confident, gritty, chill",
+        "keywords": "Keywords",
+        "keywordsPlaceholder": "Flow, city, hustle",
+        "submit": "Generate Rap Names",
+        "submitting": "Generating names",
+        "signInTitle": "Sign in to generate names",
+        "signInDescription": "Create an account to generate original rap name ideas.",
+        "signInCta": "Sign in",
+        "errorFallback": "Could not generate names",
+        "rateLimited": "You're generating names too quickly. Please wait a moment and try again.",
+        "resultEyebrow": "Your rap name ideas",
+        "maxLengthHint": "Theme, genre, mood, and keywords together should stay within 200 characters."
+      },
+      "benefits": {
+        "title": "Why use this rap name generator",
+        "description": "Original stage names that fit a rapper's identity without copying any real artist. Whether you are picking a stage name, naming a character, or brainstorming a brand, this tool gives you original options to work from.",
+        "items": {
+          "one": {
+            "title": "Original, not copied",
+            "description": "Every name is generated from scratch and does not use any real artist, rapper, or band name, so you get a name that is your own."
+          },
+          "two": {
+            "title": "Short and punchy",
+            "description": "Names feel like a real rapper's alias: short, memorable, and easy to say on a beat."
+          },
+          "three": {
+            "title": "Ten ideas at once",
+            "description": "Get ten distinct options in one go so you can compare them side by side and pick your favorite."
+          }
+        }
+      },
+      "steps": {
+        "title": "How to generate a rap name",
+        "description": "Three quick steps to a stage name you can use for your music, character, or project.",
+        "items": {
+          "one": {
+            "title": "Describe your style",
+            "description": "Enter a theme, mood, genre, or a few keywords that capture your sound, from a confident lyricist to a laid-back storyteller."
+          },
+          "two": {
+            "title": "Generate names",
+            "description": "The tool returns ten original rap name ideas based on your brief, each one generated from scratch."
+          },
+          "three": {
+            "title": "Pick your favorite",
+            "description": "Choose the name that fits your identity and use it for your music, character, or project."
+          }
+        }
+      },
+      "faq": {
+        "title": "Rap Name Generator FAQ",
+        "one": {
+          "question": "Are the names original?",
+          "answer": "Yes. The generator is instructed to create fully original names and not to use the name of any real artist, rapper, or band."
+        },
+        "two": {
+          "question": "Do I need to sign in?",
+          "answer": "Yes. You need to sign in to generate names. Creating names does not use credits."
+        },
+        "three": {
+          "question": "Can I use the name commercially?",
+          "answer": "You keep the rights to what you create. Paid users can use downloaded songs commercially within the rights described in our Terms of Service."
+        },
+        "four": {
+          "question": "How many names do I get?",
+          "answer": "Each generation returns ten name ideas. You can generate again with a different theme or keywords to get more options."
+        },
+        "five": {
+          "question": "Can I turn a name into a full song?",
+          "answer": "Yes. Once you have a name, you can use the AI Rap Generator to write a full rap song around it."
+        },
+        "six": {
+          "question": "Does generating names cost credits?",
+          "answer": "No. Generating names does not use credits. Credits are used for generating full songs, which cost 100 credits each."
+        }
+      },
+      "related": {
+        "title": "Related tools"
+      }
+    },
+    "aiGameMusicGenerator": {
+      "seo": {
+        "title": "AI Game Music Generator - Game Soundtracks | Calyra AI",
+        "description": "Create original game soundtracks from a mood, scene, or genre. Generate full songs for your game projects."
+      },
+      "hero": {
+        "eyebrow": "AI Game Music Generator",
+        "title": "Create original game soundtracks",
+        "description": "Describe a scene, mood, or genre and generate a full song for your game. Calyra AI turns your idea into an original track with vocals and instruments. Use it for title screens, levels, cutscenes, trailers, or any part of your game that needs music."
+      },
+      "form": {
+        "defaultStyle": "Video game soundtrack, chiptune, energetic"
+      },
+      "steps": {
+        "title": "How to make game music",
+        "description": "Three quick steps to an original game soundtrack.",
+        "items": {
+          "one": {
+            "title": "Describe your scene",
+            "description": "Enter a prompt that describes the game scene, mood, or genre you want music for, such as a tense boss fight or a peaceful village."
+          },
+          "two": {
+            "title": "Add style direction",
+            "description": "Choose a style that fits the game, such as chiptune, orchestral, or ambient. You can describe the genre and instruments in your own words."
+          },
+          "three": {
+            "title": "Generate and download",
+            "description": "Generate the song and preview it in your browser. Paid users can download it as an MP3 file."
+          }
+        }
+      },
+      "useCases": {
+        "title": "Ways to use game music",
+        "description": "Original soundtracks for different parts of your game. Describe the scene or mood and the tool generates a matching track.",
+        "items": {
+          "one": {
+            "title": "Title screens and menus",
+            "description": "Generate a memorable theme for your game's title screen or main menu that sets the tone right away."
+          },
+          "two": {
+            "title": "Levels and gameplay",
+            "description": "Create energetic tracks for action levels or calm, atmospheric tracks for exploration and puzzles."
+          },
+          "three": {
+            "title": "Cutscenes and endings",
+            "description": "Generate emotional music for story moments, boss battles, and end credits."
+          },
+          "four": {
+            "title": "Trailers and promotion",
+            "description": "Make a track for your game's trailer, store page, or social media posts to promote it."
+          }
+        }
+      },
+      "faq": {
+        "title": "AI Game Music Generator FAQ",
+        "one": {
+          "question": "How long does a song take to generate?",
+          "answer": "Most songs are typically ready in about 1-3 minutes, though it can take longer during busy periods. You can keep the tab open or come back to your dashboard."
+        },
+        "two": {
+          "question": "What format and length do I get?",
+          "answer": "Paid plans download songs as MP3 files, typically around 2-3 minutes long. Exact length varies depending on your prompt and style."
+        },
+        "three": {
+          "question": "Can I use the music in my game commercially?",
+          "answer": "Paid users can download generated songs and use them commercially within the rights described in our Terms of Service."
+        },
+        "four": {
+          "question": "Do the songs have vocals?",
+          "answer": "Songs are generated with vocals and instruments. Describe your scene and style to shape the result, such as the genre, mood, and instruments you want."
+        },
+        "five": {
+          "question": "How many credits does a song cost?",
+          "answer": "Each song costs 100 credits. New accounts start with 300 free credits, enough for 3 complete songs."
+        },
+        "six": {
+          "question": "Can I use the music in my game commercially?",
+          "answer": "Paid users can download generated songs and use them commercially within the rights described in our Terms of Service."
+        }
+      },
+      "benefits": {
+        "title": "Why use this game music generator",
+        "description": "Original soundtracks for your game without hiring a composer. Describe what you need and get a matching track in minutes.",
+        "items": {
+          "one": {
+            "title": "Original music",
+            "description": "Every song is generated from your description and does not copy existing game soundtracks or famous themes."
+          },
+          "two": {
+            "title": "Fast and simple",
+            "description": "Describe a scene or mood and get a full song in about 1-3 minutes, with no production experience needed."
+          },
+          "three": {
+            "title": "Fits your game",
+            "description": "Shape the style with a genre or mood that matches your title screen, level, cutscene, or trailer."
+          }
         }
       }
     }

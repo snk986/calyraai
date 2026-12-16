@@ -29,6 +29,9 @@ export type SeoPageKey =
   | "worldCupSongGenerator"
   | "aiSongNameGenerator"
   | "albumNameGenerator"
+  | "kpopGroupNameGenerator"
+  | "rapNameGenerator"
+  | "aiGameMusicGenerator"
   | "freeAiLyricsGenerator"
   | "about";
 
@@ -61,6 +64,9 @@ const MARKETING_PAGE_KEYS: ReadonlySet<SeoPageKey> = new Set<SeoPageKey>([
   "royaltyFreeAiMusicGenerator",
   "aiSongNameGenerator",
   "albumNameGenerator",
+  "kpopGroupNameGenerator",
+  "rapNameGenerator",
+  "aiGameMusicGenerator",
   "about",
 ]);
 
@@ -79,6 +85,9 @@ const ES_INDEXABLE_PAGE_KEYS: ReadonlySet<SeoPageKey> = new Set<SeoPageKey>([
   "royaltyFreeAiMusicGenerator",
   "aiSongNameGenerator",
   "albumNameGenerator",
+  "kpopGroupNameGenerator",
+  "rapNameGenerator",
+  "aiGameMusicGenerator",
 ]);
 
 export function isLocalePageIndexable(

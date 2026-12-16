@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button";
 import { defaultLocale, type Locale } from "@/i18n/routing";
 
 interface NameGeneratorFormProps {
-  kind: "song" | "album";
+  kind: "song" | "album" | "kpop_group" | "rap_name";
   labels: {
     theme: string;
     themePlaceholder: string;

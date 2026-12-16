@@ -368,6 +368,33 @@
             "将歌词转化为带人声的完整歌曲"
           ]
         },
+        "aiGameMusicGenerator": {
+          "name": "AI 游戏音乐生成器",
+          "blurb": "从情绪、场景或曲风创建游戏原创配乐。",
+          "points": [
+            "描述游戏场景或情绪",
+            "生成带人声和乐器的完整歌曲",
+            "付费档可下载 MP3"
+          ]
+        },
+        "kpopGroupNameGenerator": {
+          "name": "K-Pop 团体名生成器",
+          "blurb": "从主题和情绪生成原创 K-pop 团体名灵感。",
+          "points": [
+            "获得 10 个原创团体名",
+            "名字绝不抄袭真实团体",
+            "把名字转化为完整歌曲"
+          ]
+        },
+        "rapNameGenerator": {
+          "name": "Rap 艺名生成器",
+          "blurb": "从主题、情绪和风格生成原创 rap 艺名。",
+          "points": [
+            "获得 10 个原创 rap 艺名",
+            "名字绝不抄袭真实艺人",
+            "把名字转化为完整说唱歌曲"
+          ]
+        },
         "aiSongNameGenerator": {
           "name": "AI Song Name Generator",
           "blurb": "从主题、情绪、曲风和关键词生成原创歌名灵感。",
@@ -2561,6 +2588,303 @@
           "three": "静止的季节",
           "four": "借来的光",
           "five": "漫长的归途"
+        }
+      }
+    },
+    "kpopGroupNameGenerator": {
+      "seo": {
+        "title": "K-Pop Group Name Generator - 原创团体名灵感 | Calyra AI",
+        "description": "根据主题和情绪生成原创 K-pop 团体名灵感，一次获得 10 个不抄袭任何真实团体的名字。"
+      },
+      "hero": {
+        "eyebrow": "K-Pop Group Name Generator",
+        "title": "生成原创 K-pop 团体名",
+        "description": "输入主题、情绪或关键词，即可获得 10 个原创 K-pop 团体名灵感。每个名字都从零生成，不抄袭任何真实团体或艺人。你可以用它来给团体、项目、粉丝概念或故事中的虚构组合命名。"
+      },
+      "cta": {
+        "secondary": "试试 Rap Name Generator"
+      },
+      "form": {
+        "theme": "主题",
+        "themePlaceholder": "描述这个团体，比如一个清新出道的新人团或一个强势的女团。",
+        "genre": "曲风",
+        "genrePlaceholder": "流行、嘻哈、EDM",
+        "mood": "情绪",
+        "moodPlaceholder": "活力、梦幻、有力量",
+        "keywords": "关键词",
+        "keywordsPlaceholder": "星辰、火焰、青春",
+        "submit": "生成团体名",
+        "submitting": "正在生成",
+        "signInTitle": "登录后生成团体名",
+        "signInDescription": "创建账号即可生成原创 K-pop 团体名灵感。",
+        "signInCta": "登录",
+        "errorFallback": "生成团体名失败",
+        "rateLimited": "你生成名字太频繁了，请稍等片刻再试。",
+        "resultEyebrow": "你的团体名灵感",
+        "maxLengthHint": "主题、曲风、情绪和关键词的总字数请控制在 200 字以内。"
+      },
+      "benefits": {
+        "title": "为什么使用这个 K-pop 名字生成器",
+        "description": "为你的团体、项目或概念提供原创名字，不抄袭任何现有团体。无论你是要组建新团体、为虚构组合起名，还是为创意项目头脑风暴，这个工具都能给你原创的备选方案。",
+        "items": {
+          "one": {
+            "title": "原创，不抄袭",
+            "description": "每个名字都从零生成，不使用任何真实团体、艺人或歌曲的名字，让你得到真正属于自己的名字。"
+          },
+          "two": {
+            "title": "自带 K-pop 气质",
+            "description": "名字听起来像真实的偶像团体：简短、上口、易喊口号，常带数字或好记的音节。"
+          },
+          "three": {
+            "title": "一次十个灵感",
+            "description": "一次获得十个不同选项，方便你并列比较，挑出最喜欢的那一个。"
+          }
+        }
+      },
+      "steps": {
+        "title": "如何生成 K-pop 团体名",
+        "description": "三步快速得到一个能用于你的团体、项目或概念的名字。",
+        "items": {
+          "one": {
+            "title": "描述你的团体",
+            "description": "输入主题、情绪、曲风或几个关键词，概括团体的概念，从清新新人团到强势女团都可以。"
+          },
+          "two": {
+            "title": "生成名字",
+            "description": "工具会根据你的描述返回十个原创团体名灵感，每一个都从零生成。"
+          },
+          "three": {
+            "title": "挑选你的最爱",
+            "description": "选择贴合你概念的名字，用于你的团体、故事或创意项目。"
+          }
+        }
+      },
+      "faq": {
+        "title": "K-Pop 团体名生成器 FAQ",
+        "one": {
+          "question": "这些名字是原创的吗？",
+          "answer": "是的。生成器被要求创建完全原创的名字，不使用任何真实团体、艺人或乐队的名字。"
+        },
+        "two": {
+          "question": "我需要登录吗？",
+          "answer": "需要。你必须登录才能生成名字，而生成名字不消耗积分。"
+        },
+        "three": {
+          "question": "我可以商业使用这些名字吗？",
+          "answer": "你保留对所创作内容的权利。付费用户可以在服务条款所述权利范围内商业使用已下载的歌曲。"
+        },
+        "four": {
+          "question": "我能得到多少个名字？",
+          "answer": "每次生成返回十个名字灵感。"
+        },
+        "five": {
+          "question": "可以把名字变成一首完整的歌曲吗？",
+          "answer": "可以。有了名字之后，你可以使用 AI Song Maker 围绕它写歌词并生成一首完整的歌曲。"
+        },
+        "six": {
+          "question": "生成名字会消耗积分吗？",
+          "answer": "不会。生成名字不消耗积分。积分用于生成完整歌曲，每首消耗 100 积分。"
+        }
+      },
+      "related": {
+        "title": "继续探索"
+      }
+    },
+    "rapNameGenerator": {
+      "seo": {
+        "title": "Rap Name Generator - 原创说唱艺名灵感 | Calyra AI",
+        "description": "根据主题、情绪和风格生成原创说唱艺名，一次获得 10 个不抄袭任何真实艺人的名字。"
+      },
+      "hero": {
+        "eyebrow": "Rap Name Generator",
+        "title": "生成原创说唱艺名",
+        "description": "输入主题、情绪或关键词，即可获得 10 个原创说唱名字灵感。每个名字都从零生成，不抄袭任何真实艺人或说唱歌手。你可以用它来找艺名、别名、角色名，或为你的项目起个用户名。"
+      },
+      "cta": {
+        "secondary": "试试 K-Pop Group Name Generator"
+      },
+      "form": {
+        "theme": "主题",
+        "themePlaceholder": "描述这位说唱歌手，比如一个自信的词作者或一个随性的讲述者。",
+        "genre": "曲风",
+        "genrePlaceholder": "Trap、boom bap、drill",
+        "mood": "情绪",
+        "moodPlaceholder": "自信、硬核、放松",
+        "keywords": "关键词",
+        "keywordsPlaceholder": "Flow、城市、打拼",
+        "submit": "生成说唱艺名",
+        "submitting": "正在生成",
+        "signInTitle": "登录后生成名字",
+        "signInDescription": "创建账号即可生成原创说唱名字灵感。",
+        "signInCta": "登录",
+        "errorFallback": "生成名字失败",
+        "rateLimited": "你生成名字太频繁了，请稍等片刻再试。",
+        "resultEyebrow": "你的说唱名字灵感",
+        "maxLengthHint": "主题、曲风、情绪和关键词的总字数请控制在 200 字以内。"
+      },
+      "benefits": {
+        "title": "为什么使用这个说唱名字生成器",
+        "description": "贴合说唱歌手身份的原创艺名，不抄袭任何真实艺人。无论你是要选艺名、给角色起名，还是为品牌头脑风暴，这个工具都能给你原创的备选方案。",
+        "items": {
+          "one": {
+            "title": "原创，不抄袭",
+            "description": "每个名字都从零生成，不使用任何真实艺人、说唱歌手或乐队的名字，让你得到真正属于自己的名字。"
+          },
+          "two": {
+            "title": "简短有力",
+            "description": "名字听起来像真正的说唱歌手别名：简短、好记，跟拍念起来很顺口。"
+          },
+          "three": {
+            "title": "一次十个灵感",
+            "description": "一次获得十个不同选项，方便你并列比较，挑出最喜欢的那一个。"
+          }
+        }
+      },
+      "steps": {
+        "title": "如何生成说唱艺名",
+        "description": "三步快速得到一个能用于你的音乐、角色或项目的艺名。",
+        "items": {
+          "one": {
+            "title": "描述你的风格",
+            "description": "输入主题、情绪、曲风或几个关键词，概括你的声音，从自信的词作者到随性的讲述者都可以。"
+          },
+          "two": {
+            "title": "生成名字",
+            "description": "工具会根据你的描述返回十个原创说唱名字灵感，每一个都从零生成。"
+          },
+          "three": {
+            "title": "挑选你的最爱",
+            "description": "选择贴合你身份的名字，用于你的音乐、角色或项目。"
+          }
+        }
+      },
+      "faq": {
+        "title": "说唱名字生成器 FAQ",
+        "one": {
+          "question": "这些名字是原创的吗？",
+          "answer": "是的。生成器被要求创建完全原创的名字，不使用任何真实艺人、说唱歌手或乐队的名字。"
+        },
+        "two": {
+          "question": "我需要登录吗？",
+          "answer": "需要。你必须登录才能生成名字，而生成名字不消耗积分。"
+        },
+        "three": {
+          "question": "我可以商业使用这些名字吗？",
+          "answer": "你保留对所创作内容的权利。付费用户可以在服务条款所述权利范围内商业使用已下载的歌曲。"
+        },
+        "four": {
+          "question": "我能得到多少个名字？",
+          "answer": "每次生成返回十个名字灵感。你可以换一个主题或关键词重新生成，获得更多选项。"
+        },
+        "five": {
+          "question": "可以把名字变成一首完整的歌曲吗？",
+          "answer": "可以。有了名字之后，你可以使用 AI Rap Generator 围绕它创作一首完整的说唱歌曲。"
+        },
+        "six": {
+          "question": "生成名字会消耗积分吗？",
+          "answer": "不会。生成名字不消耗积分。积分用于生成完整歌曲，每首消耗 100 积分。"
+        }
+      },
+      "related": {
+        "title": "继续探索"
+      }
+    },
+    "aiGameMusicGenerator": {
+      "seo": {
+        "title": "AI Game Music Generator - 游戏原声配乐 | Calyra AI",
+        "description": "根据情绪、场景或曲风创作原创游戏原声配乐，为你的游戏项目生成完整歌曲。"
+      },
+      "hero": {
+        "eyebrow": "AI Game Music Generator",
+        "title": "创作原创游戏原声配乐",
+        "description": "描述一个场景、情绪或曲风，就能为你的游戏生成一首完整歌曲。Calyra AI 会把你的想法变成一首带人声和乐器的原创曲目，可用于标题界面、关卡、过场动画、预告片，或游戏中任何需要音乐的地方。"
+      },
+      "form": {
+        "defaultStyle": "电子游戏原声、chiptune、充满活力"
+      },
+      "steps": {
+        "title": "如何制作游戏音乐",
+        "description": "三步快速得到原创游戏原声配乐。",
+        "items": {
+          "one": {
+            "title": "描述你的场景",
+            "description": "输入一段描述，说明你想要音乐的游戏场景、情绪或曲风，比如一场紧张的 Boss 战或一个宁静的村庄。"
+          },
+          "two": {
+            "title": "添加风格方向",
+            "description": "选择贴合游戏的风格，比如 chiptune、管弦乐或氛围音乐。你也可以用自己的话描述曲风和乐器。"
+          },
+          "three": {
+            "title": "生成并下载",
+            "description": "生成歌曲并在浏览器中试听。付费用户可以将其下载为 MP3 文件。"
+          }
+        }
+      },
+      "useCases": {
+        "title": "游戏音乐的用途",
+        "description": "为游戏的不同部分提供原创原声配乐。描述场景或情绪，工具就会生成匹配的曲目。",
+        "items": {
+          "one": {
+            "title": "标题界面与菜单",
+            "description": "为游戏的标题界面或主菜单生成一首令人难忘的主题曲，立刻奠定基调。"
+          },
+          "two": {
+            "title": "关卡与玩法",
+            "description": "为动作关卡创作充满活力的曲目，或为探索和解谜创作平静、有氛围的曲目。"
+          },
+          "three": {
+            "title": "过场动画与结局",
+            "description": "为剧情时刻、Boss 战和片尾字幕生成情感充沛的音乐。"
+          },
+          "four": {
+            "title": "预告片与推广",
+            "description": "为游戏的预告片、商店页面或社交媒体帖子制作曲目来推广它。"
+          }
+        }
+      },
+      "faq": {
+        "title": "游戏音乐生成器 FAQ",
+        "one": {
+          "question": "生成一首歌需要多久？",
+          "answer": "大多数歌曲通常在 1-3 分钟左右完成，不过在繁忙时段可能会更久。你可以保持页面打开，或稍后回到你的仪表盘查看。"
+        },
+        "two": {
+          "question": "我能得到什么格式和时长？",
+          "answer": "付费套餐可将歌曲下载为 MP3 文件，时长通常约 2-3 分钟。具体时长取决于你的提示词和风格。"
+        },
+        "three": {
+          "question": "我可以将音乐商业用于我的游戏吗？",
+          "answer": "付费用户可以下载生成的歌曲，并在服务条款所述权利范围内商业使用。"
+        },
+        "four": {
+          "question": "这些歌曲有人声吗？",
+          "answer": "歌曲生成时自带人声和乐器。描述你的场景和风格来塑造结果，比如你想要的曲风、情绪和乐器。"
+        },
+        "five": {
+          "question": "生成一首歌要消耗多少积分？",
+          "answer": "每首歌消耗 100 积分。新账号初始拥有 300 免费积分，足够生成 3 首完整歌曲。"
+        },
+        "six": {
+          "question": "我可以将音乐商业用于我的游戏吗？",
+          "answer": "付费用户可以下载生成的歌曲，并在服务条款所述权利范围内商业使用。"
+        }
+      },
+      "benefits": {
+        "title": "为什么使用这个游戏音乐生成器",
+        "description": "无需聘请作曲家，就能为你的游戏获得原创原声配乐。描述你的需求，几分钟内就能得到匹配的曲目。",
+        "items": {
+          "one": {
+            "title": "原创音乐",
+            "description": "每首歌都根据你的描述生成，不抄袭现有的游戏原声或知名主题曲。"
+          },
+          "two": {
+            "title": "快速简单",
+            "description": "描述场景或情绪，约 1-3 分钟即可得到完整歌曲，无需任何制作经验。"
+          },
+          "three": {
+            "title": "贴合你的游戏",
+            "description": "用贴合标题界面、关卡、过场动画或预告片的曲风或情绪来塑造风格。"
+          }
         }
       }
     }

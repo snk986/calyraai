@@ -11,6 +11,11 @@ export const aiBirthdayGeneratorHref =
   SEO_TOOL_PAGE_PATHS.aiBirthdaySongGenerator;
 export const aiSongNameGeneratorHref = SEO_TOOL_PAGE_PATHS.aiSongNameGenerator;
 export const albumNameGeneratorHref = SEO_TOOL_PAGE_PATHS.albumNameGenerator;
+export const kpopGroupNameGeneratorHref =
+  SEO_TOOL_PAGE_PATHS.kpopGroupNameGenerator;
+export const rapNameGeneratorHref = SEO_TOOL_PAGE_PATHS.rapNameGenerator;
+export const aiGameMusicGeneratorHref =
+  SEO_TOOL_PAGE_PATHS.aiGameMusicGenerator;
 
 export const relatedTools: RelatedTool[] = [
   {
@@ -24,6 +29,24 @@ export const relatedTools: RelatedTool[] = [
     href: albumNameGeneratorHref,
     description:
       "Generate original album title ideas for your next record or project.",
+  },
+  {
+    label: "K-Pop Group Name Generator",
+    href: kpopGroupNameGeneratorHref,
+    description:
+      "Generate original K-pop group name ideas that do not copy any real group.",
+  },
+  {
+    label: "Rap Name Generator",
+    href: rapNameGeneratorHref,
+    description:
+      "Generate original rap stage names that do not copy any real artist.",
+  },
+  {
+    label: "AI Game Music Generator",
+    href: aiGameMusicGeneratorHref,
+    description:
+      "Create original game soundtracks from a mood, scene, or genre.",
   },
   {
     label: "Royalty-Free AI Music Generator",
